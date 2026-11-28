@@ -1,0 +1,41 @@
+name: Validate Grade 8 Exam JSON
+
+on:
+  push:
+    paths:
+      - 'data/**/*.json'
+  pull_request:
+    paths:
+      - 'data/**/*.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate JSON structure and question counts
+        run: |
+          python -c "
+          import json, glob
+
+          for path in glob.glob('data/**/*.json', recursive=True):
+              with open(path, 'r', encoding='utf-8') as f:
+                  data = json.load(f)
+              assert 'year' in data and 'subject' in data and 'questions' in data, f'Missing keys in {path}'
+              subj = data.get('subject_key', '').lower()
+              expected_max = 40 if subj == 'herregaa' else 60
+              if data.get('status') == 'ready':
+                  assert len(data['questions']) == expected_max, f'{path}: expected {expected_max} questions, got {len(data[\"questions\"])}'
+                  for idx, q in enumerate(data['questions'], start=1):
+                      assert q.get('number') == idx, f'{path} Q{idx}: wrong number'
+                      assert set(q.get('options', {}).keys()) == {'A', 'B', 'C', 'D'}, f'{path} Q{idx}: must have 4 options A-D'
+                      assert q.get('correct_answer') in {'A', 'B', 'C', 'D'}, f'{path} Q{idx}: invalid correct_answer'
+          print('All exam JSON files are valid!')
+          "
