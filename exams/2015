@@ -1,0 +1,12 @@
+exams/
+├── 2015/
+│   ├── afaan-oromoo.json
+│   ├── english.json
+│   ├── amharic.json
+│   ├── mathematics.json
+│   ├── social-studies.json
+│   ├── general-science.json
+│   └── citizenship.json
+├── 2016/ ... (gosoota barnootaa 7)
+├── 2017/ ... (gosoota barnootaa 7)
+└── 2018/ ... (gosoota barnootaa 7)
