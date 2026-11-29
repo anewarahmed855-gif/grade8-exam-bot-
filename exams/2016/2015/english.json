@@ -1,0 +1,1065 @@
+{
+  "exam_metadata": {
+    "code": "03",
+    "title": "2015 E.C. GRADE 8 ENGLISH LANGUAGE EXAMINATION",
+    "subject": "English Language",
+    "grade": "8",
+    "year": 2015,
+    "organization": "OEB (BBO)",
+    "total_questions": 60
+  },
+  "passages": [
+    {
+      "passage_id": "reading_passage_1",
+      "title": "Section One: Reading Passage I",
+      "related_questions": [1, 2, 3, 4, 5, 6, 7],
+      "content": "I love visiting the farm; there are so many animals to see! My favorite animals are the horses, so we see them first, one of the horses is running; and the other is jumping. Next, we go and see the chickens. I think the chickens are boring because they are always eating, but my little brother likes them. After the chickens we see the goats, usually they are walking around, so you have to be careful, sometimes they bite.\n\nThere are ducks in the pond. The ducks are swimming and start to quack when they saw us; we always give them bread. I like to sit under a tree, and watch the dragonflies flying over the pond, they are so fast. I look in to the fields and cows and sheep grazing, they are always eating too.\n\nBefore we leave I go and see the farmer's dog. She has just had puppies, they are so cute and they love playing. The cat is scared of the puppies and it always runs away. That is fine because I don't like cats. But I do love visiting the farm!",
+      "source": "www.Google.com, Live worksheets"
+    },
+    {
+      "passage_id": "reading_passage_2",
+      "title": "Section Four: Reading Passage II",
+      "related_questions": [20, 21, 22, 23, 24, 25],
+      "content": "Knowledge is awareness of knowing about what, why, where and how of anything. It is power. Power of two kinds: Physical and intellectual. The physical power includes strength and skill to do things. The intellectual power includes remembering, understanding, reasoning and so on.\n\nTherefore, knowledge means broadly intellectual and physical powers. In a narrow sense, it means to listen, understand, see, want, plan, work and achieve. So knowledge helps a person not only want but also do and achieve what he want.\n\nKnowledge sharpens the mind of a person for farther want and investigation. Man has already known different concerns of the world. He has started stepping on other planets. He has gone and come back from the moon. All this is possible because of his knowledge of science and technology.",
+      "source": "Adapted from Complete IELTS Preparation Course"
+    },
+    {
+      "passage_id": "writing_letter_1",
+      "title": "Part IV: Friendly Letter",
+      "related_questions": [58, 59, 60],
+      "visual_aid": {
+        "type": "letter_diagram",
+        "description": "Xalayaa hiriyyummaa (Friendly Letter) kan bakka qaawwaa lakkoofsa 1 (Gubbaa mirgaa: Teessoo barreessaa) fi lakkoofsa 2 (Guyyaa) agarsiisu.",
+        "layout": {
+          "label_1_top_right": "[1]",
+          "label_2_below_1": "[2]",
+          "salutation": "Dear friend,",
+          "body": "Hello, how are you? I'm fine.\nHave you heard that we are going to sit for final examination next week? Our teacher has told us today.\nI think it is good to meet and revise lessons after school in these three days.\nDo you agree? Please let me hear from you.",
+          "closing": "Thanks,\nYour friend,\nMoti Nemera"
+        }
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question_number": 1,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "Which animals are visited at the end?",
+      "options": {
+        "A": "dogs, puppies and cat",
+        "B": "ducks, cows and sheep",
+        "C": "horses and chickens",
+        "D": "dragonflies and goats"
+      },
+      "correct_answer": "A",
+      "explanation": "Keeyyata 3ffaa sarara 1ffaa irratti 'Before we leave I go and see the farmer's dog. She has just had puppies... The cat is scared of the puppies...' jedha. Kanaafuu dhuma irratti sareen, ilmooleen saree fi adurreen ilaalama.",
+      "formula_and_rules": "Scanning for sequence markers ('Before we leave', 'at the end')",
+      "shortcut": "Jechoota 'Before we leave' jedhan keeyyata dhumaa keessa barbaadi: dog, puppies, cat argatta.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 2,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "'it' paragraph 3, line 2, refers to",
+      "options": {
+        "A": "the dog",
+        "B": "the puppy",
+        "C": "the cat",
+        "D": "the farm"
+      },
+      "correct_answer": "C",
+      "explanation": "Hima 'The cat is scared of the puppies and it always runs away' jedhu keessatti bamaqaan 'it' jedhu maqaa isa duraa 'The cat' bakka bu'a.",
+      "formula_and_rules": "Pronoun Reference Rule: Singular non-human noun ('The cat') -> 'it'",
+      "shortcut": "'it' dura hima sana keessa maqaa baaqqee (singular) jiru ilaali: 'The cat'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 3,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "The writer visits the farm because",
+      "options": {
+        "A": "he/she loves horses.",
+        "B": "there are so many animals to see.",
+        "C": "he/she loves visiting the farm.",
+        "D": "he/she studies about animals."
+      },
+      "correct_answer": "B",
+      "explanation": "Hima jalqabaa irratti 'I love visiting the farm; there are so many animals to see!' waan jedhuuf sababni inni qonnaa daawwatuuf bineeldota hedduu waan achitti arguufi.",
+      "formula_and_rules": "Cause and Effect in Reading Comprehension",
+      "shortcut": "Hima 1ffaa dubbisichaa ilaali: '...there are so many animals to see!'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 4,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "Why are chickens boring? Because they",
+      "options": {
+        "A": "are liked",
+        "B": "walk around",
+        "C": "bite others",
+        "D": "eat more"
+      },
+      "correct_answer": "D",
+      "explanation": "Keeyyata 1ffaa irratti 'I think the chickens are boring because they are always eating' jedha. Kanaafuu yeroo hunda waan nyaataniif (eat more) nama nuffisiisu.",
+      "formula_and_rules": "Keyword matching: 'boring' + 'because'",
+      "shortcut": "'boring because...' duuka bu'i: 'always eating' = 'eat more'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 5,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "On paragraph 3, line 1 the word \"quack\" means",
+      "options": {
+        "A": "swim fast",
+        "B": "produce sound",
+        "C": "dance happily",
+        "D": "fly fast"
+      },
+      "correct_answer": "B",
+      "explanation": "'Quack' jechuun sagalee daakkiyyee (duck) dhageessistu jechuudha (produce sound).",
+      "formula_and_rules": "Contextual Vocabulary / Animal Sounds (Duck -> quack)",
+      "shortcut": "Daakkiyyee (ducks) sagalee uumamaan dhageessistu 'quack' jedhama = produce sound.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 6,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "Which one is true according to the information in the passage?",
+      "options": {
+        "A": "The writer's favorite animals are chickens.",
+        "B": "The writer is afraid of dogs in the farm.",
+        "C": "The writer's favorite animals are horses.",
+        "D": "The writer likes both chickens and cats."
+      },
+      "correct_answer": "C",
+      "explanation": "Keeyyata 1ffaa sarara 2ffaa irratti 'My favorite animals are the horses' jedhamee ifatti barreeffameera.",
+      "formula_and_rules": "Fact Verification in Reading",
+      "shortcut": "Keeyyata 1ffaa keessaa 'My favorite animals are the horses' jedhu argatta.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 7,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "reading_passage_1",
+      "question_text": "The best topic for the passage would be",
+      "options": {
+        "A": "Visiting the farm",
+        "B": "Farm animals",
+        "C": "Love of animals",
+        "D": "My favorite animals"
+      },
+      "correct_answer": "A",
+      "explanation": "Dubbisichi jalqaba irratti 'I love visiting the farm' jedhee eegalee, dhuma irrattis 'But I do love visiting the farm!' jedhee xumura. Yaadni ijoon isaa waa'ee qonnaa daawwachuu (Visiting the farm) ti.",
+      "formula_and_rules": "Main Idea / Title Identification (First & Last sentence clue)",
+      "shortcut": "Hima jalqabaafi dhuma dubbisichaa wal bira qabi: lamaanuu 'visiting the farm' jedhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 8,
+      "section": "Part I: Comprehension - Section Two: Sentence Comprehension",
+      "passage_id": null,
+      "question_text": "\"If I passed the exam, my father would reward me.\" The means",
+      "options": {
+        "A": "I am awarded.",
+        "B": "I pass the exam.",
+        "C": "I am not awarded.",
+        "D": "I will not pass the exam."
+      },
+      "correct_answer": "C",
+      "explanation": "Kun Conditional Sentence Type II (Improbable/Unreal condition) waan ta'eef, haalli kun dhugaa hin taane agarsiisa: qormaata waan hin darbineef abbaan koo na hin badhaasne (I am not awarded).",
+      "formula_and_rules": "Conditional Type II: If + Simple Past, ... would + V1 (Implies present unreal situation)",
+      "shortcut": "Conditional Type II yeroo hunda haala dhugaa hin taane (faallaa) ibsa: 'would reward' -> 'am not awarded'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 9,
+      "section": "Part I: Comprehension - Section Two: Sentence Comprehension",
+      "passage_id": null,
+      "question_text": "Merertu is so kind girl. Her brother is too. The best combination of these two sentences is",
+      "options": {
+        "A": "Merertu is not kind but her brother is.",
+        "B": "Merertu is the kindest girl in the family.",
+        "C": "Her brother is kinder than Merertu",
+        "D": "Merertu is as kind as her brother."
+      },
+      "correct_answer": "D",
+      "explanation": "Lamaanuu (Mareertuunis obboleessi ishees) gara-laafeyyii walqixaa waan ta'aniif, wal-qixxummaa ibsuuf 'as + adjective + as' fayyadamna.",
+      "formula_and_rules": "Positive Comparison (Equality): Subject 1 + be + as + adjective + as + Subject 2",
+      "shortcut": "Jechi 'too' jedhu walqixxummaa agarsiisa -> 'as kind as' filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 10,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "According to the school calendar, our second semester final examination is next week.",
+      "options": {
+        "A": "period",
+        "B": "days",
+        "C": "time table",
+        "D": "subjects"
+      },
+      "correct_answer": "C",
+      "explanation": "'School calendar' jechuun sagantaa yeroo (time table / schedule) barnootaa kan ji'aa ykn waggaa agarsiisuudha.",
+      "formula_and_rules": "Synonym in Context: calendar = time table / schedule",
+      "shortcut": "Calendar = sagantaa yeroo = time table.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 11,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "Animal Husbandry farming helps farmers produce a well improved species of animals and products like meat and milk.",
+      "options": {
+        "A": "Feeding and breeding",
+        "B": "Fattening oxen for meat",
+        "C": "Agriculture",
+        "D": "Animal"
+      },
+      "correct_answer": "A",
+      "explanation": "'Animal Husbandry' jechuun horsiisa beeyladaa (sooruu, kunuunsuufi sanyii fooyyessuu - feeding and breeding) jechuudha.",
+      "formula_and_rules": "Domain Vocabulary: Animal Husbandry = Feeding and breeding of livestock",
+      "shortcut": "'improved species' (sanyii fooyyessuu) jechuun horsiisuu (breeding) waliin walqabata -> A.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 12,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "A computer may have many programs that help to perform different tasks. Example, media player makes plays music.",
+      "options": {
+        "A": "skills",
+        "B": "materials",
+        "C": "parts",
+        "D": "soft-wares"
+      },
+      "correct_answer": "D",
+      "explanation": "Kompiitara keessatti 'programs' (kan akka media player) jechuun 'soft-wares' jechuudha.",
+      "formula_and_rules": "ICT Vocabulary: Computer programs = Softwares",
+      "shortcut": "Media player = program = software.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 13,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "One of the gender stereotypes in our society is regarding men as good role players in the economic activities.",
+      "options": {
+        "A": "equality",
+        "B": "labels",
+        "C": "cultures",
+        "D": "problems"
+      },
+      "correct_answer": "B",
+      "explanation": "'Stereotypes' jechuun ilaalcha dogoggoraa ykn moggaasa (labels) hawaasni saala tokkoof kennu jechuudha.",
+      "formula_and_rules": "Social Vocabulary: Stereotypes = Fixed general images/labels",
+      "shortcut": "Stereotype = moggaasa/ilaalcha murtaa'aa namatti maxxanfamu = labels.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 14,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "This man does not tell you the truth. He is _______ person.",
+      "options": {
+        "A": "unhonest",
+        "B": "inhonest",
+        "C": "dishonest",
+        "D": "mishonest"
+      },
+      "correct_answer": "C",
+      "explanation": "Faallaa jecha 'honest' (amanamaa) uumuuf dursituu (prefix) 'dis-' itti daballa: dishonest.",
+      "formula_and_rules": "Negative Prefixes: dis- + honest = dishonest",
+      "shortcut": "Honest -> dishonest (A, B, D jechoota Ingiliffaa sirrii miti).",
+      "visual_aid": null
+    },
+    {
+      "question_number": 15,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "Products such as cheese, butter, and yogurt are obtained from _______ farming.",
+      "options": {
+        "A": "land",
+        "B": "agricultural",
+        "C": "dairy",
+        "D": "livestock"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu'aaleen aannanii kanneen akka baaduu (cheese), dhadhaa (butter) fi itittuu (yogurt) horsiisa loon aannanii (dairy farming) irraa argamu.",
+      "formula_and_rules": "Vocabulary Collocation: Dairy farming (milk, cheese, butter, yogurt)",
+      "shortcut": "Cheese, butter, yogurt = bu'aalee aannanii = dairy.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 16,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "Iftu keeps her personal _______ very well. She washes her clothes, takes shower, brushes teeth, cleans her room and combs her hair.",
+      "options": {
+        "A": "environment",
+        "B": "hygiene",
+        "C": "education",
+        "D": "age"
+      },
+      "correct_answer": "B",
+      "explanation": "Uffata miicchuu, qaama dhiqachuu, ilkaan rigachuufi rifeensa filachuun qulqullina dhuunfaa (personal hygiene) jedhama.",
+      "formula_and_rules": "Collocation: Personal hygiene = Cleanliness of body and clothes",
+      "shortcut": "'Personal _____' yeroo hunda 'personal hygiene' waliin deema.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 17,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "It rained heavily yesterday. As a result, it caused a big _______ to the crops.",
+      "options": {
+        "A": "temperature",
+        "B": "health",
+        "C": "water",
+        "D": "harm"
+      },
+      "correct_answer": "D",
+      "explanation": "Bokkaan cimaan midhaan irratti miidhaa (harm/damage) guddaa geessisa.",
+      "formula_and_rules": "Collocation: cause harm/damage to something",
+      "shortcut": "'caused a big ____' = miidhaa geessise = harm.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 18,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "Parks are places protected for wildlife _______.",
+      "options": {
+        "A": "conservation",
+        "B": "health",
+        "C": "farmers",
+        "D": "tourism"
+      },
+      "correct_answer": "A",
+      "explanation": "Paarkonni bineeldota bosonaa eeguufi kunuunsuuf (wildlife conservation) iddoowwan eegamaniidha.",
+      "formula_and_rules": "Collocation: Wildlife conservation (protection of wild animals)",
+      "shortcut": "'protected' (eegaman) = kunuunsuu = conservation.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 19,
+      "section": "Part I: Comprehension - Section Three: Vocabulary",
+      "passage_id": null,
+      "question_text": "This road is allowed only for _______ like automobiles, minibuses and motor bicycles.",
+      "options": {
+        "A": "buses",
+        "B": "vehicles",
+        "C": "motors",
+        "D": "drivers"
+      },
+      "correct_answer": "B",
+      "explanation": "Konkolaattonni akka otoomoobilii, miiniibaasiifi doqdoqqee waliigalaan 'vehicles' (konkolaattota) jedhamu.",
+      "formula_and_rules": "Hypernym (General Term): Vehicles -> automobiles, minibuses, motorcycles",
+      "shortcut": "Maqaa waliigalaa konkolaattota hundaa hammate filadhu: vehicles.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 20,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "Power is _______ (Para. 1,)",
+      "options": {
+        "A": "physical",
+        "B": "mind",
+        "C": "knowledge",
+        "D": "skill"
+      },
+      "correct_answer": "C",
+      "explanation": "Keeyyata 1ffaa sarara 2ffaa irratti 'Knowledge is awareness... It is power' jedha. Kanaafuu humni beekumsa (knowledge) dha.",
+      "formula_and_rules": "Direct Textual Evidence (Para. 1, line 1-2)",
+      "shortcut": "'Knowledge is ... It is power' -> Power is knowledge.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 21,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "Which paragraph defines knowledge?",
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 1 and 2"
+      },
+      "correct_answer": "D",
+      "explanation": "Keeyyanni 1ffaan 'Knowledge is awareness of knowing...' jedhee hiika yoo kennu, keeyyanni 2ffaanis 'Therefore, knowledge means broadly... In a narrow sense, it means...' jedhee hiika bal'aafi dhiphoo isaa ibsa.",
+      "formula_and_rules": "Paragraph Function Analysis (Definition markers: 'is', 'means')",
+      "shortcut": "Keeyyata 1ffaa ('Knowledge is...') fi keeyyata 2ffaa ('knowledge means...') lamaanuu hiika kennu -> D.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 22,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "\"He\" paragraph 3 refers to",
+      "options": {
+        "A": "man",
+        "B": "moon",
+        "C": "science",
+        "D": "teacher"
+      },
+      "correct_answer": "A",
+      "explanation": "Keeyyata 3ffaa keessatti 'Man has already known... He has started stepping on other planets' jedha. Bamaqaan 'He' jedhu 'Man' (nama) bakka bu'a.",
+      "formula_and_rules": "Pronoun Reference: 'Man' -> 'He'",
+      "shortcut": "'He' dura hima sana keessa 'Man' qofatu jira.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 23,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "Generally, knowledge is",
+      "options": {
+        "A": "reasoning power",
+        "B": "Science and technology",
+        "C": "physical and intellectual power",
+        "D": "moon in the planet"
+      },
+      "correct_answer": "C",
+      "explanation": "Keeyyata 2ffaa sarara 1ffaa irratti 'Therefore, knowledge means broadly intellectual and physical powers' jedha.",
+      "formula_and_rules": "Synonym Matching: 'Generally' = 'broadly'",
+      "shortcut": "'broadly intellectual and physical powers' = 'Generally, physical and intellectual power'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 24,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "Identify the true statement.",
+      "options": {
+        "A": "Knowledge cuts the mind of a person.",
+        "B": "Physical power is most important.",
+        "C": "Knowledge makes mind grow.",
+        "D": "Power is physical change."
+      },
+      "correct_answer": "C",
+      "explanation": "Keeyyata 3ffaa sarara 1ffaa irratti 'Knowledge sharpens the mind of a person' (Beeksumni sammuu namaa qara/guddisa) jedha.",
+      "formula_and_rules": "Inference / Paraphrasing: 'sharpens the mind' = 'makes mind grow'",
+      "shortcut": "'sharpens the mind' (sammuu qara) jechuun sammuu guddisa (makes mind grow) jechuudha.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 25,
+      "section": "Part I: Comprehension - Section Four: Reading Passage II",
+      "passage_id": "reading_passage_2",
+      "question_text": "Why does man want investigate planet? Because",
+      "options": {
+        "A": "knowledge has sharpened his mind",
+        "B": "science and technology are not important",
+        "C": "man has done nothing to know the world",
+        "D": "the world has become challenging place to live"
+      },
+      "correct_answer": "A",
+      "explanation": "Keeyyata 3ffaa irratti 'Knowledge sharpens the mind of a person for farther want and investigation. Man... has started stepping on other planets' jedha.",
+      "formula_and_rules": "Cause-Effect Linking in Paragraph 3",
+      "shortcut": "Jechoota 'sharpens the mind' fi 'investigation' jedhan walitti firoomsi -> A.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 26,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "He is very short boy in the class. No one is short like him. He is _______ boy.",
+      "options": {
+        "A": "as tall as",
+        "B": "shorter than",
+        "C": "the shortest",
+        "D": "taller than"
+      },
+      "correct_answer": "C",
+      "explanation": "Dareen guutuu keessaa ('in the class') nama tokko adda baasnee yeroo madaallu Superlative Degree ('the + adjective-est') fayyadamna: 'the shortest'.",
+      "formula_and_rules": "Superlative Degree: the + short + -est (used when comparing 3 or more / 'in the class')",
+      "shortcut": "'in the class' (dareen keessaa) waan jedhuuf Superlative ('the -est') filadhu: 'the shortest'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 27,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Sena always wakes up early and runs for 15 minutes. Then she eats her breakfast and _______ to school.",
+      "options": {
+        "A": "went",
+        "B": "goes",
+        "C": "go",
+        "D": "will go"
+      },
+      "correct_answer": "B",
+      "explanation": "Hima kana keessatti gochaalee yeroo hunda raawwataman (Simple Present Tense: wakes, runs, eats) waan ibsuuf, mathima baaqqee 'she' waliin gochima '-es' qabu 'goes' fayyadamna.",
+      "formula_and_rules": "Simple Present Tense (Habitual Action): He/She/It + V1(-s/-es)",
+      "shortcut": "Gochimoota duraa ilaali: 'wakes', 'runs', 'eats' — hundi '-s' qabu. Kanaaf 'goes' filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 28,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "The room _______ by my sister every morning. It is her regular morning task.",
+      "options": {
+        "A": "is cleaned",
+        "B": "is cleaning",
+        "C": "cleans",
+        "D": "clean"
+      },
+      "correct_answer": "A",
+      "explanation": "Hima raawwatamaa (Passive Voice) yeroo ammaa (Simple Present) waan ta'eef ('The room ... by my sister every morning'), caasaa 'is/are + V3' fayyadamna: 'is cleaned'.",
+      "formula_and_rules": "Simple Present Passive: Object + is/am/are + Past Participle (V3) + by + Agent",
+      "shortcut": "'by my sister' (Passive) + 'every morning' (Present) = 'is cleaned'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 29,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "My brother is _______ my sister. They both stand first in rank in their class.",
+      "options": {
+        "A": "cleverer than",
+        "B": "the cleverest",
+        "C": "not as clever as",
+        "D": "as clever as"
+      },
+      "correct_answer": "D",
+      "explanation": "Lamaanuu sadarkaa 1ffaa waan bahaniif ('both stand first'), qaxalummaan isaanii walqixa. Walqixxummaa ibsuuf 'as clever as' fayyadamna.",
+      "formula_and_rules": "Equality Comparison: as + adjective + as",
+      "shortcut": "'both stand first' (lamaanuu 1ffaa) = walqixa = 'as clever as'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 30,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Friend: I have only 5 birr for taxi fee. What would you advise me?\nYou: You _______ go by bus. It costs you less.",
+      "options": {
+        "A": "can",
+        "B": "can't",
+        "C": "shouldn't",
+        "D": "must"
+      },
+      "correct_answer": "A",
+      "explanation": "Qarshii 5 qofa waan qabuuf filannoo ykn dandeettii otoobisii yaabbachuu (possibility/suggestion) ibsuuf 'can' fayyadamna (Hub: filannoo keessa 'should' waan hin jirreef 'can' deebii sirriidha).",
+      "formula_and_rules": "Modal Verbs for Suggestion/Possibility: can + V1",
+      "shortcut": "Qarshii xiqqaa waan qabuuf otoobisiin deemuu ni danda'a ('can') — B fi C hiika faallaa qabu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 31,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Teacher: Gurmessa, you _______ join tutorial class. I know you are doing well in class.\nGurmessa: Thank you teacher. I may try to come.",
+      "options": {
+        "A": "must",
+        "B": "should",
+        "C": "may",
+        "D": "must not"
+      },
+      "correct_answer": "B",
+      "explanation": "Barsiisaan barataa cimaa ta'e tokkoof gorsa (advice/recommendation) yeroo kennu 'should' fayyadama ('you should join...').",
+      "formula_and_rules": "Modal Verb for Advice: should + V1",
+      "shortcut": "Gorsa gaarii barsiisaa (advice) ibsuuf yeroo hunda 'should' filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 32,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Teacher: How often you eat meat?\nYou: _______",
+      "options": {
+        "A": "Yes, I eat",
+        "B": "In the hotel",
+        "C": "Yesterday",
+        "D": "Once a week"
+      },
+      "correct_answer": "D",
+      "explanation": "Gaaffiin 'How often' (si'a meeqa / hammam irra deddeebiin) jedhu deebii irra deddeebii (frequency) kan akka 'Once a week' (torbanitti al tokko) barbaada.",
+      "formula_and_rules": "Question Word 'How often' -> Adverb/Expression of Frequency (once a week, always, etc.)",
+      "shortcut": "'How often' = si'a meeqa = 'Once a week'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 33,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Robi and his brother _______ wear jeans. They are known for that.",
+      "options": {
+        "A": "usually",
+        "B": "never",
+        "C": "sometimes",
+        "D": "often"
+      },
+      "correct_answer": "A",
+      "explanation": "'They are known for that' (Isaan kanaan beekamu) waan jedhuuf, uffata jiinsii uffachuun amala isaanii isa yeroo baay'ee (usually) ti.",
+      "formula_and_rules": "Adverbs of Frequency: usually (80-90%) > often (60-70%) > sometimes (50%) > never (0%)",
+      "shortcut": "'known for that' (kanaan beekamu) = yeroo baay'ee = 'usually'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 34,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Soreti _______ to Jimma five years ago.",
+      "options": {
+        "A": "will go",
+        "B": "has gone",
+        "C": "went",
+        "D": "goes"
+      },
+      "correct_answer": "C",
+      "explanation": "Jechi 'five years ago' (waggaa shan dura) jedhu yeroo darbe (Simple Past Tense) waan agarsiisuuf, gochima V2 ('went') fayyadamna.",
+      "formula_and_rules": "Simple Past Tense: Subject + V2 (Time markers: ago, yesterday, last...)",
+      "shortcut": "Jechi 'ago' jedhu yeroo hunda V2 (Simple Past) barbaada -> 'went'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 35,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "All the students _______ outside when their teacher came to the classroom.",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "was"
+      },
+      "correct_answer": "B",
+      "explanation": "Gochimni lammaffaan 'came' (Simple Past) waan ta'eef, himni jalqabaas yeroo darbe ta'uu qaba. Mathimni 'All the students' hedduu (plural) waan ta'eef 'were' fayyadamna.",
+      "formula_and_rules": "Past Tense Agreement: Plural Subject ('students') + were",
+      "shortcut": "'came' (Past) + 'students' (Plural) = 'were'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 36,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Tibeso was playing while I _______ my assignment in the library.",
+      "options": {
+        "A": "am writing",
+        "B": "was writing",
+        "C": "wrote",
+        "D": "write"
+      },
+      "correct_answer": "B",
+      "explanation": "Gochaaleen lama yeroo darbe keessatti al-tokkotti (wal-faana) raawwatamaa turan yeroo ibsaman ('while'), lamaanuu Past Continuous ('was/were + V-ing') ta'u: 'was writing'.",
+      "formula_and_rules": "Parallel Actions in the Past: Past Continuous + while + Past Continuous",
+      "shortcut": "'was playing while I _____' -> cinaa bitaa 'was + -ing' waan jiruuf mirgas 'was + -ing' ('was writing') godhi.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 37,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "They _______ their work. Now they can go for a game and play.",
+      "options": {
+        "A": "had finished",
+        "B": "has finished",
+        "C": "finished",
+        "D": "have finished"
+      },
+      "correct_answer": "D",
+      "explanation": "Gocha dhiheenya xumuramee bu'aan isaa amma ('Now they can go...') mul'atu ibsuuf Present Perfect ('have/has + V3') fayyadamna. 'They' waliin 'have finished' gala.",
+      "formula_and_rules": "Present Perfect Tense: Subject (I/You/We/They) + have + V3",
+      "shortcut": "Jechi 'Now' jedhu bu'aa ammaa agarsiisa + 'They' (plural) = 'have finished'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 38,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Our father _______ watches Tv. He rather likes to listen to radio.",
+      "options": {
+        "A": "usually",
+        "B": "never",
+        "C": "everyday",
+        "D": "sometimes"
+      },
+      "correct_answer": "B",
+      "explanation": "Raadiyoo dhaggeeffachuu filata ('He rather likes to listen to radio') waan jedhuuf, TV gonkumaa hin ilaalu ('never').",
+      "formula_and_rules": "Adverb of Frequency (0%): never",
+      "shortcut": "Raadiyoo malee TV hin ilaalu -> 'never'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 39,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "We will visit Unity Park if we _______ permission from our parents.",
+      "options": {
+        "A": "got",
+        "B": "gets",
+        "C": "get",
+        "D": "are getting"
+      },
+      "correct_answer": "C",
+      "explanation": "Kun Conditional Sentence Type I waan ta'eef, cinaa 'if' keessatti Simple Present ('get' mathima 'we' waliin) fayyadamna.",
+      "formula_and_rules": "Conditional Type I: Simple Future (will + V1) + if + Simple Present (V1)",
+      "shortcut": "'will visit' (Type I) + 'if we ____' = V1 ('get').",
+      "visual_aid": null
+    },
+    {
+      "question_number": 40,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "Friend: _______ do you play football?\nYou: Every Saturday",
+      "options": {
+        "A": "How often",
+        "B": "How long",
+        "C": "How much",
+        "D": "How many"
+      },
+      "correct_answer": "A",
+      "explanation": "Deebiin 'Every Saturday' (Sanbata hunda) irra deddeebii (frequency) waan ta'eef, gaaffiin 'How often' jedhuun gaafatama.",
+      "formula_and_rules": "Asking about Frequency: How often + do/does + Subject + V1?",
+      "shortcut": "'Every Saturday' = irra deddeebii = 'How often'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 41,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "My friend Ziad, _______ lives in Hawasa, is a Health Officer at health post.",
+      "options": {
+        "A": "who",
+        "B": "that",
+        "C": "whom",
+        "D": "where"
+      },
+      "correct_answer": "A",
+      "explanation": "Bamaqaa walqabsiisaa (Relative Pronoun) nama ('Ziad') bakka bu'ee akka mathimaatti ('lives') tajaajiluufi mallattoo qoodduu (comma) booda galu 'who' qofa ('that' comma booda hin galu).",
+      "formula_and_rules": "Non-defining Relative Clause for People (Subject): Person, + who + Verb",
+      "shortcut": "Nama ('Ziad') + comma (,) booda yeroo hunda 'who' fayyadami ('that' hin galu).",
+      "visual_aid": null
+    },
+    {
+      "question_number": 42,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "The Prime Minister _______ welcomed the delegate. So they felt proud.",
+      "options": {
+        "A": "proud",
+        "B": "proudly",
+        "C": "very proud",
+        "D": "pride"
+      },
+      "correct_answer": "B",
+      "explanation": "Gochima ('welcomed' - akkamitti simate?) ibsuuf dabal-gochima (adverb) '-ly' qabu 'proudly' fayyadamna.",
+      "formula_and_rules": "Adverb of Manner: Adjective + -ly (modifies a verb)",
+      "shortcut": "Gochima ('welcomed') ibsuuf jecha '-ly' qabu filadhu -> 'proudly'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 43,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "If she _______ busy, Bontu would not miss the party.",
+      "options": {
+        "A": "was not",
+        "B": "will not",
+        "C": "were not",
+        "D": "did not"
+      },
+      "correct_answer": "C",
+      "explanation": "Conditional Sentence Type II keessatti, mathima kamiiyyuu (I, he, she, it) waliin 'be' verb yeroo hunda 'were' ta'a: 'If she were not busy'.",
+      "formula_and_rules": "Conditional Type II (Subjunctive): If + Subject + were (not) + ..., Subject + would + V1",
+      "shortcut": "Seera Ingiliffaa keessatti 'If she/he/I' waliin Conditional Type II irratti yeroo hunda 'were' filadhu ('was' hin filatin).",
+      "visual_aid": null
+    },
+    {
+      "question_number": 44,
+      "section": "Part II: Language Focus",
+      "passage_id": null,
+      "question_text": "You must be careful on your exams. Read the instructions _______.",
+      "options": {
+        "A": "carefully",
+        "B": "care",
+        "C": "carefulness",
+        "D": "careful"
+      },
+      "correct_answer": "A",
+      "explanation": "Gochima 'Read' (akkamitti dubbisi?) ibsuuf dabal-gochima (adverb) 'carefully' fayyadamna.",
+      "formula_and_rules": "Verb + Object + Adverb of Manner (-ly)",
+      "shortcut": "Dhuma himaa irratti gochima ('Read') ibsuuf '-ly' barbaachisa -> 'carefully'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 45,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: Can I park here?\nFriend: _______ This site is allowed for parking.",
+      "options": {
+        "A": "you can",
+        "B": "you must not",
+        "C": "you must",
+        "D": "you should"
+      },
+      "correct_answer": "A",
+      "explanation": "Hayyama ('Can I...?') gaafatameef deebii eeyyentaa ('This site is allowed...') kennuuf 'Yes, you can' / 'you can' fayyadamna.",
+      "formula_and_rules": "Asking and Giving Permission: Can I...? -> Yes, you can.",
+      "shortcut": "Gaaffiin 'Can I...' jedhee eegallaan deebiinis 'you can' ta'a.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 46,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "Friend: _______\nYou: I'm a gardener. I take care of plants.",
+      "options": {
+        "A": "Where do you work?",
+        "B": "What is your job?",
+        "C": "When do you work?",
+        "D": "How is your new job?"
+      },
+      "correct_answer": "B",
+      "explanation": "Deebiin 'I'm a gardener' (Ani kunuunsaa biqiltootaati) hojii (occupation) waan ibsuuf, gaaffiin 'What is your job?' jedhu sirriidha.",
+      "formula_and_rules": "Asking about Occupation: What is your job? / What do you do?",
+      "shortcut": "'I'm a gardener' = hojii = 'What is your job?'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 47,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: I think we all are responsible to keep our class clean.\nFriend: _______ Every student has to take part.",
+      "options": {
+        "A": "Sure, that is not the cause",
+        "B": "I totally disagree with you",
+        "C": "I agree with you",
+        "D": "I don't think you so"
+      },
+      "correct_answer": "C",
+      "explanation": "Hiriyyaan kee 'Every student has to take part' (Barataan hundi hirmaachuu qaba) waan jedheef yaada keetti walii galeera ('I agree with you').",
+      "formula_and_rules": "Expressing Agreement: I agree with you",
+      "shortcut": "Hima itti aanu ('Every student has to take part') yaadicha ni deeggara -> 'I agree with you'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 48,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: _______\nFriend: It is keeping our sanitation. It means cleaning our body.",
+      "options": {
+        "A": "Why you keep your personal hygiene?",
+        "B": "When do you take shower?",
+        "C": "How often do you take a shower?",
+        "D": "How do you understand personal hygiene?"
+      },
+      "correct_answer": "D",
+      "explanation": "Deebiin 'It is... It means...' (Hiikni isaa...) waan jedhuuf, gaaffiin waa'ee hubannoo/hiikaa gaafatu 'How do you understand personal hygiene?' sirriidha.",
+      "formula_and_rules": "Asking for Definition/Understanding: How do you understand...?",
+      "shortcut": "'It means...' (Hiikni isaa) jedhee waan deebiseef gaaffii hiika gaafatu D filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 49,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: _______\nFriend: I feel parents should motivate girls to keep schooling.",
+      "options": {
+        "A": "Why do most girls leave schools?",
+        "B": "Have you ever seen a girl at school?",
+        "C": "Do you think girls are good at school?",
+        "D": "What is your opinion about girl's education?"
+      },
+      "correct_answer": "D",
+      "explanation": "Deebiin 'I feel...' (Akka natti dhaga'amutti / Yaadni koo...) jedhee waan jalqabuuf, gaaffiin yaada (opinion) gaafatu D sirriidha.",
+      "formula_and_rules": "Asking for Opinion: What is your opinion about...? -> I feel / I think...",
+      "shortcut": "'I feel...' = yaada dhuunfaa = 'What is your opinion...'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 50,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: How modern computers are differing from old models?\nFriend: _______",
+      "options": {
+        "A": "I understand modern computers are more expensive.",
+        "B": "I understand modern computers are cheap.",
+        "C": "I understand computers are machines.",
+        "D": "I understand the use of a computer."
+      },
+      "correct_answer": "A",
+      "explanation": "Garaagarummaa kompiitara ammayyaafi durii ('differing from old models') ibsuuf bamaqaa dorgommii (Comparative: 'more expensive') kan qabu A sirriidha.",
+      "formula_and_rules": "Comparing Two Things: Comparative Adjective ('more expensive')",
+      "shortcut": "Gaaffiin garaagarummaa ('differing') waan gaafateef deebii dorgommii ('more expensive') qabu A filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 51,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: Have you ever been to Harar?\nFriend: _______",
+      "options": {
+        "A": "To visit its old historical building",
+        "B": "I have never visited Harar.",
+        "C": "Harar is found in Oromia.",
+        "D": "Harar is a beautiful city."
+      },
+      "correct_answer": "B",
+      "explanation": "Gaaffiin 'Have you ever...' (Muuxannoo jireenyaa) jedhuun gaafatame deebii Present Perfect ('I have never...') jedhuun deebi'a.",
+      "formula_and_rules": "Experience Questions: Have you ever + V3? -> Yes, I have / No, I have never...",
+      "shortcut": "'Have you ever...' -> 'I have never...'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 52,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: When do you wash clothes?\nFriend: _______",
+      "options": {
+        "A": "I like washing clothes.",
+        "B": "Every weekend.",
+        "C": "At the weekend.",
+        "D": "At home in the washbasin."
+      },
+      "correct_answer": "B",
+      "explanation": "Gaaffiin 'When do you...' (Simple Present - yeroo hunda yoom?) jedhu gocha irra deddeebii waan gaafatuuf 'Every weekend' (Dhuma torbanii hunda) deebii sirriidha.",
+      "formula_and_rules": "Habitual Time Questions: When do you + V1? -> Every + time",
+      "shortcut": "'When do you...' (amala yeroo hunda) = 'Every weekend'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 53,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: _______\nFriend: Oh, He is so generous and kind. He used to help people in need.",
+      "options": {
+        "A": "How long you know Mr. Kebir Husein?",
+        "B": "When did Mr. Kebir Husein die?",
+        "C": "When was Mr. Kebir Husein born?",
+        "D": "How do you feel about Mr. Kebir Husein?"
+      },
+      "correct_answer": "D",
+      "explanation": "Deebiin amalaafi gaarummaa namichaa ('Oh, He is so generous and kind') waan ibsuuf, gaaffiin ilaalcha/miira gaafatu 'How do you feel about...?' sirriidha.",
+      "formula_and_rules": "Asking for Character/Impression: How do you feel about [Person]?",
+      "shortcut": "Deebiin amala namichaa ibsa; kan yeroo hin gaafanne D qofa.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 54,
+      "section": "Part III: Speaking",
+      "passage_id": null,
+      "question_text": "You: Why is Monday an important day to you?\nFriend: _______",
+      "options": {
+        "A": "I wear clean shirts every Monday.",
+        "B": "Because it is the first day of the week.",
+        "C": "All the days, from Monday to Sunday.",
+        "D": "Three days a week."
+      },
+      "correct_answer": "B",
+      "explanation": "Gaaffiin 'Why' (Maaliif?) jedhuun eegale deebii 'Because...' (Sababni isaas...) jedhuun deebi'a.",
+      "formula_and_rules": "Reason Questions: Why...? -> Because...",
+      "shortcut": "'Why' -> 'Because'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 55,
+      "section": "Part IV: Writing",
+      "passage_id": null,
+      "question_text": "saw/a/fat/in/the/boy/today/school/ I. The correct sentence in word order is:",
+      "options": {
+        "A": "Today I saw in the school a fat boy.",
+        "B": "Today in the school a fat boy I saw,",
+        "C": "I saw a fat boy in the school today.",
+        "D": "I saw a fat boy today in the school."
+      },
+      "correct_answer": "C",
+      "explanation": "Tartiibni jechootaa (Word Order) sirriin Ingiliffaa: Subject (I) + Verb (saw) + Object (a fat boy) + Place (in the school) + Time (today).",
+      "formula_and_rules": "English Word Order: S + V + O + Place (Bakka) + Time (Yeroo)",
+      "shortcut": "Yaadadhu: Bakki ('in the school') yeroo hunda Yeroo ('today') dura dhufa -> C.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 56,
+      "section": "Part IV: Writing",
+      "passage_id": null,
+      "question_text": "In which sentence comma is correctly used?",
+      "options": {
+        "A": "She went to market, bought vegetables and came back home.",
+        "B": "She went to, market, bought vegetables and, came back home.",
+        "C": "She went to market, bought vegetables, and, came back home.",
+        "D": "She went to market, bought vegetables, and came back home."
+      },
+      "correct_answer": "D",
+      "explanation": "Gochaalee sadiifi isaa ol tarreessinu gidduu qoodduu (comma) galchina, akkasumas 'and' dura qoodduu (Oxford comma) ni galchina (ykn A'nis sirrii ta'uu danda'a garuu barnoota kutaa 8ffaa keessatti 'and' dura comma galchuun D filatamaadha).",
+      "formula_and_rules": "Comma in a Series: Action 1, Action 2, and Action 3.",
+      "shortcut": "Gochaalee 3 gidduu qoodduu galchi; 'and' booda qoodduun hin galu (B fi C haqi), 'and' dura kan qabu D filadhu.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 57,
+      "section": "Part IV: Writing",
+      "passage_id": null,
+      "question_text": "What is the correct order of the following sentences so as to give coherent paragraph?\n1. It helps us access information easily and quickly.\n2. Therefore, we need to be very careful of using an internet.\n3. Internet is a very useful technology.\n4. We may get addicted unless we control our usage.\n5. However, it has many disadvantages too.",
+      "options": {
+        "A": "3, 5, 2, 3, 1",
+        "B": "3, 4, 1, 5, 2",
+        "C": "3, 5, 4, 2, 1",
+        "D": "3, 1, 5, 4, 2"
+      },
+      "correct_answer": "D",
+      "explanation": "Tartiibni keeyyataa: Hima ijoo (3: Internet is useful) -> Faayidaa isaa (1: It helps us...) -> Faallaa/Miidhaa isaa (5: However, it has disadvantages) -> Fakkeenya miidhaa (4: We may get addicted) -> Guduunfaa (2: Therefore, we need to be careful).",
+      "formula_and_rules": "Paragraph Coherence: Topic Sentence (3) -> Supporting Detail (1) -> Contrast 'However' (5) -> Detail (4) -> Conclusion 'Therefore' (2)",
+      "shortcut": "Hima xumuraa 'Therefore...' (2) jedhu dhuma irratti kan qabu B fi D qofa; 'However' (5) miidhaa (4) dura dhufuu waan qabuuf D sirriidha.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 58,
+      "section": "Part IV: Writing - Friendly Letter",
+      "passage_id": "writing_letter_1",
+      "question_text": "The writer of this letter is",
+      "options": {
+        "A": "your friend",
+        "B": "Moti Nemera",
+        "C": "unknown",
+        "D": "school teacher"
+      },
+      "correct_answer": "B",
+      "explanation": "Dhuma xalayichaa irratti maqaan barreessaa 'Moti Nemera' jedhamee barreeffameera.",
+      "formula_and_rules": "Friendly Letter Parts: Signature/Name at the bottom indicates the sender/writer",
+      "shortcut": "Dhuma xalayichaa ilaali: 'Moti Nemera'.",
+      "visual_aid": null
+    },
+    {
+      "question_number": 59,
+      "section": "Part IV: Writing - Friendly Letter",
+      "passage_id": "writing_letter_1",
+      "question_text": "What would be written on Label number \"1\"?",
+      "options": {
+        "A": "Date",
+        "B": "Greeting",
+        "C": "Writer's address",
+        "D": "Name and signature"
+      },
+      "correct_answer": "C",
+      "explanation": "Xalayaa hiriyyummaa (Friendly/Informal Letter) keessatti gubbaa gara mirgaatti bakka [1] irratti teessoon barreessaa (Writer's address) barreeffama.",
+      "formula_and_rules": "Informal Letter Format: Top Right [1] = Writer's Address -> [2] = Date",
+      "shortcut": "Gubbaa mirgaa (1ffaa) = Teessoo barreessaa (Writer's address); 2ffaa = Guyyaa (Date).",
+      "visual_aid": null
+    },
+    {
+      "question_number": 60,
+      "section": "Part IV: Writing - Friendly Letter",
+      "passage_id": "writing_letter_1",
+      "question_text": "What would be written on Label number \"2\"?",
+      "options": {
+        "A": "Date",
+        "B": "friend's name",
+        "C": "School name",
+        "D": "greeting"
+      },
+      "correct_answer": "A",
+      "explanation": "Teessoo barreessaa ([1]) jalatti gubbaa gara mirgaatti bakka [2] irratti guyyaan (Date) barreeffama.",
+      "formula_and_rules": "Informal Letter Format: Date comes immediately below the Writer's Address",
+      "shortcut": "Teessoo (1) jalatti kan dhufu Guyyaa (Date) dha.",
+      "visual_aid": null
+    }
+  ]
+}
