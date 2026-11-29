@@ -1,0 +1,25 @@
+{
+  "year": 2017,
+  "subject": "afaan-oromoo",
+  "status": "ready",
+  "questions": [
+    {
+      "number": 1,
+      "passage": "Dubbisa yoo qabaate asitti barreessi; yoo hin qabaanne null godhi.",
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffiin 1ffaa asitti barreeffama?",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "D",
+      "explanation": "Ibsa deebii sirrii asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    }
+  ]
+}
