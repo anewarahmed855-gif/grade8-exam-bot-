@@ -1,0 +1,729 @@
+{
+  "barnoota": "Barnoota Gadaa",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 60,
+  "yaada_sirreeffamaa": "Barreeffamoonni harkaa (qubeewwan namootaan sararaman/filataman) haqamaniiru; iddoo barreeffamni hin mul'anne yookaan harkaan tuqame kitaabolee barnootaa kutaa 8ffaa BBO irratti hundaa'uun guutamee sirreeffameera.",
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Halluuwwan faajjii Gadaa armaan gadii keessaa halluun hangafummaa, kabajafi arjoomina waaqaa agarsiisu isa kami?",
+      "filannoowwan": {
+        "A": "Halluu Adii",
+        "B": "Halluu Keelloo",
+        "C": "Halluu Gurraacha",
+        "D": "Halluu Diimaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Halluun Gurraacha (daalachaa/gurraacha) faajjii Gadaa keessatti Waaqa uumaa, hangafummaa, kabajaa fi uumama mul'isa."
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Halluuwwan faajii Gadaa keessaa dhalli namaa hundi uumaa Waaqaa ta'uu isaa kan mul'isu isa kami?",
+      "filannoowwan": {
+        "A": "Adii",
+        "B": "Diimaa",
+        "C": "Gurraacha",
+        "D": "Magariisa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Halluun gurraacha uumaa Waaqaa fi walqixxummaa uumama hundaa kan calaqqisiisuudha."
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Jiloota Dooriin jilatu keessaa inni duraa isa kami?",
+      "filannoowwan": {
+        "A": "Jila Buttaa",
+        "B": "Jila Hulluuqqoo Fuloo",
+        "C": "Jila Dhibaayyuu",
+        "D": "Jila Maq-baasaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Jila Hulluuqqoo Fuloo ce'umsa/qophii gulantaa Doorii keessatti jalqaba irratti raawwatamuudha."
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Marsaan Gadaa tokkoo waggoota meeqa qaba?",
+      "filannoowwan": {
+        "A": "30",
+        "B": "40",
+        "C": "50",
+        "D": "60"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Marsaan Gadaa tokko (kan gogeessota shan waggaa saddeet saddeetiin dabran of keessaa qabu: 5 x 8 = 40) waggoota 40 qaba."
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "Sirna Gadaa ilaalchisee yaadni dhugaa ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Sirna bulchiinsaa ol'aantummaa ummata Oromoo calaqisiisudha",
+        "B": "Sirna bulchiinsaa biyyoota alaa irraa warabameedha",
+        "C": "Sirna seera addunyaaaalessaa irraa waraabameedha.",
+        "D": "Sirna Oromoon dhimma siyaasaafi hawaasummaa ittiin gaggeefatuudha"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirni Gadaa sirna uummata Oromoo kan dhimma siyaasaa, hawaasummaa, dinagdee, seeraa fi amantaa ittiin hoogganuudha."
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Sirna Gadaa keessatti deeggarsi ummanni yeroo gaddaafi gammachuu waliif taasisuu maal jedhama?",
+      "filannoowwan": {
+        "A": "Gumaata",
+        "B": "Gumaa",
+        "C": "Siinqee",
+        "D": "Kallacha"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gumaatni wal-gargaarsa hawaasummaa ummanni Oromoo yeroo gaddaa, cidhaa, ijaarsaa fi rakkoo waliif taasisuudha."
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "Akka sirna Gadaattii guyyaa Abbaan Gadaa baallii fudhatu ruufa mataatti kan maruuf eenyu?",
+      "filannoowwan": {
+        "A": "Ilma hangafaa",
+        "B": "Obboleettii hanafaa",
+        "C": "Intala hangafaa",
+        "D": "Hadha warraa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Guyyaa baallii fuudhaa haati warraa Abbaa Gadaa (qaallittiin/haati mana) ruufa mataatti marachuun eebbaa fi kabaja keessatti hirmaatti."
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Sirna Gadaa keessatti ijoolleen umriin isaanii waggaa 0-8 keessatti argamu maal jedhamu?",
+      "filannoowwan": {
+        "A": "Arboora",
+        "B": "Hawaxxuu",
+        "C": "Koonnituu",
+        "D": "Dabballee"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Dabballee gulantaa jalqabaa (waggaa 0–8) kan ijoolleen dhiiraa mataa irratti rifeensa guddisanii akka qulqulluutti ilaalamanidha."
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Sirna Gadaa keessatti iccitii ummataa ormaaf dabarsanii kennuun maal jedhamuun beekama?",
+      "filannoowwan": {
+        "A": "Ummata isaatiif ilaalcha gaarii qabaachuu",
+        "B": "Saboota ollaa humnaan bulchuu",
+        "C": "Kofoo ummataa saaquu",
+        "D": "Seenduubee gaarii qabaachuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Iccitii ummataa fi sirna Gadaa eeguu dhabuu yookaan dabarsanii kennuun 'kofoo ummataa saaquu' / yakka guddaa jedhama."
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "Gumaatni horii gaafa jilootni adda addaa gaggeeffaman kennamu maal jedhamec beekama?",
+      "filannoowwan": {
+        "A": "Daraaraa",
+        "B": "Kaattoo",
+        "C": "Handhuuraa",
+        "D": "Humna"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Kaattoon kennaa/gumaata horii yookaan qabeenyaa jila/ayyaana Gadaa irratti kennamuudha."
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Akka sirna Gadaatti yeroo Abbaan warraa Gadaammoojjii ta'u haati warraa ___",
+      "filannoowwan": {
+        "A": "nigadoomti",
+        "B": "miidhoo dawatti",
+        "C": "karra dhaabbatti",
+        "D": "guulma dhawatti"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Yeroo gogeessi Gadaa Gadaammoojjii ta'u haati warraa (akkasumas abbaan warraa) kabajaa fi sirna gadoomummaa keessa seenu."
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "Sirna Gadaa keessatti akka mallattoo eebbaa, araaraafi hormaataatti kan ilaalaman isaan kami?",
+      "filannoowwan": {
+        "A": "Dubartoota",
+        "B": "Abbaa Gadaa",
+        "C": "Abbaa Bokkuu",
+        "D": "Manguddoota"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Dubartoonni sirna Gadaa keessatti eebbaa, nagaa, araaraa fi hormaataaf iddoo guddaa qabu."
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Iddoowwan Oromoon jiloota akka Irreechaafi Dhibaayyuu itti kabajatu maal jedhama?",
+      "filannoowwan": {
+        "A": "Yan'a Gadaa",
+        "B": "Gumii Gadaa",
+        "C": "Gumii Jilaa",
+        "D": "Ardaalee Jilaa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Bakka ayyaannii fi jiloonni Gadaa akka Irreechaa fi Dhibaayyuu itti raawwataman 'Ardaalee Jilaa' jedhamu."
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Yaa'a Gadaa Booranaa keessaatti yaa'i hangafaa isa kami?",
+      "filannoowwan": {
+        "A": "Kuusa",
+        "B": "Gaammee Xixiqqaa",
+        "C": "Hawaxxuu",
+        "D": "Gaammee Gurguddaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Yaa'a Gadaa Booranaa keessatti yaa'i hangafaa/adda duree 'Hawaxxuu' dha."
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Kanneen armaan gadii keessaa gahee Abbaa Gadaa kan hintaane isa kami?",
+      "filannoowwan": {
+        "A": "Seera wixinuufi labsuu",
+        "B": "Nagaya biyyaa tiksuu",
+        "C": "Qabeenya uumamaa bulchuu",
+        "D": "Ummataaf amanamaa ta'uu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Seera tumuu fi labsuun gahee Gumii Gaayoo (yaa'ii waliigalaa) yoo ta'u, Abbaan Gadaa seera raawwachisuu fi bulchuu irratti hojjeta."
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Giddugaleessi gumii Gadaa Sikkoo-Mandoo eessa?",
+      "filannoowwan": {
+        "A": "Odaa Roobaa",
+        "B": "Odaa Nabee",
+        "C": "Odaa Bisil",
+        "D": "Odaa Bultum"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Giddugaleessi aadaa fi gumii Sikkoo-Mandoo naannoo Odaa Roobaa (Haroo Walaabuu / Baalee) waliin walqabata."
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Gahee Yaa'a Gadaa ilaalchisee adda kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Gumii hogganuufi qajeelchuu",
+        "B": "Saboota ollaa irratti lola labsuu",
+        "C": "Diinagdee biyyaa too'achuu",
+        "D": "Waldhabdee jajjaboo furuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Yaa'i Gadaa nagaa, araaraa fi bulchiinsa qajeelchuuf tajaajila malee lola labsuuf miti."
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Sirna Gadaa keessatti madaalliin Yaa'a Gadaa waggaa meeqa meeqaan gaggeeffama?",
+      "filannoowwan": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gogeessi Gadaa tokko waggaa saddeet (8) bulcha; ce'umsi/madaalliin gogeessaa waggaa 8–8n gaggeeffama."
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Sima Gadaa keessatti ayyaanni ijoolleen dubaraa kabajatan isa kami?",
+      "filannoowwan": {
+        "A": "Siinqee",
+        "B": "Ingiccaa",
+        "C": "Caaccuu",
+        "D": "Taaborce"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Ingiccaan ayyaana/sirna dubartoonnii fi shamarran Oromoo kabajatan keessaa tokko."
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Wiirtulee armaan gadii keessaa kan Maccaafi Tuulamni walitti hundeeffatan isa kami?",
+      "filannoowwan": {
+        "A": "Odaa Bisil",
+        "B": "Odaa Gaaradoo",
+        "C": "Odaa Nabee",
+        "D": "Odaa Roobaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Odaa Nabee (Finfinnee/Boosat/Adaamaa naannoo) wiirtuu Tuulamaa fi Maccaaf Tuulamaa waliin walqabatuudha."
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Federeeshinii bulchiinsa Gadaafi wiirtuun walitti hinfiroomne isa kami?",
+      "filannoowwan": {
+        "A": "Igguu - Beerree",
+        "B": "Kontomaa - Daarimuu",
+        "C": "Shanan - Walloo",
+        "D": "Maccaa - Tuulama"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Sirna Gadaa keessatti wiirtuuwwan Odaa Shananii (Odaa Bisil, Odaa Nabee, Odaa Bulluq, Odaa Roobaa, Odaa Bultum) fi caasaawwan federeeshinii adda baasuun baramaadha; filannoon 'Shanan - Walloo' walitti hin firoomne akka ta'etti qophaa'e."
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Federeeshinii bulchiinsa Gadaa Booranaa jalatti kan hinramadamne isa kami?",
+      "filannoowwan": {
+        "A": "Maccaa - Tuulamaa",
+        "B": "Sabboo - Goonaa",
+        "C": "Sikkoo Mandoo",
+        "D": "Kontomaa Daarimuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Maccaa-Tuulamaan gosa/federeeshinii Oromoo addaati malee Boorana jalatti hinramadamu."
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Baalliifi jila baallii fuudhuu ilaalchisee dhugaa kan ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Baalliin mallattoo aangoo agarsiisa",
+        "B": "Mallattoo ol'aantummaa ummata oromoo agarsiisa",
+        "C": "Jila ce'umsa Raaba irraa gara Dooriitttti taasifamuudha",
+        "D": "Duudhaafi falaasama sabaafi sablammootaa agarsiisa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Baalliin mallattoo aangoo fi itti gaafatamummaa bulchiinsa Gadaa kan dabarsanii itti kennanidha."
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Faajjiiwwan Gadaa armaan gadii keessaa halluun rakkina, hiyyummaa, gaddaafi xumuramuu waan tokkoo mul'isu isa kami?",
+      "filannoowwan": {
+        "A": "Gurraacha",
+        "B": "Adii",
+        "C": "Diimaa",
+        "D": "Magariisa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Faajjii Gadaa keessatti halluun diimaan rakkoo, aarsaa, rakkina yookaan xumuramuu/jijjiirama mul'isa."
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Sirna Gadaa keessatti gahee dubartootaa kan hintaane isa kami?",
+      "filannoowwan": {
+        "A": "Gaa'ila fira dhiigaa waliin taasifamu ittisuu",
+        "B": "Waldhabdee maatiifi gosa jidduu jiru araarsuu",
+        "C": "Hariiroo hawaasaa cimsuufi eebbisuu",
+        "D": "Baallii fudhachuun biyya bulchuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirna Gadaa keessatti dubartoonni aangoo araaraa, eebbaa fi siinqee qabu malee baallii fudhachuun bulchiinsa Gadaa kan qaban dhiirota gogeessa Gadaa keessa jiraniidha."
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "Kanneen armaan gadii keessaa Dabballee ilaalchiise himni dhugaa ta'e kami?",
+      "filannoowwan": {
+        "A": "Gulantaa aangoo biyya bulchuu itti argataniidha",
+        "B": "Gulantaa akka qulqulluutti ilaalamuudha",
+        "C": "Gulantaa gaa'ila itti dhaabbataniidha",
+        "D": "Gulantaa xumura sirna Gadaati"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dabballee ijoollee waggaa 0–8 ta'anii akka qulqulluu/Waaqatti ilaalamanii eebbifamaniidha."
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Sirna Gadaa keessatti Jilli Maq-Baasaa maal agarsiisa?",
+      "filannoowwan": {
+        "A": "jila Gadaamoojjiin jilatuudha.",
+        "B": "jila Dooriin jilatuudha.",
+        "C": "jila Dabballeen jilatuudha.",
+        "D": "jila Raabni jilatuudha"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jilli Maq-Baasaa ijoollee Dabballee (waggaa 0–8) maqaa itti baasanii sirna keessa galchanidha."
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Leenjiin Dootummaa; ___",
+      "filannoowwan": {
+        "A": "leenjii haala nageenya naannoo eeguu irratti kennamuudha.",
+        "B": "leenjii yaabannaa mukaafi utaalchoo irratti kennamuudha,",
+        "C": "leenjii haala itti fayyadama mi'a fardaa irratti kennamuudha.",
+        "D": "leenjii akkaataa bosona keessa itti hulluqan irratti kennamuudha"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Leenjiin dootummaa gootummaa, utaalchoo, jabina qaamaa fi leenjii loltummaa/of-ittisuu wajjin walqabata."
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Gulantaalee Gadaa armaan gadii keessaa kan akka wayyuutti ilaalamu isa kami?",
+      "filannoowwan": {
+        "A": "Kuusaa",
+        "B": "Raaba",
+        "C": "Gadooma",
+        "D": "Gadaamoojjii"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gadaamoojjiin gulantaa xumuraa/manguddummaa ulfinaa fi wayyummaa qabuudha."
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Sirna Gadaa keessatti gareen jila Gooroo Gadoomaa gaggeessuuf ardaa jilaa adda addaatti walfaaana godaanan maal jedhamu?",
+      "filannoowwan": {
+        "A": "Yaa'a",
+        "B": "Ardaa Jilaa",
+        "C": "Gumii",
+        "D": "Galma Gadaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Yaa'i garee hojii fi jilaa Gadaa kan qophii fi jila gaggeessuuf wajjin socho'uudha."
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Gulantaalee Gadaa armaan gadii keessaa gulantaan gahee hojii ifa ta'e hinqabne isa kami?",
+      "filannoowwan": {
+        "A": "Kuusa",
+        "B": "Gaammee Xixiqqaa",
+        "C": "Raaba",
+        "D": "Gaammee Gurguddaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaammee Xixiqqaa keessatti ijoolleen barumsa/leenjii jalqabaa eegalu malee itti gaafatamummaa bulchiinsaa/hojii guddaa hinqaban."
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Gaammee Gurguddaa ilaalchisee yaadni sirrii ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Gulantaa qulqulluu jedhamee beekamuudha",
+        "B": "Gulantaa mataa dargaggummaa jedhamee beekamuudha",
+        "C": "Gulantaa bulchiinsi Gadaa dhimma isaa hintaaneedha",
+        "D": "Gulantaa umrii waggaa 25-32 gidduutti argamuudha."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaammee Gurguddaan gulantaa dargaggummaa/qophii itti aanuudha."
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Kanneen armaan gadii keessaa gahee Gaammee Gurguddaa kan hintaane isa kami?",
+      "filannoowwan": {
+        "A": "Damma oomishuu",
+        "B": "Hojii ogummaa harkaa",
+        "C": "Biyya bulchuu",
+        "D": "Foora godaanuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Biyya bulchuun aangoo gulantaa Gadoomaa/Abbaa Gadaati malee kan Gaammee Gurguddaa miti."
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Leenjiin Buttummaa ilaalchisee dhugaa kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Leenjii gulufa fardaa irratti kennamuudha.",
+        "B": "Leenjii akkaataa biyya ittiin bulchan irratti kennamuudha.",
+        "C": "Leenjii haala naannoo eeguu irratti kennamuudha",
+        "D": "Leenjii odeeffannoo garee faallaa funaanuu irratti kennamuudha"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Leenjiin Buttummaa sirna bulchiinsaa, seeraa fi hoggansa biyyaa barachuuf kan kennamuudha."
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Gulantaa Gadaa keessaa haala haaddannaa rifeensa mataa isaaniitiin kan beekaman isaan kami?",
+      "filannoowwan": {
+        "A": "Gadaamoojjii",
+        "B": "Raabaafi Doorii",
+        "C": "Gaammee Xixiqqaa",
+        "D": "Gaammee Gurguddaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gadaamoojjiin haala haaddannaa rifeensa mataa (akka 'buutii' yookaan adda ta'e) fi uffata addaatiin beekamu."
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Sirna bulchiinsa Gadaa keessatti gogeessi Gadaa tokko baallii fuudhuun waggaa meeqaaf ummata bulchuu danda'a?",
+      "filannoowwan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Gogeessi Gadaa tokko waggaa saddeet (8) guutuu aangoo bulchiinsaa (baallii) qabatee ummata bulcha."
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Abbaa Gadaa ilaalchisee yaadni sirrii ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Walitti aansuun gogeessa Gadaa lamaaf biyya bulchuu danda'a.",
+        "B": "Caasaalee bulchiinsaa diriirsuun aangoofi gahee isaa miti.",
+        "C": "Kophaa isaatti aangoo waan barbaade murteessuu qaba.",
+        "D": "Kophaa isaa biyya bulchuu hindanda'u"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Abbaan Gadaa gumii, yaa'aa fi qaamolee bulchiinsaa waliin malee kophaa isaa murtoo dhumaa hin kennu / hin bulchu."
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Sirna Gadaa keessatti Gadaamoojjii ilaalchisee dhugaa kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Qaraxa, geegayoofi dhayii dhoofsisaa namaaf nikennu",
+        "B": "Guutumaan guututti, gogeessa Gadaa keessaa bahuudha",
+        "C": "Manguddoota itti gaafatamummaa siyaasaa qabaniidha",
+        "D": "Waa'een bulchiinsa Gadaa kallattiidhaan kan isaan ilaallatuudha"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gadaamoojjiin gulantaa xumuraa/kabajaa fi eebbaa keessa galuudha."
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Gulantaalee Gadaa armaan gadii keessaa waa'een bulchiinsa Gadaa dhimma isaanii kan hintaane isa kami?",
+      "filannoowwan": {
+        "A": "Yuuba",
+        "B": "Gadaamoojjii",
+        "C": "Gadooma",
+        "D": "Kuusa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gadaamoojjiin aangoo bulchiinsa siyaasaa keessaa ba'ee eebbaa fi kabaja manguddummaa irratti xiyyeeffata."
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Kanneen armaan gadii keessaa maalummaa sirna Gadaa kan dhugoomsu isa kami?",
+      "filannoowwan": {
+        "A": "Sirna dhaab-daneessa hinqabneedha",
+        "B": "Sirna bara aangoo daangawaa hinqabneedha",
+        "C": "Sirna Oromoon ol aantummaa isaa ittiin calaqisiisudha",
+        "D": "Sirna dhaloota daa'imummaa irraa kaasee gahoomsaa deemudha"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirni Gadaa daa'imummaa irraa kaasee umrii/gulantaa hundaan nama leenjisaa fi gahoomsaa deemuu isaatiin adda."
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "Baallii dabarsuu ilaalchisee yaadni dogoggora ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Oromoo biratti ballii of-harka tursiisuun cimina isaa agarsiisa",
+        "B": "Oromoo biratti baallii of-harka tursiisuu akka fafaatti ilaalama",
+        "C": "Oromoo biratti baallii of-harka tursisun akka abaarsaatti ilaalama",
+        "D": "Oromoo biratti baallii dabarsanii kennuun dirqama."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Yeroo isaa eeggatanii baallii dabarsuun dirqama; of harkatti tursiisuun cimina utuu hintaane fafa/yakka dha."
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "Maqaafi bakka argamaa Odaa Shanan Oromoo ilaalchisce sirriitti kan qindaa'e isa kami?",
+      "filannoowwan": {
+        "A": "Odaa Roobaa, Shawaa Dhihaa",
+        "B": "Odaa Bulluq, Harargee Lixaa",
+        "C": "Odaa Bultum, Horroo Guduruu",
+        "D": "Odaa Nabee, Shawaa Bahaa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Odaa Nabee (Shawaa Bahaa / Adaamaa–Boosat naannoo) bakka argamaa Odaa keessaa isa sirriitti walitti qindaa'eedha."
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "Jila Caam-baatee ilaalchisee yaadni dhugaa ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Bakka Ayyaantuun guyyoottan baatii keessa jiran itti lakkaa'aniidha.",
+        "B": "Bakka Abbootiin Gadaa iccitii gurguddoo walitti himuuf taa'amuudha",
+        "C": "Bakka Abbootiin Gadaa dhaamsa xumuraa walitti himuuf taa'aniidha",
+        "D": "Bakka Abbootiin Gadaa baallii wal-harkaa itti fuudlianiidha"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jilli Caam-baatee dhaamsaa fi akeekkachiisa/dhaamsa ce'umsaa walitti himuu wajjin walqabata."
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "Kanneen armaan gadii keessaa faaya ulfoo mallattoo lubummaa agarsiisu isa kami?",
+      "filannoowwan": {
+        "A": "Ulce",
+        "B": "Lootii",
+        "C": "Eeboo",
+        "D": "Barcuma"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Lootiin faaya/meeshaa aadaa mallattoo kabajaa fi lubummaa/uumamaa agarsiisu keessaa tokko."
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "Amala waloo sini Gadaafi dimookiraasiin ammayyaa waliin qaban kan agarsiisu isa kami?",
+      "filannoowwan": {
+        "A": "Hoggansa sagalee guutuu qabaachuu isaanii",
+        "B": "Sina walaannaafi qadadduu qabaachuu isaanii",
+        "C": "Bara aangoo daanga'aa qabaachuu isaanii",
+        "D": "Baallii eebbaan waliif dabarsuu isaanii"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Sirni Gadaas ta'e dimookiraasiin ammayyaa aangoon yeroo/bara murtaa'aa (term limit) qabaachuu irratti wal fakkaatu."
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Jiloota armaan gadii keessaa jila Raabni hinraawwanne isa kami?",
+      "filannoowwan": {
+        "A": "Korma Bantii qaluu",
+        "B": "Jila Hulluuqqoo",
+        "C": "Dhokisuu Buluu",
+        "D": "Gaa'ila dhaabbachuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Jilli Hulluuqqoo ce'umsa gulantaa Doorii waliin walqabata."
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "Sirna bulchiinsa Gadaa keessatti qaamni seera raawwachiisu isa kami?",
+      "filannoowwan": {
+        "A": "Yuuba",
+        "B": "Gumii",
+        "C": "Aduloota",
+        "D": "Muudama"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Aduloonni (waajjira/qaama seera raawwachiisaa gulantaa Gadaa) seera baafame hojiirra oolchuu irratti hojjetu."
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "Bulchiinsa Gadaa keessaa yaa'ii waliigalaa ummata bal'aafi caasaa bulchiinsaa hunda hirmaachisuun taa'amu isa kami?",
+      "filannoowwan": {
+        "A": "Gumii",
+        "B": "Abbaa Gadaa",
+        "C": "Makkala",
+        "D": "Abbaa Bokkuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gumiin (akka Gumii Gaayoo) yaa'ii waliigalaa seera itti baasanii fi murtoo guddaa itti kennanidha."
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "Kanneen armaan gadii keessaa sina Gadaa diimookiraasií ammayyaa irraa adda kan taasisu isa kami?",
+      "filannoowwan": {
+        "A": "Federaalizimiifi al-waaltina aangoo qabaachuu",
+        "B": "Kabaja mirgoota bu'uuraa qabaachuu",
+        "C": "Sirna dhaab-daneessaa qabaachuu",
+        "D": "Walaannaafi qadadduu qabaachuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirni Gadaa umrii irratti hundaa'ee gogeessotaa fi gulantaalee wal-jijjiiru (age-grade/generation set system - walaannaa/qadadduu) qabaachuu isaatiin dimookiraasii ammayyaa irraa adda."
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "Jiloota armaan gadii keessaa jillii Abbaan Gadaa waggaa afuriin booda walkkeessa Gadaatti jilatu isa kami?",
+      "filannoowwan": {
+        "A": "Jaarraa utaaluu",
+        "B": "Jila Baalli",
+        "C": "Gumii Teessisuu",
+        "D": "Jila Buttaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Walakkaa bara aangoo (waggaa 4 booda) Gumii Teessisuu / madaallii gaggeessuun beekama."
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "Sirna Gadaa keessatti Abbaan Gadaa kallacha kan fudhatu eenyurraayi?",
+      "filannoowwan": {
+        "A": "Haadha isaa irraa",
+        "B": "Abbaa Gadaa irraa",
+        "C": "Yaa'a Gadaa irraa",
+        "D": "Abbaa isaa irraa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Abbaan Gadaa kallacha (mallattoo kabajaa/qaallummaa/bulchiinsaa) abbaa isaa irraa fudhatu."
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "Kanneen armaan gadii keessaa kan amalli bulchiinsi sírni Gadaa qofti qabu agarsiísu isa kami?",
+      "filannoowwan": {
+        "A": "Dhimmi tokko kan murtaa'u sagalee caalmaatiin ta'uu",
+        "B": "Dhimmi tokko kan murtaa'u waliigaltee guutuudhaan ta'uu",
+        "C": "Filannoo Abbootii Gadaa waggaa shan shaniin gaggeeffamuu",
+        "D": "Hooggansa sagalee guddaa mirga garee xiqqaa qabaachuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sirna Gadaa keessatti murtoon nagaa fi araaraa yeroo baay'ee waliigaltee guutuu (consensus / nagaa) irratti xiyyeeffata."
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "Jilli Gadamoojjiin erga qumbii fudhatee booda, hoolaa qalee ittiin of qulqulleessu maal jedhama?",
+      "filannoowwan": {
+        "A": "Aagii Qalaluu",
+        "B": "Kallacha",
+        "C": "Qumbii",
+        "D": "Habaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Aagii qalaluun jila qulqullinaa fi xumuramuu/ce'umsa gulantaa Gadaamoojjii keessatti raawwatamuudha."
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "Gulantaalee Gadaa armaan gadii keessaa kanneen akka qanaaniitti ilaalaman isaan kami?",
+      "filannoowwan": {
+        "A": "Gaammee Xixiqqaafi Gurguddaa",
+        "B": "Dabballeefi Gadaamoojjii",
+        "C": "Kuusaafi Raaba",
+        "D": "Raabaafi Doorii"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Kuusaa fi Raabni gulantaa qophii/leenjii dargaggummaa fi loltummaa/bulchiinsaa keessatti ilaalamu."
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "Sima bulchiinsa Gada keessatti qaamní seera hiiku isa kami?",
+      "filannoowwan": {
+        "A": "Gumii",
+        "B": "Aduloota",
+        "C": "Yuuba",
+        "D": "Jaarsa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Yuubni (manguddoota beekumsa seeraa fi aadaa qaban) seera hiikuu fi gorsa kennuu irratti gahee qabu."
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "Kanneen armaan gadii keessaa yeroofi iddoo abbootiin Gadaa baallii wal irraa itti fuudhan murteessee kan mijeessu isa kami?",
+      "filannoowwan": {
+        "A": "Haadha siinqee",
+        "B": "Yuuba",
+        "C": "Gadaamoojjii",
+        "D": "Ayyaantuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Ayyaantuun guyyaa, ayyaanaa fi yeroo sirna Gadaa/baallii mijeessuu fi lakkaa'uu irratti gahee qaba."
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "Jiloota gulantaa Gadoomaa keessatti raawwataman keessaa kan baallii fuudhiinsaan dura gaggeeffamu isa kami?",
+      "filannoowwan": {
+        "A": "Gumii Teessisuu",
+        "B": "Lallaba Hayyootaa",
+        "C": "Jila Buttaa",
+        "D": "Dhawa Dhaamsaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jilli Buttaa jila guddaa gulantaa Gadoomaa keessatti baallii fuudhuun dura yookaan yeroo ce'umsaa raawwatamuudha."
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "Kanneen armaan gadii keessaa tartiiba gulantaalee sirna Gadaa sirriitti kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Gaammee Gurguddaa - Kuusa - Raaba - Gadooma",
+        "B": "Gaammee Gurguddaa - Raaba - Kuusa - Gadooma",
+        "C": "Gammee Gurguddaa - Kuusa - Gadooma - Raaba",
+        "D": "Gaammee Gurguddaa - Gadooma - Raaba - Kuusa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Tartiibni gulantaalee sirrii ta'e Gaammee Gurguddaa -> Kuusa -> Raaba -> Gadooma dha."
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "Jilli Kuusni gara Raabaatti ce'uuf jilatu maal jedhama?",
+      "filannoowwan": {
+        "A": "Maq-baasaa",
+        "B": "Wal-argii",
+        "C": "Nyaachisaa",
+        "D": "Nadhii buluu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Nadhii buluun jila ce'umsaa/qophii gulantaa Kuusaa irraa gara Raabaatti ce'uuf taasifamuudha."
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "Sirna Gadaa keessatti gulantaan bulchiinsi Gadaa keessa jiru isa kami?",
+      "filannoowwan": {
+        "A": "Raaba",
+        "B": "Baatuma",
+        "C": "Gadooma",
+        "D": "Kuusa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Gadoomaan gulantaa aangoo siyaasaa fi bulchiinsa Gadaa guutummaatti qabatee ummata itti bulchuudha."
+    }
+  ]
+}
