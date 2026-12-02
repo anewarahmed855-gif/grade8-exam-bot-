@@ -1,0 +1,971 @@
+{
+  "exam_title": "Qorumsa Barnoota Gadaafi Lammummaa Kutaa 8ffaa Bara 2016",
+  "subject_code": "04",
+  "year_ec": 2016,
+  "grade": 8,
+  "total_questions": 60,
+  "handwriting_removed": true,
+  "textbook_restored_missing_parts": true,
+  "questions": [
+    {
+      "question_number": 1,
+      "question": "Kanneen asiin gadii keessaa ibsama gaarummaa (virtue/kindness) kan ta'e isa kami?",
+      "options": {
+        "A": "Haqummaa",
+        "B": "Ofittummaa",
+        "C": "Oftuulummaa",
+        "D": "Xawalwaallummaa"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Haqummaan (fairness/justice) amala gaarii hawaasaa kan ibsuudha. Ofittummaa, oftuulummaa fi xawalwaallummaan amala gaarii miti. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Amala gaarummaa -> Haqummaa, garalaafummaa, amanamummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 2,
+      "question": "Qajeeltoowwan gaarummaa asiin gadii keessaa namootaaf yaaduufi miira isaanii hubachuu kan ibsu kami?",
+      "options": {
+        "A": "Arjummaa",
+        "B": "Cichoomina",
+        "C": "Garalaafummaa",
+        "D": "Amanamummaa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Garalaafummaan (compassion/empathy) rakkoo fi miira namoota biroo hubachuu fi yaaduudha. Barreeffamni harkaa fi geengoon 'C' irra ture haqameera.",
+      "formulas_and_rules": [
+        "Namootaaf yaaduu fi miira hubachuu -> Garalaafummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 3,
+      "question": "Kanneen asiin gadii keessaa ibsama gaarummaa kan ta'e kami?",
+      "options": {
+        "A": "Gandummaa",
+        "B": "Loogummaa",
+        "C": "Naannummaa",
+        "D": "Waan gaarii yaaduu"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Waan gaarii yaaduu fi hojjechuun ibsama gaarummaa ti; gandummaa, loogummaa fi naannummaan duudhaa badaadha. Barreeffama harkaa 'A' irra ture haqameera.",
+      "formulas_and_rules": [
+        "Ibsama gaarummaa -> Waan gaarii yaaduu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 4,
+      "question": "Namni amala gaarummaa qabu ....",
+      "options": {
+        "A": "garalaafummaa qaba",
+        "B": "gar-malee of jaallata",
+        "C": "malaanmaltummaa raawwata",
+        "D": "loogiifi jibbinsatti amana"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Namni amala gaarummaa qabu garalaafummaa, jaalalaa fi gargaarsa namootaaf qaba. Barreeffama harkaa 'A' irra ture haqameera.",
+      "formulas_and_rules": [
+        "Namni gaarummaa qabu -> Garalaafummaa qaba"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 5,
+      "question": "Barattoonni jireenya guyyuu isaanii keessatti gaarummaa akkamitti calaqqisiisuu qabu?",
+      "options": {
+        "A": "Hawaasa keessatti gahee irraa eegamu sirnaan bahuu dhiisuun",
+        "B": "Manneen barnootaa keessatti hirmaannaa laafaa taasisuun",
+        "C": "Fedhii dhuunfaa isaanitiif duursa kennuun",
+        "D": "Fedhii hawaasaatiif duursa kennuun"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Faayidaa waliinii fi fedhii hawaasaatiif dursa kennuun, wal gargaaruu fi naamusa gaarii qabaachuun gaarummaa agarsiisa.",
+      "formulas_and_rules": [
+        "Gaarummaa barattootaa -> Fedhii hawaasaaf dursa kennuu & gargaaruu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 6,
+      "question": "Caaseffamni mootummaa aangoon guutummaan guututti mootummaa giddugaleessaatiin to'atamu isa kami?",
+      "options": {
+        "A": "Konfederaalawaa",
+        "B": "Tokkummaawaa",
+        "C": "Federaalawaa",
+        "D": "Walmakaa"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Sirna mootummaa tokkummaawaa (unitary state) keessatti aangoon mootummaa giddugaleessaa (central government) jalatti waalta'a; naannoleen aangoo ofiin of bulchuu dhaabbataa hin qaban.",
+      "formulas_and_rules": [
+        "Caaseffama tokkummaawaa -> Aangoo giddugaleessaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 7,
+      "question": "Kanneen asiin gadii keessaa amala caaseffama mootummaa Tokkummaawaa ibsu isa kami?",
+      "options": {
+        "A": "Mirga ofiin of bulchuu jajjabeessa",
+        "B": "Hirmaannaa lammiilee ni hir'isa",
+        "C": "Hawaasatti dhiyaatanii hogganuuf mijataadha",
+        "D": "Guutuu biyyaa irratti hoggansa walfakkaataa kennuuf mijataadha"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Mootummaan tokkummaawaa seeraa fi hoggansa walfakkaataa guutuu biyyaa irratti hojiirra oolchuuf mijataadha.",
+      "formulas_and_rules": [
+        "Tokkummaawaa -> Hoggansa fi seera walfakkaataa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 8,
+      "question": "Kanneen asiin gadii keessaa mootummaa, dhaabbilee biroo irraa kan adda taasisu isa kami?",
+      "options": {
+        "A": "Mootummaan qaama abbaa taayitaati",
+        "B": "Mootummaan kan jijjiiramudha",
+        "C": "Mootummaan dhaabbataadha",
+        "D": "Mootummaan kan dhufee darbudha"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Mootummaan qaama abbaa taayitaa (sovereign authority) seera baasuu, hojiirra oolchuu fi murtoo bulchiinsaa kennu danda'uudha. Barreeffama harkaa '(C' irra ture haqameera.",
+      "formulas_and_rules": [
+        "Mootummaa -> Qaama abbaa taayitaa bulchiinsaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 9,
+      "question": "Kanneen asiin gadii keessaa hanqina sirna bulchiinsaa mootummaa Dargii kan agarsiisu isa kami?",
+      "options": {
+        "A": "Kabaja mirga dhala namaa eegsisuu",
+        "B": "Mootummaafi amantaa gargar baasuu",
+        "C": "Aangoon siyaasaa sanyiin darbuu",
+        "D": "Sirna paartii tokkoo hordofuu"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Mootummaan Dargii (1974–1991) sirna paartii siyaasaa tokkoo qofa (WPE / Paartii Hojjettoota Itoophiyaa) hordofuu fi mirga siyaasaa/namoomaa dhiibuu irratti beekama.",
+      "formulas_and_rules": [
+        "Hanqina bulchiinsa Dargii -> Sirna paartii tokkoo & dhiibbaa mirgaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 10,
+      "question": "Hiika sirna dimookiraasii ilaalchisee sirrii kan ta'e kami?",
+      "options": {
+        "A": "Sirna ummanni bakka bu'aa isaa sagalee caalmaan itti filatuudha",
+        "B": "Sirna aangoo ol'aanaan kan abbootii aangoo itti ta'eedha",
+        "C": "Sirna mootummaafi amantiin wal make dha",
+        "D": "Sirna paartii siyaasaa tokko qofa qabaadha"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Dimookiraasiin bulchiinsa ummataatiin / ummataaf kan gaggeeffamu yoo ta'u, ummanni filannoo bilisaa fi haqa qabeessaan bakka bu'oota isaa filata.",
+      "formulas_and_rules": [
+        "Dimookiraasii -> Filannoo bakka bu'ootaa sagalee ummataatiin"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 11,
+      "question": "Qajeeltoowwan dimookiraasii keessaa hojimaanni mootummaan waan hundaa irratti hawaasni odeeffannoo guutuu akka argatu taasisu isa kami?",
+      "options": {
+        "A": "Ol'aantummaa seeraa",
+        "B": "Gaafatamummaa",
+        "C": "Iftooma",
+        "D": "Birmadummaa ummataa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Iftoomni (transparency) mootummaan karoora, murtoo, bajataa fi hojii isaa ifa gochuun hawaasni odeeffannoo guutuu akka argatu taasisuudha.",
+      "formulas_and_rules": [
+        "Odeeffannoo guutuu hawaasaaf kennuu -> Iftooma (Transparency)"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 12,
+      "question": "Kanneen asiin gadii keessaa duudhaa dimookiraasii kan hin taane kami?",
+      "options": {
+        "A": "Hammattummaa",
+        "B": "Waldanda'uu",
+        "C": "Loogummaa",
+        "D": "Haqummaa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Loogummaan (bias/favoritism) duudhaa dimookiraasii fi haqummaa faallessa. Hammattummaa, waldanda'uu (tolerance) fi haqummaan duudhaa dimookiraasii ti.",
+      "formulas_and_rules": [
+        "Duudhaa dimookiraasii miti -> Loogummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 13,
+      "question": "Jaarmiyaa xabboo Oromoon ittiin wal ijaaree aadaa, duudhaa fi nageenya isaa tikfatu isa kami?",
+      "options": {
+        "A": "Guurii",
+        "B": "Gadaa",
+        "C": "Yajookaa",
+        "D": "Abbaagaar"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Sirni Gadaa jaarmiyaa hawaasummaa, siyaasaa, dinagdee fi aadaa ummata Oromoo kan bulchiinsa, seera, nagaa fi duudhaa tiksuudha.",
+      "formulas_and_rules": [
+        "Jaarmiyaa bulchiinsaa fi aadaa Oromoo -> Sirna Gadaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 14,
+      "question": "Sanadni waliigalteen aangoo bulchiinsa mootummaafi lammiilee ittiin hogganamu maal jedhama?",
+      "options": {
+        "A": "Alaabaa",
+        "B": "Qajelfama",
+        "C": "Heera",
+        "D": "Dambii"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Heerri mootummaa (constitution) seera olaanaa biyyattiiti; aangoo mootummaa, mirgaa fi dirqama lammiilee fi sirna bulchiinsaa ibsa.",
+      "formulas_and_rules": [
+        "Seera olaanaa fi waliigaltee bulchiinsaa -> Heera Mootummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 15,
+      "question": "Kanneen asiin gadii keessaa barbaachisummaa heerummaa kan ibsu isa kami?",
+      "options": {
+        "A": "Aangoo mootummaa daangessuufi to'achuu",
+        "B": "Mirgoota bu'uuraa lammiilee sarbuu",
+        "C": "Walqixxummaa saboota hambisuu",
+        "D": "Sirna dimookiraasii laaffisuu"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Heerri aangoon mootummaa daangaa akka qabaatu, mirgi lammiilee akka kabajamu fi seerri olaantummaa akka qabaatu taasisa.",
+      "formulas_and_rules": [
+        "Heera -> Aangoo mootummaa daangessuu & mirga eeguu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 16,
+      "question": "Biyyoota asiin gadii keessaa biyyi heera barreeffamaa hin qabne ishii kami?",
+      "options": {
+        "A": "Itoophiyaa",
+        "B": "Ingiliizii",
+        "C": "Ameerikaa",
+        "D": "Naayijeeriyaa"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Biyyoonni akka Ingiliizii (United Kingdom) heera barreeffamaa (written constitution) tokko qofa galmee tokko keessatti kuufame hin qaban; aadaa, seera mana murtii fi sanadoota adda addaa irratti hundaa'a.",
+      "formulas_and_rules": [
+        "Heera barreeffamaa hin qabne (Unwritten/uncodified) -> Ingiliizii (UK)"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 17,
+      "question": "Biyya tokko keessatti heerummaan yoo dhabame haalli uumamuu danda'u kami?",
+      "options": {
+        "A": "Olaantummaan seeraa ni mirkanaa'a",
+        "B": "Miirri nageenyaa lammiilee ni dagaaga",
+        "C": "Seer-maleessummaan ni dagaaga",
+        "D": "Nageenyi lammiilee ni kabajama"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Heerri fi olaantummaan seeraa yoo dhabaman waldhabdee, abbaa irrummaa fi seer-maleessummaan (lawlessness) ni babal'ata. Barreeffama harkaa 'yoo' jedhu sirreeffameera.",
+      "formulas_and_rules": [
+        "Heera dhabuu -> Seer-maleessummaa & rakkoo nageenyaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 18,
+      "question": "Mirgoota namoomaa asiin gadii keessaa mirga sadarkaa tokkoffaa (first-generation right) jedhamee kan beekamu isa kami?",
+      "options": {
+        "A": "Mirga hojii fedhan hojjachuu",
+        "B": "Mirga lubbuun jiraachuu",
+        "C": "Mirga aangeffamuu",
+        "D": "Mirga barachuu"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Mirgi lubbuun jiraachuu (right to life) mirga bu'uuraa fi sadarkaa tokkoffaa (siviilii fi siyaasaa) yoo ta'u, mirgoonni biroo hundi isarratti hundaa'u. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Mirga sadarkaa 1ffaa (Bu'uuraa) -> Mirga lubbuun jiraachuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 19,
+      "question": "Akka Heera Mootummaa Federaalaawaa Dimokiraataawa Rippaablika Itoophiyaatti (MFDRI) mirgoonni walqixxummaa keeyyata meeqa jalatti ibsaman?",
+      "options": {
+        "A": "55",
+        "B": "45",
+        "C": "25",
+        "D": "35"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Heera Mootummaa FDRI (1995) keessatti mirgi walqixxummaa (Right to Equality) Keeyyata 25ffaa jalatti tumamee argama. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Heera FDRI Keeyyata 25 -> Mirga walqixxummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa / Heera FDRI"
+    },
+    {
+      "question_number": 20,
+      "question": "Hariiroo heera mootummaa FDRI fi heera mootummaa naannolee ilaalchisee dogoggora kan ta'e kami?",
+      "options": {
+        "A": "Mirgoonni namummaa heera MFDRI keessatti ibsaman, heera naannolee keessatti ni hammatamu",
+        "B": "Heerri mootummoota naannolee heera mootummaa federaalaa waliin dirqama walsimuu qaba",
+        "C": "Mirgootni namummaa heera MFDRI keessatti tumaman akkuma jiruun qaama heera mootummaa naannolee ta'u",
+        "D": "Tumaaleen mirga namummaa heera MFDRI keessatti ibsaman heera mootummaa naannolee keessatti kallattiin hin fudhataman"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Mirgoonni namoomaa fi dimookiraasii Heera MFDRI keessa jiran hunduu heera naannolee keessattis ni fudhatamu, ni kabajamu; 'kallattiin hin fudhataman' jedhu dogoggora.",
+      "formulas_and_rules": [
+        "Heera naannolee -> Heera federaalaa waliin walsimuu & mirga eeguu qaba"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 21,
+      "question": "Kabajamuu mirgoota namoomaa Itoophiyaatiif danqaa kan hin taane isa kami?",
+      "options": {
+        "A": "Hiyyummaa",
+        "B": "Walitti bu'iinsa",
+        "C": "Barmaatiilee miidhaa geessisan",
+        "D": "Jaarmiyaaleen mirgoota namoomaa ciccimoon jiraachuu"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Hiyyummaan, walitti bu'iinsii fi barmaatiin miidhaa geessisan danqaa mirga namoomaa ti; jaarmiyaaleen mirga namoomaa ciccimoon jiraachuun garuu mirga eegsisuuf gargaara.",
+      "formulas_and_rules": [
+        "Mirga eegsisuuf gargaara -> Jaarmiyaalee mirga namoomaa ciccimoo"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 22,
+      "question": "Kanneen asiin gadii keessaa madda walitti bu'iinsaa ta'uu kan danda'u kami?",
+      "options": {
+        "A": "Hawaasaaf tajaajila si'ataa kennuu",
+        "B": "Ilaalchaafi fedhii walfakkaatu qabaachuu",
+        "C": "Ilaalchaafi fedhii adda addaa qabaachuu",
+        "D": "Ittigaafatamummaafi iftoominnaan hojjachuu"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Garaagarummaan ilaalchaa, fedhii, qabeenyaa ykn hubannoo yeroo karaa nagaan hin qabamne madda walitti bu'iinsaa ta'uu danda'a. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Garaagarummaa ilaalchaa/fedhii -> Madda walitti bu'iinsaa danda'u"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 23,
+      "question": "Walitti bu'iinsa asiin gadii keessaa hanga wal-waraansaatti geessisuu kan danda'u kami?",
+      "options": {
+        "A": "Walitti bu'iinsa fedhii",
+        "B": "Walitti bu'iinsa garee",
+        "C": "Walitti bu'iinsa dhuunfaa",
+        "D": "Walitti bu'iinsa hubannoo dhabuu"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Walitti bu'iinsi garee (inter-group/communal/political conflict) garee bal'aa hawaasaa gidduutti yoo uumame gara wal-waraansaa guddaa geessisuu danda'a.",
+      "formulas_and_rules": [
+        "Walitti bu'iinsa garee -> Gara wal-waraansaatti babal'achuu danda'a"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 24,
+      "question": "Adeemsa kallattiin qaamni wal dhabee lamaan waliin mari'achuun walitti bu'iinsa isaanii karaa nagaa ta'een hiikkatan maal jedhama?",
+      "options": {
+        "A": "Mana murtii",
+        "B": "Shimgilinnaa",
+        "C": "Ilaaf Ilaamee",
+        "D": "Jaarsummaa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Ilaaf Ilaameen (negotiation/direct mutual settlement) qaamoleen wal dhaban qaama sadaaffaa malee kallattiin waliin mari'achuun furmaata nagaa itti argatanidha. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Marii kallattii qaamolee lamaanii -> Ilaaf Ilaamee"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 25,
+      "question": "Jaarmiyaa xabboo ummatni Oromoo walitti bu'iinsa ittiin furatu maal jedhama?",
+      "options": {
+        "A": "Guurii",
+        "B": "Maadaa",
+        "C": "Shimgilinnaa",
+        "D": "Jaarsummaa"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Maadaan / jaarsummaa aadaa Oromoo keessatti araaraa fi furmaata walitti bu'iinsaa fiduuf hojiirra oola (akka kitaaba barnootaa irratti ibsametti). Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Furmaata walitti bu'iinsaa aadaa Oromoo -> Maadaa / Jaarsummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 26,
+      "question": "Adeemsi dhalli namaa beekumsafi dandeettii qabu walitti fiduun haala badaa isaan mudatuuf furmaata kennuu maal jedhama?",
+      "options": {
+        "A": "Rakkoo hiikuu",
+        "B": "Gadfageenyaan yaaduu",
+        "C": "Yaada namootaa mormuu",
+        "D": "Yaada namootaa fudhachuu"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Rakkoo hiikuun (problem solving) beekumsa, dandeettii fi ragaa fayyadamuun haala rakkisaa ykn badaa mudateef furmaata uumuudha. Barreeffama harkaa 'dandeettii' jedhu sirreeffameera.",
+      "formulas_and_rules": [
+        "Rakkoo hiikuu = Beekumsa + Dandeettii + Furmaata"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 27,
+      "question": "Adeemsa rakkoo hiikuu keessatti sadarkaan jalqabaa isa kami?",
+      "options": {
+        "A": "Yaadota furmaataa hojiitti hiikuu",
+        "B": "Rakkoo adda baasuu",
+        "C": "Sababoota rakkoo adda baasuu",
+        "D": "Yaadota furmaataa dhiyeessuu"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Tarkaanfiin jalqabaa rakkoo hiikuu keessatti rakkoo maal akka ta'e sirriitti adda baasuu / hubachuu (identify the problem) dha.",
+      "formulas_and_rules": [
+        "Sadarkaa 1ffaa rakkoo hiikuu -> Rakkoo adda baasuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 28,
+      "question": "Kanneen asiin gadii keessaa amala gadfageenyaan yaaduun rakkoo hiikuu kan hin taane kami?",
+      "options": {
+        "A": "Dhugaa jiru hubachuuf yaaluu",
+        "B": "Ragaalee sirnaan fayyadamuu",
+        "C": "Ragaa gahumsa qabu irratti hundaa'uun murtoo kennuu",
+        "D": "Yaada mataa ofii qofa irratti hundaa'uun murtoo kennuu"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Gadfageenyaan yaaduun (critical thinking) ragaa, sababaa fi dhugaa irratti hundaa'a; yaada mataa ofii qofa irratti hundaa'uun murteessuun amala gadfageenyaan yaaduu miti.",
+      "formulas_and_rules": [
+        "Critical thinking -> Ragaa fi dhugaa irratti hundaa'uu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 29,
+      "question": "Adeemsa rakkoo hiikuu keessatti dandeettiiwwan gadfageenyaan yaaduu qabaachuun faayidaa akkamii qaba?",
+      "options": {
+        "A": "Murtoo sababaafi ragaan deeggaruun murteessuu dandeessi",
+        "B": "Ilaalcha loogummaa akka qabaannu nu taasisa",
+        "C": "Ilaalcha oftuulummaa akka horannu nu taasisa",
+        "D": "Miira gar-malee of jaallachuu nu keessatti uuma"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Dandeettiin gadfageenyaan yaaduu sababaa fi ragaa irratti hundaa'uun murtoo sirrii fi madaalawaa kennuuf nu gargaara. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Gadfageenyaan yaaduu -> Murtoo sababaa fi ragaan deeggarame"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 30,
+      "question": "Akka barataa tokkootti gadfageenyaan yaaduun dandeettiiwwan akkamii si gonfachiisuu danda'a?",
+      "options": {
+        "A": "Mataa kee waliin falmii akka hin goone si taasisa",
+        "B": "Murtoo sirrii hin taane akka mormitu si dandeessisa",
+        "C": "Miiraan deeggaramtee murtoo akka kennitu si taasisa",
+        "D": "Yaada dhuunfaa keetirratti hundooftee murtoo akka kennitu si taasisa"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Barataan gadfageenyaan yaadu dhugaa fi soba adda baasuun murtoo ykn yaada sirrii hin taane mormuu fi gaaffii kaasuuf dandeettii qabaata.",
+      "formulas_and_rules": [
+        "Barataa gadfageenyaan yaadu -> Yaada/murtoo dogoggoraa mormuu danda'uu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 31,
+      "question": "Sirna Gadaa keessatti gulantaaleen Gadaa maali irratti hundaa'uun qoodamu?",
+      "options": {
+        "A": "Umrii (Dhaloota)",
+        "B": "Qabeenya",
+        "C": "Saala",
+        "D": "Gahumsa"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Gulantaaleen Gadaa (Gadaa grades) umrii fi gulantaa dhalootaa/tartiiba Gadaa irratti hundaa'uun waggaa saddeet-saddeetiin qoodamu.",
+      "formulas_and_rules": [
+        "Gulantaa Gadaa -> Umrii (marsaa waggaa 8-8)"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 32,
+      "question": "Jiloota asiin gadii keessaa kan Dabballeen jilatu isa kami?",
+      "options": {
+        "A": "Dhibaayyuu",
+        "B": "Nyaachisaa",
+        "C": "Maq-baasaa",
+        "D": "Wal-argii"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Dabballee keessatti sirna maq-baasaa (naming ceremony) fi jila ijoollummaa wajjin wal qabatu gaggeeffama.",
+      "formulas_and_rules": [
+        "Dabballee -> Jila maq-baasaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 33,
+      "question": "Sirna Gadaa keessatti gulantaan umrii dhaloota irraa eegalee hanga waggaa saddeetiitti argamu maal jedhama?",
+      "options": {
+        "A": "Raaba",
+        "B": "Kuusa",
+        "C": "Doorii",
+        "D": "Dabballee"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Gulantaa Gadaa 1ffaan umrii dhalootaa irraa kaasee hanga waggaa 8tti jiru Dabballee jedhama.",
+      "formulas_and_rules": [
+        "Gulantaa 1ffaa (Umrii 0-8) -> Dabballee"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 34,
+      "question": "Gulantaalee Gadaa asiin gadii keessaa kan akka wayyuutti ilaalamu isa kami?",
+      "options": {
+        "A": "Dabballee",
+        "B": "Doorii",
+        "C": "Gaammee Xixiqqaa",
+        "D": "Gaammee Gurguddaa"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Dabballee (ijoollee xixiqqoo) akka wayyuu/qulqulluu/kabajamaatti ilaalamu; hin rukutaman, hin arrabsaman, eegumsa addaa argatu. Barreeffama harkaa 'kam' jedhu sirreeffameera.",
+      "formulas_and_rules": [
+        "Akka wayyuutti ilaalamu -> Dabballee"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 35,
+      "question": "Sirna Gadaa keessatti kan gulantaa sadaffaa irratti argamu isa kami?",
+      "options": {
+        "A": "Gaammee Gurguddaa",
+        "B": "Gaammee Xixiqqaa",
+        "C": "Dabballee",
+        "D": "Foollee"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Tartiiba gulantaalee Gadaa keessatti: 1. Dabballee, 2. Foollee/Kuusa, 3. Gaammee Xixiqqaa... (akka caaseffama kitaaba barnootaatti).",
+      "formulas_and_rules": [
+        "Gulantaa 3ffaa -> Gaammee Xixiqqaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 36,
+      "question": "Kanneen armaan gadii keessaa gahee Gaammee Gurguddaa kan ta'e kami?",
+      "options": {
+        "A": "Biyya Bulchuu",
+        "B": "Foora Godaanuu",
+        "C": "Malkaa Eebbisuu",
+        "D": "Gaa'iila Dhaabbachuu"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Gulantaa Gaammee Gurguddaa irratti leenjii, foora godaanuu, loon eeguu fi qophii gulantaa itti aanuuf godhamu gaggeeffama.",
+      "formulas_and_rules": [
+        "Gaammee Gurguddaa -> Foora godaanuu fi leenjii"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 37,
+      "question": "Gulantaalee Gadaa keessaa kanneen gulantaa Gadaa tokko keessatti argaman isaan kami?",
+      "options": {
+        "A": "Dabballeefi Kuusa",
+        "B": "Raabaafi Doorii",
+        "C": "Kuusaafi Doorii",
+        "D": "Kuusaafi Raaba"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Raabaa fi Dooriin marsaa/gulantaa walfakkaataa keessatti kan ibsaman yoo ta'u, akka kitaaba barnootaa kutaa 8ffaa tiin wal qabatu. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Raabaafi Doorii -> Gulantaa wal qabatu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 38,
+      "question": "Sirna Gadaa keessatti, gulantaan Gaammee Gurguddaatti aanee jiru maal jedhama?",
+      "options": {
+        "A": "Gadooma",
+        "B": "Raaba",
+        "C": "Doorii",
+        "D": "Kuusa"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Gaammee Gurguddaatti aanee gulantaa Raabaa (ykn Kuusa/Raaba) itti aanuutu dhufa.",
+      "formulas_and_rules": [
+        "Gaammee Gurguddaa booda -> Raaba"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 39,
+      "question": "Akka sirna Gadaatti sirna gaa'elaa raawwachuun kan eeyyamamu gulantaa kamirraa jalqabeeti?",
+      "options": {
+        "A": "Raaba",
+        "B": "Kuusa",
+        "C": "Doorii",
+        "D": "Gadooma"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Sirna Gadaa keessatti gaa'ela dhaabbachuu fi maatii ijaaruun gulantaa Raabaa irraa jalqabee eeyyamama.",
+      "formulas_and_rules": [
+        "Gaa'ela dhaabbachuu jalqaba -> Gulantaa Raabaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 40,
+      "question": "Jila Dooriin jilatu keessaa kan qabiyyeen isaa guddaan sirba Olkaafi Ruddii sirbuudhaaf jilatamu isa kami?",
+      "options": {
+        "A": "Jila Buttaa",
+        "B": "Jila Karaabbaa",
+        "C": "Jila Darrabbaa",
+        "D": "Jila Hulluuqqoo"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Jila Buttaa irratti sirba/geerarsa Olkaa fi Ruddii sirbuun gootummaa, ce'umsa aangoo fi ayyaana gulantaa kabajuun gaggeeffama.",
+      "formulas_and_rules": [
+        "Olkaa fi Ruddii -> Jila Buttaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 41,
+      "question": "Sirna Gadaa keessatti gulantaan bulchiinsi Gadaa keessa jiru maal jedhama?",
+      "options": {
+        "A": "Raaba",
+        "B": "Doorii",
+        "C": "Baatuma",
+        "D": "Gadooma"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Gulantaa Gadoomaa (yeroo bulchiinsa Gadaa) keessatti Abbaan Gadaa fi qaamoleen bulchiinsaa aangoo bulchiinsaatiif qophaa'anii bulchu.",
+      "formulas_and_rules": [
+        "Gulantaa bulchiinsaa Gadaa -> Gadooma"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 42,
+      "question": "Gulantaa Gadoomaa keessatti murtiilee ciccimoo murteessuuf qaama aangoo qabu isa kami?",
+      "options": {
+        "A": "Aduloota",
+        "B": "Gumii",
+        "C": "Makkala",
+        "D": "Foollee"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Gumii (Caffee/Gumii Gayoo) qaama seera tumuu fi murtiilee ciccimoo murteessu kan sirna Gadaa keessatti aangoo olaanaa qabuudha.",
+      "formulas_and_rules": [
+        "Murtiilee ciccimoo & seera tumuu -> Gumii"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 43,
+      "question": "Akka sirna Gadaatti Abbaan Gadaa tokkoo waggaa meeqaaf biyya bulchuu danda'a?",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "5"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Marsaan/bara bulchiinsa Gadaa tokkoo waggaa saddeet (8) dha; Abbaan Gadaa yeroo tokkoof waggaa 8 bulcha.",
+      "formulas_and_rules": [
+        "Bara bulchiinsa Gadaa = Waggaa 8"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 44,
+      "question": "Jilli Abbaan Gadaa walakkeessa Gadaatti (waggaa 4ffaa irratti) jilatu maal jedhama?",
+      "options": {
+        "A": "Buttaa Qaluu",
+        "B": "Jaarraa Utaaluu",
+        "C": "Dhaamsa dhaamsuu",
+        "D": "Gumii Teessisuu"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Walakkeessa bara Gadaatti (waggaa 4ffaa irratti) jilli jaarsummaa fi madaallii hojii geggeeffamu Jaarraa Utaaluu / walakkeessa Gadaa wajjin wal qabata.",
+      "formulas_and_rules": [
+        "Walakkeessa Gadaa (Waggaa 4) -> Jaarraa Utaaluu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 45,
+      "question": "Sirna Gadaa keessatti Abbaan Gadaa baallii kan fudhatu eenyurraayi?",
+      "options": {
+        "A": "Abbaa isaa",
+        "B": "Eessuma isaa",
+        "C": "Abbaa Gadaa isa haaraa",
+        "D": "Abbaa Gadaa isa dura ture"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Yeroo ce'umsa aangoo (waggaa 8 booda), Abbaan Gadaa haaraan baallii / aangoo Abbaa Gadaa isa dura ture (baallii kennu) irraa fudhata.",
+      "formulas_and_rules": [
+        "Baallii fudhachuu -> Abbaa Gadaa isa dura ture irraa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 46,
+      "question": "Jilli ciminaafi hanqina Abbootii Gadaa dhiheessuufi qeequun irratti gaggeeffamu isa kami?",
+      "options": {
+        "A": "Gumii Teessisuu",
+        "B": "Jaarraa Utaaluu",
+        "C": "Kallachaa Dhaabuu",
+        "D": "Dhaamsa Dhaamsuu"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Gumii / jila gamaaggamaa fi qeequu irratti hojii fi bulchiinsi Abbootii Gadaa ni gamaaggamama, ciminaa fi hanqinni isaanii ni dhiyaata.",
+      "formulas_and_rules": [
+        "Ciminaa fi hanqina qeequu -> Gumii Teessisuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 47,
+      "question": "Bulchiinsa sirna Gadaa keessatti baallii dabarsuu ilaalchisee sirrii kan ta'e isa kami?",
+      "options": {
+        "A": "Baallii of-harka tursuun ni danda'ama",
+        "B": "Baallii dabarsanii kennuun dhoorkadha",
+        "C": "Baallii of-harka tursiisuun akka fafaatti ilaalama",
+        "D": "Baallii of-harka tursiisuun akka gootummaatti ilaalama"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Sirna Gadaa keessatti yeroon aangoo waggaa 8 yoo xumurame baallii dabarsuun dirqama/seera; of-harka tursiisuun akka fafaatti fi seera cabsuutti ilaallama.",
+      "formulas_and_rules": [
+        "Baallii of-harka tursiisuu -> Fafa / seera cabsuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 48,
+      "question": "Gulantaa Gaammee Gurguddaa keessatti jaarmiyaan hiriyyummaa ijoollee shamarranii maal jedhama?",
+      "options": {
+        "A": "Kuuchuu",
+        "B": "Addooyyee",
+        "C": "Taaboree",
+        "D": "Siinqee"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Jaarmiyaan hiriyyummaa shamarranii gulantaa Gaammee/qubee wajjin wal qabatu keessatti Kuuchuu jedhama.",
+      "formulas_and_rules": [
+        "Jaarmiyaa hiriyyummaa shamarranii -> Kuuchuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 49,
+      "question": "Yuuba ilaalchisee yaadni sirrii ta'e isa kami?",
+      "options": {
+        "A": "Baallii erga dabarsee booda aangoo bulchiinsaa homaatuu hin qabu",
+        "B": "Seera tumuufi lallabuu keessatti gahee hin qabu",
+        "C": "Dhaloota ga'oomsuu keessatti gahee hin qabu",
+        "D": "Aangoo luboota leenjisuu hin qabu"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Yuubni erga baallii dabarse booda aangoo bulchiinsaa kallattii hin qabu; garuu gorsa, muuxannoo fi dhaloota barsiisuu keessatti gahee ni qaba.",
+      "formulas_and_rules": [
+        "Yuuba (Baallii dabarsuu booda) -> Aangoo bulchiinsaa kallattii hin qabu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 50,
+      "question": "Ce'umsa Gadaa irraa gara Yuubaatti taasifamu keessaa sirna iccitii keessatti walitti himaniifi walkaksiisan maal jedhama?",
+      "options": {
+        "A": "Baallii Dabarsuu",
+        "B": "Gumii Eebbisuu",
+        "C": "Dhaamsa Dabarsuu",
+        "D": "Caam-Baatee Taa'uu"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Yeroo ce'umsa Gadaa gara Yuubaatti (ykn yeroo baallii kennan) dhaamsa, iccitii bulchiinsaa fi muuxannoo walitti himuun Dhaamsa Dabarsuu jedhama.",
+      "formulas_and_rules": [
+        "Iccitii fi muuxannoo walitti himuu -> Dhaamsa Dabarsuu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 51,
+      "question": "Gulantaalee Gadaa armaan gadii keessaa kan xumuraa isa kami?",
+      "options": {
+        "A": "Gadaamoojjii",
+        "B": "Dabballee",
+        "C": "Gadooma",
+        "D": "Yuuba"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Gadaamoojjiin gulantaa xumuraa (gulantaa 11ffaa) marsaa Gadaa keessatti argamuudha; manguddoonni gulantaa kana irra jiran ulfinaa fi kabaja addaa qabu.",
+      "formulas_and_rules": [
+        "Gulantaa xumuraa Gadaa -> Gadaamoojjii"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 52,
+      "question": "Tooftaan Oromoon yeroo itti lakkaa'u maal jedhamuun beekama?",
+      "options": {
+        "A": "Waggaa",
+        "B": "Guyyaa",
+        "C": "Dhaha",
+        "D": "Torbee"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Dhahaan (Ayyaana / Oromo lunar-solar calendar system) sirna Oromoon yeroo, ji'a, guyyaa fi waggaa itti lakkaa'uudha.",
+      "formulas_and_rules": [
+        "Sirna herrega yeroo Oromoo -> Dhaha"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 53,
+      "question": "Bulchiinsa sirna Gadaa ilaalchisee yaadni sirrii hin taane kami?",
+      "options": {
+        "A": "Sirna bara aangoo daangawaa qabuudha",
+        "B": "Sirna caaseffama aangoo waalta'aa qabuudha",
+        "C": "Sirna caaseffama dhaab-daneessa ta'eedha",
+        "D": "Sirna caaseffama aangoo al-waalta'aa qabuudha"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Sirni Gadaa aangoo qaama tokko jalatti waalta'aa (centralized dictatorship) osoo hin taane, aangoon qoqqoodamee, dhaab-daneessa ta'ee fi yeroo daangawaa (waggaa 8) qaba.",
+      "formulas_and_rules": [
+        "Sirni Gadaa -> Bara daangawaa (waggaa 8) & aangoo qoodamaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 54,
+      "question": "Sirna Gadaa keessatti biyya bulchuun dura gaa'ila dhaabbachuun maaliif barbaachise?",
+      "options": {
+        "A": "Maatii bulchuun ulaagaa jalqabaa waan ta'eef",
+        "B": "Ijoollee baay'ee qabaachuun ulaagaa jalqabaa waan ta'eef",
+        "C": "Qabeenya gahaa qabaachuun ulaagaa jalqabaa waan ta'eef",
+        "D": "Firoota baay'ee qabaachuun ulaagaa jalqabaa waan ta'eef"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Namni maatii ofii ijaaree bulchuu danda'e fi itti gaafatamummaa maatii ba'ate hawaasaa fi biyya bulchuuf ga'umsa qaba jedhamee amanama. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Gaa'ila dhaabbachuu dura bulchiinsaa -> Maatii bulchuu & itti gaafatamummaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 55,
+      "question": "Gadaa sirna dimookiraasii ammayyaa irraa kan adda taasisu; ....",
+      "options": {
+        "A": "sirna dhaab-daneessa qabaachuu",
+        "B": "bara aangoo daangawaa qabaachuu",
+        "C": "daangeffama aangoofi gaafatamummaa jiraachuu",
+        "D": "carraan gadoomuu al-tokko qofa ta'uu"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Sirna Gadaa keessatti gulantaa Gadoomaa irratti gahuun ykn abbaa Gadaa ta'uun marsaa jireenyaa keessatti al-tokko qofa (unique generational cycle) ta'a. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Adda kan taasisu -> Gadoomuu al-tokko qofa ta'uu"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 56,
+      "question": "Qajeeltoowwan sirna dimookiraasiifi sirna Gadaa ilaalchisee sirriitti kan qindaa'e kami?",
+      "options": {
+        "A": "Sirni Dimookiraasii sirna aangoon dhaalan daddarbuudha",
+        "B": "Sirni Gadaa sirna sagalee guutuuti",
+        "C": "Sirni dimookiraasii sirna sagalee guutuuti",
+        "D": "Sirni Gadaa sirna sagalee caalmaati"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Sirni Gadaa fi dimookiraasiin filannoo, hirmaannaa fi murtoo sagalee/waliigaltee irratti hundaa'u (sagalee caalmaa / consensus).",
+      "formulas_and_rules": [
+        "Filannoo fi murtoo -> Sagalee caalmaa / waliigaltee"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 57,
+      "question": "Oromoon guyyaa, ji'aafi waggaa maal irratti hundaa'uun hedata?",
+      "options": {
+        "A": "Kallattii bubbeefi roobaa",
+        "B": "Haala teessuma aduufi lafaa",
+        "C": "Haala teessuma urjiifi addeessaa",
+        "D": "Haala yaa'iinsa lagaafi galaanaa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Oromoon dhaha / ayyaana lakkaa'uuf teessuma addeessaa fi urjiiwwanii (akka Bakkalcha, Urjii Waldaa, Lamii, kkf) ilaala.",
+      "formulas_and_rules": [
+        "Hedannaa dhahaa Oromoo -> Teessuma addeessaa fi urjiiwwanii"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 58,
+      "question": "Dhakaan mala hedannaa Booranni kallattii dhahaa salphaatti ilaaluun guyyaa, ji'aafi bara himuuf itti gargaaramaa turan maal jedhama?",
+      "options": {
+        "A": "Dhakaa Xiyyaa",
+        "B": "Dhakaa Bahaa",
+        "C": "Dhakaa Baabbilee",
+        "D": "Dhakaa Namooraatungaa"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Namooraatungaa iddoo dhagaa/siidaa seenaa Booranaa keessatti dhaha fi ayyaana itti lakkaa'an wajjin wal qabata. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Iddoo hedannaa dhahaa Booranaa -> Namooraatungaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 59,
+      "question": "Sirna Gadaa keessatti manguddootni ittigaafatamummaa diinagdee, hawaasummaafi siyaasaa hin qabneefi soorama bahan isaan kami?",
+      "options": {
+        "A": "Gadaamoojjii",
+        "B": "Gadooma",
+        "C": "Doorii",
+        "D": "Raaba"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Gadaamoojjiin gulantaa xumuraa yoo ta'u, manguddoonni itti gaafatamummaa bulchiinsaa fi hojii humnaa irraa bilisa ta'anii kabajaa fi gorsa irratti argamanidha.",
+      "formulas_and_rules": [
+        "Soorama / gulantaa xumuraa kabajaa -> Gadaamoojjii"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 60,
+      "question": "Gadaa keessaa gulantaan mataa dargaggummaa jedhamee beekamu isa kami?",
+      "options": {
+        "A": "Gadooma",
+        "B": "Gadaamoojjii",
+        "C": "Gaammee Gurguddaa",
+        "D": "Gaammee Xixiqqaa"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Gulantaa Gaammee Gurguddaa irratti dargaggoonni humnaa fi dammaqina qaban ni argamu. Barreeffama harkaa 'A' irra ture haqameera.",
+      "formulas_and_rules": [
+        "Mataa dargaggummaa -> Gaammee Gurguddaa"
+      ],
+      "textbook_reference": "Kitaaba Barnoota Gadaafi Lammummaa Kutaa 8ffaa"
+    }
+  ]
+}
