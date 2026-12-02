@@ -1,0 +1,488 @@
+{
+  "subject": "Barnoota Hawaasaa",
+  "grade": 8,
+  "year": 2016,
+  "total_questions": 60,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Gaarren gurguddoon addunyaa kan akka Atlaasii, Alpisiifi Himaaliyaan sababa maaliin uumaman?",
+      "options": { "A": "Kirkira lafaa", "B": "Dadacha'insa lafaa", "C": "Babbaqaqinsa lafaa", "D": "Dhoo'insa voolkaanoo" },
+      "answer": "B",
+      "explanation": "Gaarren dadacha'aa (Fold mountains) yeroo lafti dhiibbaa cinaachaa irraan kan ka'e walitti dhiibamuun dadacha'uu irraa uumamu. Atlaasii, Alpisii fi Himaaliyaan fakkeenya gaarren dadacha'aati.",
+      "rules_and_formulas": ["Dadacha'insa lafaa (Folding) -> Gaarren dadacha'aa (Atlaasii, Alpisii, Himaaliyaa)."]
+    },
+    {
+      "number": 2,
+      "question": "Naannoo gaarren gurguddoofi bantileetti sababni guddaan harama biyyee maali?",
+      "options": { "A": "Humna bubbee", "B": "Dhiibbaa qilleensaa", "C": "Lolaa bishaanii", "D": "Cabbii sigigaatu" },
+      "answer": "C",
+      "explanation": "Naannoo gaarrenii fi bantiilee irraa bishaan roobaa saffisaan gad yaa'u lolaa bishaanii uumuun biyyee dhiqee harama biyyee guddaa fida.",
+      "rules_and_formulas": ["Bantiifi gaara jidduu -> Lolaa bishaanii (harama guddaa); Gammoojjii/dirree -> Humna bubbee."]
+    },
+    {
+      "number": 3,
+      "question": "Naannoo lafa diriiraafi seensa laggeenitti teessumni lafaa kuufama biyyeefi cirracha irraa uumamu maal jedhama?",
+      "options": { "A": "Baarkhaan", "B": "Kaaldeeraa", "C": "Mansa", "D": "Kireetarii" },
+      "answer": "C",
+      "explanation": "Mansi (Delta) kuufama biyyee, cirrachaa fi dhoqqee laga tokkoo yeroo inni gara galaanaa, haroo yookaan laga biraatti seenu dhiibbaan yaa'aa hir'achuu irraa uumamudha.",
+      "rules_and_formulas": ["Baarkhaan = kuufama cirracha bubbee; Kaaldeeraa/Kireetarii = volkaanoo; Mansa = kuufama lagaa."]
+    },
+    {
+      "number": 4,
+      "question": "Baqqaana qilleensaa Tiroopoosfeerii keessatti olka'iinsi yoo dabalu teempreecharri maaliif xiqqaachaa deema?",
+      "options": { "A": "Rukkinni qilleensaa dabalaa waan deemuufi", "B": "Qilleensi tiroopoosfeerii kan biroo irra haphii waan ta'eefi", "C": "Maddi hoo'aa lafa waan ta'eefi", "D": "Biiftuutti dhiyaatee waan argamuufi" },
+      "answer": "C",
+      "explanation": "Tiroopoosfeerii keessatti ifti aduu fuula lafaa hoo'isa; fuulli lafaa ammoo qilleensa jalaa olitti hoo'isa. Kanaaf olka'iinsi yoo dabalu madda hoo'aa irraa fagaachaa waan deemaniif teempreecharri gadi bu'a.",
+      "rules_and_formulas": ["Tiroopoosfeerii keessatti olka'iinsa 1000m (1km) dabaluun teempreechara gara 6.5°C hir'isa (Lapse rate)."]
+    },
+    {
+      "number": 5,
+      "question": "Gaasonni qabee isaanitiin guddaa irraa gara xiqqaatti sirriitti kan tarreeffaman filannoo kam irratti?",
+      "options": { "A": "Oksijiinii, Naaytroojiinii fi Argoonii", "B": "Naaytroojiinii, Oksijiinii fi Argoonii", "C": "Argoonii, Oksijiinii fi Naaytroojiinnii", "D": "Oksijiinii, Argoonii fi Naaytroojiinii" },
+      "answer": "B",
+      "explanation": "Atmoosfeerii lafaa keessatti Naaytroojiiniin (~78%) dursaa, Oksijiiniin (~21%) lammaffaa, Argooniin (~0.93%) sadaffaa ta'uun qabee guddaa irraa gara xiqqaatti tarreeffamu.",
+      "rules_and_formulas": ["Naaytroojiinii (~78%) > Oksijiinii (~21%) > Argoonii (~0.93%) > Kaarboon daayi'oksaayidii (~0.03%-0.04%)."]
+    },
+    {
+      "number": 6,
+      "question": "Baqqaanota qilleensa marsaa lafaa keessaa hunda irra gabee gaasotaatiin rukkina guddaa kan qabu kami?",
+      "options": { "A": "Istiraatoosfeerii", "B": "Meesoosfeerii", "C": "Tiroopoosfeerii", "D": "Termoosfeerii" },
+      "answer": "C",
+      "explanation": "Humni harkisaa lafaa (gravity) gaasota baay'ee gadi harkisee waan qabuuf Tiroopoosfeeriin baqqaanota keessaa rukkina guddaa qaba.",
+      "rules_and_formulas": ["Olka'iinsi yoo dabalu rukkina qilleensaa ni hir'ata; Tiroopoosfeerii rukkina ol'aanaa qaba."]
+    },
+    {
+      "number": 7,
+      "question": "Namni Adaamaa irraa Finfinnee deeme tokko qabbana dhagahama. Himni kun dhimma Finfinneefi Adaamaa maal ibsa?",
+      "options": { "A": "Rooba", "B": "Duumessa", "C": "Teempreechara", "D": "Dhiibbaa qilleensaa" },
+      "answer": "C",
+      "explanation": "Finfinneen Adaamaa caalaa olka'iinsa guddaa irra waan jirtuuf qabbanaa'oodha; qabbana yookaan hoo'a dhaga'amu teempreechara ibsa.",
+      "rules_and_formulas": ["Olka'iinsa guddaa = Teempreechara xiqqaa (qabbanaa'aa)."]
+    },
+    {
+      "number": 8,
+      "question": "Akkuma olka'iinsi lafaa dabalaa deemuun kuufamni gaasota hoo'a addunyaa dabalanii hir'achaa deema. Haalli kun maaliif sababa ta'a?",
+      "options": { "A": "Hoo'i dabalaa deemuu", "B": "Dabaluu dhiibbaa qilleensaa", "C": "Uwwisni biqiltootaa hir'achuu", "D": "Hoo'i hir'achaa deemuu" },
+      "answer": "C",
+      "explanation": "Olka'iinsi lafaa yoo dabalu qilleensi qabbanaa'aa ta'aa waan deemuuf uwwisni biqiltootaa ni hir'ata; biqiltoonni gaasota tokko tokko (akka CO2) xuuxuun walmadaallii qilleensaa eegu.",
+      "rules_and_formulas": ["Olka'iinsa ol'aanaa -> Uwwisa biqiltootaa xiqqaataa -> Gaasota hoo'a dabalan wajjin walqabata."]
+    },
+    {
+      "number": 9,
+      "question": "Biyya keenya keessatti waqtiin bonaa gogaafi qabbanaa'aa kan ta'uuf maaliifi?",
+      "options": { "A": "Biiftun hemisfeera kaabaatti waan argamtuufi", "B": "Biiftun hemisfeera kibbaatti waan argamtuufi", "C": "Bubbeen kaaba bahaa ho'a waan fiduufi", "D": "Uwwisni duumessaa olaanaa waan ta'eefi" },
+      "answer": "B",
+      "explanation": "Yeroo waqtii bonaa (ONB/Gannaa ala), aduun hemisfeera kibbaatti dhiwaa waan taatuuf Itoophiyaatti (hemisfeera kaabaa) roobni xiqqaa fi qilleensi gogaa/qabbanaa'aa ta'a.",
+      "rules_and_formulas": ["Aduun hemisfeera kibbaa yoo jiraattu -> Hemisfeera kaabaatti bona/gogaadha."]
+    },
+    {
+      "number": 10,
+      "question": "Ibsituu aadaa ummata naannoo tokkoo keessaa tokko kan ta'e kami?",
+      "options": { "A": "Siyaasa", "B": "Daldala", "C": "Afaan", "D": "Miidiyaa" },
+      "answer": "C",
+      "explanation": "Afaan, aadaa, duudhaa, uffannaa fi nyaata aadaa ibsituu aadaa hawaasa tokkooti.",
+      "rules_and_formulas": ["Aadaa = Afaan, amantaa, duudhaa, aartii, uffannaa fi nyaata hawaasaa."]
+    },
+    {
+      "number": 11,
+      "question": "Biyya keenya keessa ummattoota afaan, amantiifi haala jireenyaa adda addaa qabanitu jiraatu. Jechi kun gabaabbatee yoo ibsamu kam bakka bu'a?",
+      "options": { "A": "Biya ummattoota aadaa garaagaraa qaban ta'uu", "B": "Biya ummata lakkoofsa guddaa", "C": "Biya waliin jireenyi ummattoota walxaxaa ta'e", "D": "Ummata haalli jireenyaa duubatti hafaa ta'e" },
+      "answer": "A",
+      "explanation": "Afaan, amantaa fi haalli jireenyaa adda addaa garaagarummaa aadaa (cultural diversity) agarsiisa.",
+      "rules_and_formulas": ["Afaan + Amantaa + Haala jireenyaa = Aadaa hawaasaa."]
+    },
+    {
+      "number": 12,
+      "question": "Yeroo ammaa addunyaa ganda takko kan taasisu maali?",
+      "options": { "A": "Walitti siquu ardilee", "B": "Babal'achuu magaalotaa", "C": "Addunyaan siyaasan tokko ta'uu", "D": "Tamsaa'ina beekumsaafi odeeffannoo" },
+      "answer": "D",
+      "explanation": "Teknooloojii quunnamtii, interneetii fi tamsa'inni odeeffannoo fi beekumsaa addunyaa akka ganda tokkotti wal quunnamsiisa (Global village).",
+      "rules_and_formulas": ["Global village = Quunnamtii saffisaa fi tamsaa'ina odeeffannoo/beekumsaa."]
+    },
+    {
+      "number": 13,
+      "question": "Adeemsi qabeenya uumamaa fayyadamuun oomisha oomishuu sochii dinagdee kami?",
+      "options": { "A": "Sadarkaa 2ffaa", "B": "Sadarkaa 3ffaa", "C": "Sadarkaa 4ffaa", "D": "Sadarkaa 1ffaa" },
+      "answer": "D",
+      "explanation": "Sochiin dinagdee sadarkaa 1ffaa (Primary economic activity) kallattiin qabeenya uumamaa (qonna, albuuda, bosona, qurxummii) baasuu/oomishuudha.",
+      "rules_and_formulas": ["Sadarkaa 1ffaa = Qabeenya uumamaa baasuu; 2ffaa = Warshaa/oomisha jijjiiruu; 3ffaa = Tajaajila."]
+    },
+    {
+      "number": 14,
+      "question": "Sochii dinagdee tajaajila kennuun beekamu isa kami?",
+      "options": { "A": "Sochii dinagdee sadarkaa 2ffaa", "B": "Sochii dinagdee sadarkaa 3ffaa", "C": "Sochii dinagdee sadarkaa 1ffaa", "D": "Sochii dinagdee sadarkaa 4ffaa" },
+      "answer": "B",
+      "explanation": "Sochiin dinagdee sadarkaa 3ffaa (Tertiary sector) daldala, geejjiba, baankii, barnoota, fayyaa fi tuuriizimii fa'a dabalatee tajaajila kenna.",
+      "rules_and_formulas": ["Tajaajila (Daldala, Geejjiba, Fayyaa, Barnoota) = Sadarkaa 3ffaa."]
+    },
+    {
+      "number": 15,
+      "question": "Yeroo ammaa ummanni addunyaa lakkoofsi guddaan (67%) ta'u hojii dinagdee kam irratti bobba'ee jiraata?",
+      "options": { "A": "Qonna", "B": "Tuuriizimii", "C": "Hojii bosonaa", "D": "Warshaan oomishuu" },
+      "answer": "A",
+      "explanation": "Biyyoota hedduu keessatti, keessattuu biyyoota guddachaa jiran keessatti, qonni hojii ummanni baay'een irratti hirmaatudha.",
+      "rules_and_formulas": ["Qonni hojii dinagdee bu'uuraa ummata baay'ee qabuudha."]
+    },
+    {
+      "number": 16,
+      "question": "Bu'aawwan daldalaa keessaa tokko kan ta'e kami?",
+      "options": { "A": "Aadaa hojii qancarsa", "B": "Qabeenyi ni qisaasa'a", "C": "Guddinni magaalotaa ni saffisa", "D": "Sababa walitti bu'iinsati" },
+      "answer": "C",
+      "explanation": "Daldalli waljijjiirraa meeshaalee fi tajaajilaa guddisuun guddina magaalotaa, carraa hojii fi walquunnamtii saffisiisa.",
+      "rules_and_formulas": ["Bu'aa daldalaa = Guddina dinagdee, guddina magaalaa, dhiyeessii oomishaa."]
+    },
+    {
+      "number": 17,
+      "question": "Daldalli Naqamteefi Jimmaa gidduutti gaggeeffamu gosa daldalaa maal jedhama?",
+      "options": { "A": "Daldala biyya keessaa", "B": "Daldala biyya alaa", "C": "Baartariingi", "D": "Invaastimentii" },
+      "answer": "A",
+      "explanation": "Naqamtee fi Jimmaan magaalota Itoophiyaa keessa jiran waan ta'aniif daldalli gidduu isaaniitti taasifamu daldala biyya keessaa (Domestic/Internal trade) jedhama.",
+      "rules_and_formulas": ["Biyya keessatti = Daldala biyya keessaa; Biyyoota adda addaa gidduu = Daldala biyya alaa."]
+    },
+    {
+      "number": 18,
+      "question": "Wal dorgommii gabaatiif gufuu kan ta'u kami?",
+      "options": { "A": "Meeshaaleen qulqullina qabaachuu", "B": "Ummanni odeeffannoo gahaa argachuu", "C": "Gatii kan murteessu gabaa ta'uu", "D": "Meeshaaleen adda addaa ta'uu" },
+      "answer": "C",
+      "explanation": "Gatii dhiyeessii fi fedhiin osoo hin taane nama/dhaaba tokkoon yoo murtaa'e (monopolii ykn gatii seeraan ala murteessuu) wal dorgommii gabaa ni gufachiisa.",
+      "rules_and_formulas": ["Gabaa walabaaf -> Dorgommii, odeeffannoo ifaa fi walqixxummaan barbaachisaadha."]
+    },
+    {
+      "number": 19,
+      "question": "Buusii akka dirqamaatti mootummaan labsamu ta'ee kan lammiileen biyya sana keessa jiraatan irraa kaffalan maal jedhama?",
+      "options": { "A": "Galii", "B": "Daldala alaa", "C": "Gibira", "D": "Kaffaltii beenyaa" },
+      "answer": "C",
+      "explanation": "Gibirri kaffaltii dirqamaa mootummaan seeraan murteessuun galii, qabeenya ykn oomisha lammiilee irratti kaffalamudha.",
+      "rules_and_formulas": ["Gibira = Kaffaltii dirqamaa seeraan mootummaaf kaffalamu."]
+    },
+    {
+      "number": 20,
+      "question": "Itoophiyaa keessatti gibirri ammayyaa kan eegale bara kami?",
+      "options": { "A": "Mootummaa Dargii", "B": "Mootii H/Sillaasee", "C": "Mootii Tewoodiroos", "D": "Mootii Minilik" },
+      "answer": "D",
+      "explanation": "Seenaa Itoophiyaa keessatti sirni gibiraa ammayyaa kan eegale bara Mootii Minilik II (asxaa/kaffaltii asraa/gibira maallaqaan kaffalamuu jalqabsiisuu) dha.",
+      "rules_and_formulas": ["Gibira ammayyaa Itoophiyaa = Bara Mootii Minilik II."]
+    },
+    {
+      "number": 21,
+      "question": "Guddina biyyaa walitti fufaa mirkaneessuuf kan raawwatamuu qaban keessaa tokko kan ta'e kami?",
+      "options": { "A": "Qabeenya sirnaan fayyadamuu", "B": "Qabeenya humnaa ol fayyadamuu", "C": "Lakkoofsa ummataa dabaluu", "D": "Oomisha gara biyyaa galan dabaluu" },
+      "answer": "A",
+      "explanation": "Guddina itti fufiinsa qabu (sustainable development) fiduuf qabeenya uumamaa fi namaa qusannaa fi karooraan itti fayyadamuun murteessaadha.",
+      "rules_and_formulas": ["Itti fayyadama qabeenyaa sirrii = Guddina itti fufiinsa qabu."]
+    },
+    {
+      "number": 22,
+      "question": "Wantoota itti fayyadama qabeenyaa irratti dhiibbaa uuman keessaa jiddu-galeessaa kan ta'e kami?",
+      "options": { "A": "Aadaa hojii", "B": "Qilleensa baramaa", "C": "Kaappitaala", "D": "Teeknooloojii" },
+      "answer": "C",
+      "explanation": "Kaappitaalli (maallaqa, meeshaa, bu'uuraalee misoomaa) humna qabeenya itti baasanii fi itti fayyadaman murteessuuf gahee guddaa qaba.",
+      "rules_and_formulas": ["Kaappitaala + Teknoloojii + Hojii = Oomishaafi itti fayyadama qabeenyaa."]
+    },
+    {
+      "number": 23,
+      "question": "Fedhiin dhiyeessii yoo caale rakkoon uumamuu danda'u maal ta'a?",
+      "options": { "A": "Jireenyi ummataa fooyya'aa deema", "B": "Galiin dhuunfaafi biyyaa ni guddata", "C": "Carraan hojii ni babal'ata", "D": "Gatiin jireenyaa ni qaala'a" },
+      "answer": "D",
+      "explanation": "Meeshaan/tajaajilli barbaadamu (fedhii) yoo baay'atee kan dhiyaatu (dhiyeessii) xiqqaa ta'e, gatiin meeshaalee ni dabala (qaala'ina gatii fida).",
+      "rules_and_formulas": ["Fedhii > Dhiyeessii -> Gatiin ni qaala'a."]
+    },
+    {
+      "number": 24,
+      "question": "Bosona kunuunsuudhaan bu'aa argamu keessaa tokko kami?",
+      "options": { "A": "Gabateen bishaan lafa jalaa xiqqaachuu", "B": "Haramni biyyee dabaluu", "C": "Kuufamni bishaan fuula lafaa dabaluu", "D": "Hongeefi beelli babal'achuu" },
+      "answer": "C",
+      "explanation": "Bosonni lolaa hidhee bishaan lafa keessa akka seenu godha, harama biyyee ni ittisa, kuufama bishaanii fi qilleensa gaarii eega.",
+      "rules_and_formulas": ["Kunuunsa bosonaa -> Harama biyyee hir'isa, kuufama bishaanii eega."]
+    },
+    {
+      "number": 25,
+      "question": "Biyya keenyatti daagaa hojjechuun beekkamtii 'UNESCO' irraa kan argate hawaasa kami?",
+      "options": { "A": "Koonsoo", "B": "Affaar", "C": "Guraage", "D": "Sumaalee" },
+      "answer": "A",
+      "explanation": "Aadaan daagaa hojjechuu (Terracing) hawaasa Koonsoo (Kibba Itoophiyaa) hambaa aadaa addunyaa UNESCO irratti galmaa'edha.",
+      "rules_and_formulas": ["Daagaa Koonsoo = Hambaa aadaa addunyaa UNESCO."]
+    },
+    {
+      "number": 26,
+      "question": "Miidhaa qabeenya uumamaa kunuunsuu dhabuu irraa dhufu kami?",
+      "options": { "A": "Hir'achuu faalama qabeenyaa", "B": "Galiin biyyaa dachaan dabaluu", "C": "Hanqina bishaan qulqulluu", "D": "Dabaluu oomishtummaa" },
+      "answer": "C",
+      "explanation": "Qabeenya uumamaa kunuunsuu dhabuun manc'ina bosonaa, harama biyyee, faalamaa fi hanqina bishaan qulqulluu fida.",
+      "rules_and_formulas": ["Kunuunsuu dhabuu -> Manc'ina qabeenyaa, faalama, hanqina bishaanii."]
+    },
+    {
+      "number": 27,
+      "question": "Horsiisee bulaan daangaa waliin gooddatan lafa margaa akkamitti fayyadamuu qabu?",
+      "options": { "A": "Lafa margaa fayyadamuu dhiisuu", "B": "Qusannaafi walii galteen fayyadamuu", "C": "Kan lakkoofsa guddaa akka fayyadamu eyyamuu", "D": "Duguuganii fayyadamuu" },
+      "answer": "B",
+      "explanation": "Lafa margaa waliinii (communal grazing land) walii galtee, qusannaa fi marsaan fayyadamuun lafti akka hin saalamne/hin mancaane eega.",
+      "rules_and_formulas": ["Qabeenya waliinii -> Walii galtee, qusannaa fi itti fayyadama itti fufiinsa qabu."]
+    },
+    {
+      "number": 28,
+      "question": "Kanneen armaan gadii keessaa kam yoo kununsine biyyee fi bishaan kunuunsuu dandeenya?",
+      "options": { "A": "Bosona", "B": "Ifa aduu", "C": "Bineensota", "D": "Albuudota" },
+      "answer": "A",
+      "explanation": "Hiddi mukkeenii fi uwwisni bosonaa biyyee qabee akka hin dhiqamne eega, bishaanis lafa keessa seensisuun burqaawwan eega.",
+      "rules_and_formulas": ["Bosona kunuunsuu = Biyyee fi bishaan kunuunsuu."]
+    },
+    {
+      "number": 29,
+      "question": "Jaarraa 16ffaa fi 17ffaa keessa Ameerikaa Kibbaa to'achuun ol'aantummaa siyaasaafi dinagdee kan argatan biyyoota kami?",
+      "options": { "A": "Ingiliizifi Jarman", "B": "Faransaayfi Xaaliyaanii", "C": "Raashiyaafi Ameerikaa", "D": "Ispeeniifi Poorchugaal" },
+      "answer": "D",
+      "explanation": "Jaarraa 16ffaa fi 17ffaa keessa Ispeenii fi Poorchugaal (Biraaziil dabalatee) kutaa guddaa Ameerikaa Kibbaa kolonii godhatanii turan.",
+      "rules_and_formulas": ["Ameerikaa Kibbaa (Jaarraa 16-17) = Ispeenii fi Poorchugaal."]
+    },
+    {
+      "number": 30,
+      "question": "Xiyyeeffannaan yaadota haaraa baroota durii (Renaissance) maal ture?",
+      "options": { "A": "Qarooma durii irra deebi'uun gadi fageenyaan qorachuu", "B": "Qarooma durii haaran bakka buusuu", "C": "Amantiiwwan durii haaraatti jijjiiruu", "D": "Sababeessuu malee beekumsa haaraa fudhachuu" },
+      "answer": "A",
+      "explanation": "Sochiin Haaromsaa (Renaissance) qarooma Giriikii fi Roomaa durii deebisanii qorachuu, aartii, saayinsii fi yaada bilisaa guddisuu irratti xiyyeeffate.",
+      "rules_and_formulas": ["Haaromsa (Renaissance) = Qarooma durii Giriikii fi Roomaa deebisanii qorachuu/jabeessuu."]
+    },
+    {
+      "number": 31,
+      "question": "Sababni ka'umsa sochii haaromsaa maal ture?",
+      "options": { "A": "Hanqina midhaan nyaataa Awurooppaa muudate", "B": "Safuu eeguu dhiisuu gaggeessitoota amantii Kaatoliikii", "C": "Koloneeffattoota irratti mormii Awurooppaanotaa", "D": "Daangeffamuu aangoo amantii Kaatoliikii" },
+      "answer": "B",
+      "explanation": "Dhiibbaa amantii, dogoggora/hanqina naamusa gaggeessitoota amantii yeroo sanaa fi fedhii beekumsaa/saayinsii babal'achuu irraa ka'e.",
+      "rules_and_formulas": ["Sababoota haaromsaa/fooyya'iinsaa keessaa tokko dhiibbaa fi hanqina bulchiinsa/naamusa amantii yeroo sanaati."]
+    },
+    {
+      "number": 32,
+      "question": "Warraaqsi induustirii yeroo jalqabaaf eessatti mul'ate?",
+      "options": { "A": "Ameerikaa", "B": "Jaappaan", "C": "Ingiliiz", "D": "Chaaynaa" },
+      "answer": "C",
+      "explanation": "Warraaqsi Induustirii (walakkeessa jaarraa 18ffaa) jalqabaaf Ingiliiz (Biriiten Guddaa) keessatti eegale.",
+      "rules_and_formulas": ["Warraaqsa Induustirii = Jalqaba Ingiliiz (Biriiten Guddaa)."]
+    },
+    {
+      "number": 33,
+      "question": "Bu'aan warraaqsa induustirii maali?",
+      "options": { "A": "Godaansi baadiyyaa gara magaalaa hir'achuu", "B": "Humni namaa maashinootaan bakka bu'uu", "C": "Faalamni qilleensaa miidhaa fiduu eegaluu", "D": "Biyyoonni Afrikaa sirna kolonii jala galuu" },
+      "answer": "B",
+      "explanation": "Warraaqsi induustirii oomisha harkaa gara oomisha maashinaatti jijjiire; humni namaa maashinootaa fi warshaaleen bakka bu'e (akkasumas oomisha baay'ee fi fedhii meeshaa dheedhii dabale).",
+      "rules_and_formulas": ["Warraaqsa Induustirii -> Maashinootaan oomishuu, guddina magaalaa, barbaacha meeshaa dheedhii."]
+    },
+    {
+      "number": 34,
+      "question": "Waraana Addunyaa 1ffaa booda waraanni biroo akka hin uumamne fala yaadame keessaa tokko maal ture?",
+      "options": { "A": "Liigii mootummoota addunyaa hundeessuu", "B": "Meeshaa waraanaa oomishuu dhiisuu", "C": "Biyyoota sirna siyaasaa tokkotti fiduu", "D": "Biyyoota Afrikaa kolonii jala akka turan gochuu" },
+      "answer": "A",
+      "explanation": "Waraana Addunyaa 1ffaa (1914–1918) booda nagaa addunyaa eeguuf Liigiin Mootummootaa (League of Nations) bara 1920 hundeeffame.",
+      "rules_and_formulas": ["Waraana Addunyaa 1ffaa booda -> Liigii Mootummootaa (1920)."]
+    },
+    {
+      "number": 35,
+      "question": "Sababni bu'uuraa ka'umsa Waraana Addunyaa 2ffaa maal ture?",
+      "options": { "A": "Faashistummaa fi naazistummaan cimaa dhufuu", "B": "Ajjeechaa Firaansis Fardinaandiifi haadha warraa isaa", "C": "Babal'achuu sirna sooshaaliizimii", "D": "Raashiyaan Ameerikaa irratti waraana banuu" },
+      "answer": "A",
+      "explanation": "Olka'iinsa Faashistummaa (Xaaliyaanii) fi Naazistummaa (Jarmanii), haaloo Waliigaltee Versaa'ilsii fi babal'ina weeraraa irraa Waraanni Addunyaa 2ffaa ka'e.",
+      "rules_and_formulas": ["Ajjeechaa Firaansis Fardinaand = Sababa ka'umsa Waraana Addunyaa 1ffaa; Faashistummaa/Naazistummaa = Waraana Addunyaa 2ffaa."]
+    },
+    {
+      "number": 36,
+      "question": "Waraana addunyaa 2ffaa booda Raashiyaafi Ameerikaan olaantummaa argachuun isaanii maaliif ka'umsa ta'e?",
+      "options": { "A": "Waraana addunyaa 3ffaa", "B": "Warraaqsa induustirii", "C": "Waraana ololaa", "D": "Jalqabuu yaada haaraa" },
+      "answer": "C",
+      "explanation": "Waraana Addunyaa 2ffaa booda Ameerikaan (kaappitaalistii) fi USSR/Raashiyaan (sooshaalistii) humna guddaa ta'uun Waraana Ololaa (Cold War) gidduu isaaniitti eegalan.",
+      "rules_and_formulas": ["USA vs USSR (Waraana Addunyaa 2ffaa booda) -> Waraana Ololaa (Cold War)."]
+    },
+    {
+      "number": 37,
+      "question": "Taateewwan Waraana Addunyaa 2ffaa keessaa tokko kan ta'e kami?",
+      "options": { "A": "Guddina dinagdee addunyaa", "B": "Diigamuu sirna koloneeffannaa", "C": "Hundeeffamuu liigii mootummootaa", "D": "Michummaan Raashiyaafi Ameerikaa cimuu" },
+      "answer": "B",
+      "explanation": "Waraanni Addunyaa 2ffaa humna koloneeffattoota Awurooppaa laaffisuun qabsoo bilisummaa fi diigamuu sirna koloneeffannaa saffisiise.",
+      "rules_and_formulas": ["Waraana Addunyaa 2ffaa booda -> Diigamuu koloneeffannaa fi hundeeffamuu UN (1945)."]
+    },
+    {
+      "number": 38,
+      "question": "Miidhaa waraana ololaa keessaa tokko kan ta'e kami?",
+      "options": { "A": "Lubbuun namoota heddu baduu", "B": "Addunyaan siyaasa tokkotti dhufuu", "C": "Biyyoonni Afrikaa heddu bilisoomuu", "D": "Kooriyaan lamatti qoodamtee hafuu" },
+      "answer": "D",
+      "explanation": "Walmorkii Waraana Ololaa keessatti Kooriyaan (Kaabaa fi Kibbaa) bakka lamatti qoodamtee hafte; Veetinaamis haaluma kanaan qoodamte.",
+      "rules_and_formulas": ["Waraana Ololaa -> Qoodamuu Kooriyaa, dorgommii meeshaa nukleeraa."]
+    },
+    {
+      "number": 39,
+      "question": "Sirni daldala garbaa kan balaaleffamu keessaa tokko maaliini?",
+      "options": { "A": "Mirgi dhala namaa sarbamuu", "B": "Hojii dhabdummaan hir'achuu", "C": "Lakkoofsi ummataa dabaluu", "D": "Qabeenyi uumamaa manca'uu" },
+      "answer": "A",
+      "explanation": "Daldalli garbaa ilmaan namootaa akka meeshaatti gurguruu, gidirsuu fi mirga namoomaa bu'uuraa sarbuudha.",
+      "rules_and_formulas": ["Daldala garbaa = Sarbamuu mirga namoomaa fi kabaja dhala namaa."]
+    },
+    {
+      "number": 40,
+      "question": "Bu'uurri sochii faallaa daldala garbaa maaliin walqabata?",
+      "options": { "A": "Daldalli garbaa cimee itti fufuu", "B": "Warraaqsa induustirii", "C": "Daandiin daldala garbaa cufamuu", "D": "Waraanni addunyaa 2ffaa eegaluu" },
+      "answer": "B",
+      "explanation": "Warraaqsi induustirii maashinoota babal'isuu fi hojii kaffaltii/oomisha industirii barbaaduun garbummaa irratti mormii fi haqa namoomaa wajjin walqabatee dhufe.",
+      "rules_and_formulas": ["Warraaqsa induustirii + Qabsoo mirga namoomaa -> Dhabamsiisa daldala garbaa."]
+    },
+    {
+      "number": 41,
+      "question": "Qabsoo ummanni Afrikaa sirna kolonii irratti gaggeesse keessaa kan milkaa'e ummata kami?",
+      "options": { "A": "Seenegaal", "B": "Itoophiyaa", "C": "Gaanaa", "D": "Naayjeeriyaa" },
+      "answer": "B",
+      "explanation": "Itoophiyaan Injifannoo Adwaa (1896) fi qabsoo sabaafi sablammootaatiin birmadummaa ishee eeggachuun kolonii jala osoo hin galin hafte.",
+      "rules_and_formulas": ["Adwaa (1896) -> Eegumsa bilisummaa Itoophiyaa."]
+    },
+    {
+      "number": 42,
+      "question": "Bu'uurri rakkoolee daangafi walitti bu'iinsa biyyoota Afrikaa amma jiruu maali?",
+      "options": { "A": "Sirna kolonii", "B": "Garaagarummaa aadaa", "C": "Guddina dinagdee", "D": "Fedhii walitti makamuu" },
+      "answer": "A",
+      "explanation": "Koloneeffattoonni Awurooppaa ummattootaafi gosa osoo hin ilaalin daangaa sararuu isaaniitiin rakkoowwan daangaa fi walitti bu'iinsi hedduun uumaman.",
+      "rules_and_formulas": ["Daangaa kolonii -> Rakkoolee daangaa Afrikaa."]
+    },
+    {
+      "number": 43,
+      "question": "Afrikaanonni lammii Ameerikaa mirga ummata gurraachaa kabachiisuuf dhaabbanni hundeessan maal jedhama?",
+      "options": { "A": "Dhaabbata gargaarsa Ameerikaa (USAID)", "B": "Dhaabbata Tokkummaa Afrikaa (Dh.T.A)", "C": "Dhaabbata misooma kibba Afrikaa (SADC)", "D": "Paan-Afrikaanizimii" },
+      "answer": "D",
+      "explanation": "Sochiin Paan-Afrikaanizimii (Pan-Africanism) tokkummaa fi mirga ummata gurraachaa Afrikaa fi diyaaspooraa (Ameerikaa dabalatee) falmuuf ka'e.",
+      "rules_and_formulas": ["Paan-Afrikaanizimii = Tokkummaa fi mirga ummata gurraachaa."]
+    },
+    {
+      "number": 44,
+      "question": "Yaadni jalqabaa hundeeffama walta'iinsa mootummoota gaanfa Afrikaa misoomaaf (IGADD) maal ture?",
+      "options": { "A": "Dursi misooma baha Afrikaa", "B": "Olaantummaa biyyoota Afrikaa", "C": "Sirna koloneeffannaa deeggaru", "D": "Humna waraanaa ijaaruu fi cimsuu" },
+      "answer": "A",
+      "explanation": "IGADD (booda IGAD ta'e) jalqabaaf hongee, beela fi misooma naannoo to'achuu fi dursi misooma naannoo kennuuf hundeeffame.",
+      "rules_and_formulas": ["IGADD -> Misooma, hongee fi beela to'achuu naannoo Gaanfa Afrikaa."]
+    },
+    {
+      "number": 45,
+      "question": "Mootummaan ammayyaa Itoophiyaa ijaaruu kan eegale bara mootii kamitti?",
+      "options": { "A": "Minilik II", "B": "H/Sillaasee", "C": "Yohaannis IV", "D": "Teewoodiroos II" },
+      "answer": "D",
+      "explanation": "Mootii Teewoodiroos II (1855–1868) biyya tokkomsuu, waraana ammayyeessuu fi sirna bulchiinsa giddugaleessaa ijaaruu jalqabe.",
+      "rules_and_formulas": ["Teewoodiroos II = Jalqaba ijaarsa mootummaa giddugaleessaa/ammayyaa Itoophiyaa."]
+    },
+    {
+      "number": 46,
+      "question": "Weerartoota Suudaan, Misiriifi Xaaliyaanii erga falmaa tureen booda Matammaa irratti loltoota Suudaaniin kan ajjeefame eenyu?",
+      "options": { "A": "Teewoodiroos II", "B": "H/Sillaasee", "C": "Minilik II", "D": "Yohaannis IV" },
+      "answer": "D",
+      "explanation": "Mootii Yohaannis IV waraana Mahdistii Suudaan wajjin waraana Matammaa (1889) irratti madaa'ee du'e.",
+      "rules_and_formulas": ["Matammaa (1889) -> Du'a Mootii Yohaannis IV."]
+    },
+    {
+      "number": 47,
+      "question": "Mala Minilik II mootummaa ammayyaa Itoophiyaa hundeessuuf fayyadame keessaa tokko maal ture?",
+      "options": { "A": "Hariiroo fuudhaafi heeruma raawwachuu", "B": "Humna waraanaa Xaaliyaanitti fayyadamuu", "C": "Aangoo mootummoota naannoleetiif qooduu", "D": "Biyyattii naannoleetti qooduu" },
+      "answer": "A",
+      "explanation": "Minilik II waraana, araara/walii galtee fi hariiroo fuudhaafi heerumaa gaggeessuun naannolee walitti fiduu fi aangoo jabeeffate.",
+      "rules_and_formulas": ["Mala babal'ina/ijaarsa mootummaa = Waraana, walii galtee fi fuudhaafi heeruma."]
+    },
+    {
+      "number": 48,
+      "question": "Wiirtuu daldala daandii dheeraa daangaa kaaba dhiha Itoophiyaa irratti argamu kan ture kami?",
+      "options": { "A": "Mitsiwwaa", "B": "Matammaa", "C": "Adawaa", "D": "Gondar" },
+      "answer": "B",
+      "explanation": "Matammaan daangaa kaaba-dhihaa irratti argamuun wiirtuu daldalaa fi quunnamtii gara Suudaanitti geessu ture.",
+      "rules_and_formulas": ["Matammaa = Wiirtuu daldala daangaa kaaba-dhihaa."]
+    },
+    {
+      "number": 49,
+      "question": "Itoophiyaan yeroo jalqabaatiif hariiroo dippilomaasii biyyoota alaa waliin mallatteessite bara mootii kamitti?",
+      "options": { "A": "Teewoodiroos II", "B": "Minilik II", "C": "Yoohaannis IV", "D": "H/Sillaasee" },
+      "answer": "B",
+      "explanation": "Bara Minilik II keessa Itoophiyaan ergamtootaa fi waliigalteewwan dippilomaasii biyyoota alaa (Faransaay, Ingiliiz, Xaaliyaanii, kkf) waliin bal'inaan mallatteessite.",
+      "rules_and_formulas": ["Hariiroo dippilomaasii bal'aa/jalqaba ammayyaa = Bara Minilik II."]
+    },
+    {
+      "number": 50,
+      "question": "Bara durii irraa eegalee hariiroo Itoophiyaan biyyoota addunyaa waliin qabaachuu ragaan ibsu kami?",
+      "options": { "A": "Mirgoota lammilee kabachiisuu", "B": "Sirna koloneeffannaa ofirraa qolachuu", "C": "Miseensa dhaabbata mootummoota gamtoomanii (UNO) ta'uu", "D": "Qabeenya uumamaa kunuunsuun jijjiirama qilleensaa too'achuu" },
+      "answer": "C",
+      "explanation": "Miseensa dhaabbata idil-addunyaa (akka Liigii Mootummootaa fi UN) ta'uun hariiroo Itoophiyaan biyyoota addunyaa waliin qabdu mirkaneessa.",
+      "rules_and_formulas": ["Miseensummaa dhaabbata addunyaa (UN) = Hariiroo idil-addunyaa."]
+    },
+    {
+      "number": 51,
+      "question": "Sababni weerartoonni yeroo adda addaa Itoophiyaa qabachuuf yaalanii hin milkoofneef maali?",
+      "options": { "A": "Meeshaa waraanaa ammayyaa waan qabduufi", "B": "Tokkummaan sabootaafi sablammootaa jiraachuu", "C": "Lakkoofsi ummataa guddaa ta'uu", "D": "Iddoo istiraateejikaalawaa ta'etti argamuu" },
+      "answer": "B",
+      "explanation": "Tokkummaa, jaalala biyyaa fi falmaa waliinii sabootaafi sablammoota Itoophiyaatu weerartoota ofirraa qolachuu danda'e.",
+      "rules_and_formulas": ["Tokkummaa sabootaa + Jaalala biyyaa = Eegumsa birmadummaa."]
+    },
+    {
+      "number": 52,
+      "question": "Bara 1848 dirree waraanaa Dabaaqii, bara 1875 Gundat akkasumas, bara 1876 Guraa irratti Itoophiyaadhaan biyyi moo'amte kami?",
+      "options": { "A": "Suudaan", "B": "Xaaliyaanii", "C": "Somaaliyaa", "D": "Misir" },
+      "answer": "D",
+      "explanation": "Dabaaqii (1848), Gundat (1875) fi Guraa (1876) irratti humnoonni Misir (Ijiipt) Itoophiyaadhaan moo'aman.",
+      "rules_and_formulas": ["Dabaaqii (1848), Gundat (1875), Guraa (1876) = Injifannoo Misir irratti."]
+    },
+    {
+      "number": 53,
+      "question": "Barri Itoophiyaanonni Adawaa irratti Xaaliyaanota moo'atan kami?",
+      "options": { "A": "1896", "B": "1889", "C": "1887", "D": "1756" },
+      "answer": "A",
+      "explanation": "Waraanni Adawaa Bitootessa 2, bara 1896 (1888 A.L.I) gaggeeffamee Itoophiyaan Xaaliyaanii irratti injifannoo seena-qabeessa galmeessite.",
+      "rules_and_formulas": ["Waraana Adawaa = 1896 (Faranjii) / 1888 (Itoophiyaa)."]
+    },
+    {
+      "number": 54,
+      "question": "Yeroo weerara Somaaliyaa biyyi cinaa Itoophiyaa dhaabbachuun gargaarte kami?",
+      "options": { "A": "Ameerikaa", "B": "Keeniyaa", "C": "Jibuutii", "D": "Kuubaa" },
+      "answer": "D",
+      "explanation": "Yeroo weerara Somaaliyaa (1977/78) biyyoonni akka Kuubaa fi USSR Itoophiyaa cinaa dhaabbachuun deeggarsa kennaniiru.",
+      "rules_and_formulas": ["Deeggarsa yeroo weerara Somaaliyaa = Kuubaa fi michoota ishee."]
+    },
+    {
+      "number": 55,
+      "question": "Jijjiiramni qilleensaa maali?",
+      "options": { "A": "Haalonni qilleensaa haaran yeroo gabaabaaf uumamuu", "B": "Haalonni qilleensaa haaran yeroo dheeraaf uumamuu", "C": "Dabaluu teempreecharaa", "D": "Hir'achuu roobaa" },
+      "answer": "B",
+      "explanation": "Jijjiiramni qilleensaa (Climate change) jijjiirama haala qilleensaa (teempreechara, rooba, kkf) kan yeroo dheeraaf (waggoota kurnan hedduuf) turuudha.",
+      "rules_and_formulas": ["Yeroo gabaabaa = Haala qilleensa guyyaa (Weather); Yeroo dheeraa = Jijjiirama qilleensaa (Climate change)."]
+    },
+    {
+      "number": 56,
+      "question": "Hoo'a qilleensa naannoo lafaa dabaluu keessatti kamtu gahee guddaa qaba?",
+      "options": { "A": "Oksijiiniifi naaytiroojiinii", "B": "Argoonii fi oksijiinii", "C": "Sochii ardiilee", "D": "Gaazota giriin haawusii" },
+      "answer": "D",
+      "explanation": "Gaazota giriin haawusii (Greenhouse gases, akka CO2, methane) hoo'a qilleensa keessatti qabuun hoo'a addunyaa (global warming) dabalu.",
+      "rules_and_formulas": ["Gaazota giriin haawusii dabaluu -> Hoo'a addunyaa dabaluu."]
+    },
+    {
+      "number": 57,
+      "question": "Maddoota anniisaa of haaromsaniin fayyadamuun bu'aa maalii qaba?",
+      "options": { "A": "Miidhaan lolaan dhufu ni dabala", "B": "Gaazonni giriin haawusii ni hir'atu", "C": "Bakka hundatti waan argamaniifi", "D": "Jijjiiramni qilleensaa ni saffisa" },
+      "answer": "B",
+      "explanation": "Annisaa of haaromsaa (soolaarii, bubbee, bishaanii) fayyadamuun qilleensa faaluu fi gaasota giriin haawusii baay'ee hir'isa.",
+      "rules_and_formulas": ["Annisaa of haaromsaa -> Faalamaa fi gaasota giriin haawusii hir'isa."]
+    },
+    {
+      "number": 58,
+      "question": "Sagantaa bara baraan biqiltuu dhaabuu bu'aa maalii qaba?",
+      "options": { "A": "Hoo'a addunyaa dabala", "B": "Gammoojjummaa babal'isa", "C": "Jijjiirama qilleensaa hir'isa", "D": "Gaazota giriin haawusii baay'isa" },
+      "answer": "C",
+      "explanation": "Biqiltuu dhaabuun CO2 xuuxee oksijiinii kennuun, harama biyyee ittisuun dhiibbaa jijjiirama qilleensaa hir'isa.",
+      "rules_and_formulas": ["Biqiltuu dhaabuu -> CO2 hir'isa, jijjiirama qilleensaa ittisa/hir'isa."]
+    },
+    {
+      "number": 59,
+      "question": "Sababa hanqina bishaan qulqulluu hintaane kami?",
+      "options": { "A": "Dabaluu hoo'a addunyaa", "B": "Faalama bishaanii", "C": "Bishaan seeraan fayyadamuu", "D": "Saffisaan dabaluu ummataa" },
+      "answer": "C",
+      "explanation": "Bishaan seeraan/qusannaan fayyadamuun hanqina bishaanii hin fidu; faalama bishaanii, goginsa/hoo'a fi dabaluun ummataa hanqina fidu.",
+      "rules_and_formulas": ["Seeraan fayyadamuu = Furmaata, hanqina miti."]
+    },
+    {
+      "number": 60,
+      "question": "Kunuunsa naannootiif taasifamu keessatti namoota maal dalagan dinqisiifatta?",
+      "options": { "A": "Itti fayyadama qabeenya uumamaa dachaan kan guddisan", "B": "Qabeenya uumamaa itti fayyadamuu dhiisan", "C": "Kan isaan fayyadan qofa kan kunuunsan", "D": "Irra deebi'uun oomishanii fayyadaman" },
+      "answer": "D",
+      "explanation": "Irra deebi'uun fayyadamuu (reuse), irra deebi'uun oomishuu (recycle) fi hir'isuu (reduce) 3Rs kunuunsa naannoo bu'a qabeessaati.",
+      "rules_and_formulas": ["Reduce, Reuse, Recycle (3Rs) = Kunuunsa naannoo."]
+    }
+  ]
+}
