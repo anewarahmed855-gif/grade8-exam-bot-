@@ -1,0 +1,1117 @@
+{
+  "exam_metadata": {
+    "subject": "Afaan Oromoo",
+    "subject_code": "01",
+    "track": "Afaan Oromoo akka Afaan Jalqabaa",
+    "grade": 8,
+    "year_ec": 2017,
+    "year_gc": 2025,
+    "issuing_body": "BBO (Biiroo Barnoota Oromiyaa)",
+    "total_questions": 60,
+    "handwritten_marks_removed": true,
+    "missing_text_restored_from_curriculum": true,
+    "scan_completeness_notes": "Waraqaa qormaataa skaan ta'e keessaa gaaffileen tokko tokko (fkn. 5, 6, 7, 8, 15, 24-29, 52) sararamaa ykn garagaltee waan mul'ataniif, akkasumas qubeewwan/filannoowwan tokko tokko waan ciccitaniif, caaslugaafi kitaabota barnootaa kutaa 7fi 8 irratti hundaa'uun guutamaniiru."
+  },
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "question_range": "1-23"
+    },
+    {
+      "section_number": 2,
+      "title": "KUTAA LAMA: BARREESSUU",
+      "question_range": "24-31"
+    },
+    {
+      "section_number": 3,
+      "title": "KUTAA SADI: CAASLUGA",
+      "question_range": "32-50"
+    },
+    {
+      "section_number": 4,
+      "title": "KUTAA AFUR: AFOOLA",
+      "question_range": "51-54"
+    },
+    {
+      "section_number": 5,
+      "title": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "question_range": "55-60"
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "passage_1_abbaa_gadaa",
+      "question_range": "32-35",
+      "source_reference": "Madda kitaaba Gadaa kutaa 7 fi yuunitii 17 irraa fooyya'ee kan fudhatame",
+      "paragraphs": [
+        "Abbaan Gadaa aangawoota bulchiinsa Sirna Gadaa keessaa nama akka bulchaatti dorgomuun filatamee ummata hogganudha. Innis ulaagaafi adeemsa dheeraa kan qabu yoo ta'u, maatii, gosaafi hayyoota kan hirmaachisudha.",
+        "Abbaa Gadaa ta'anii filatamuuf, ulaagaan tokkoffaa ciminoota dhuunfaati. Kunis, gootummaa, obsa, amanamummaa, aantummaa qabaachuu, dandeettii nagaa buusuufi nama hincabaqne ta'uun isaa hawaasa bal'aadhaan madaalama.",
+        "Abbaa Gadaa ta'uuf ulaagaan inni lammataa beekumsa aadaa, duudhaa, falaasama hawaasaafi daangaa lafa bulchuuf deemuu irratti qabudha. Kana malees, heeraafi seera Gadaa beekuun kabajuufi kabachiisuu danda'uu, haqa eeguu, dandeettii murtii haqaa kennuu qabaachuufi sadarkaalee Gadaa Dabballee hanga Doorii jiran keessa darbuun'is ulaagaa isa murteessaadha.",
+        "Abbaa Gadaa ta'uuf ulaagaan inni sadaffaan immoo, seenduubee gaarii qabaachuudha. Kunis gochoota badaafi qaanessaa ta'an kanneen akka hannaa, sobaafi loogii irraa bilisa ta'uu qaba. Dabalataan haadha warraa qabaachuu, safuu beekuufi namuusa gaariis qabaachuu qaba.",
+        "Walumaagalatti, namni Abbaa Gadaa ta'u kan uummanni oduun beeku osoo hintaane kan qabatamaan beeku ta'uu qaba."
+      ]
+    },
+    {
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "question_range": "55-60",
+      "source_reference": "Madda kitaaba Afaan Oromoo kutaa 8ffaa fuula 69 irraa fooyya'ee kan fudhatame",
+      "paragraphs": [
+        "Jabana kana wantoota walitti dhufeenya namootaa ariifachiisuufi fedhii isaanii guutuun gahee guddaa qaban keessaa tokko miidiyaa hawaasaati. Miidiyaa hawaasaa keessaa feesbuukii, waatisaappii, vaayibarii, inistaagiraamii, yuutuubiifi kanneen kana fakkaatan maqaa dhahuun nidanda'ama. Namoonni miidiyaa hawaasaa kanneen fayyadamuun sekoondii muraasa keessatti odeeffannoo addunyaarra jiru argachuus waliif dabarsuus danda'u.",
+        "Miidiyaan kun nama gamnummaafi sagantaadhaan hinfayyadamne akkuma alkooliifi tamboo araada itti ta'uun miidhaa irraan ga'aa jira. Fakkeenyaaf, namni araada miidiyaa hawaasaatiin qabame, yeroo ofii qoqqoodee itti fayyadamuu hindanda'u. Takkaa miidiyaa sana fayyadamuu jalqabnaan eessa akka jiru of hinbeeku, odeeffaannoo haarawa tokko argee, kan biraatti osuma ce'uu yeroon sokka. Kana irraa kan ka'e, hojjatee argachuun hinjiru. Nideega jechuudha.",
+        "Akkasumas, namni akkasii gama hawaasummaatiin miidhamaadha. Namoota naannoo isaatti argaman waliin yaada waljijjiiruuf iddoo hinkennu. Kun ammoo, ko'ummaaf saaxila. Ko'ummaan kunis turmaata yeroo dheeraa keessa miidhaa xinsammuu fiduu danda'a.",
+        "Kanaafuu, faayidaafi miidhaa miidiyaan hawaasaa qabu addaan baasanii dhimma itti bahuun murteessaadha. Akkuma namoonni yoo mammaakan, \"Osoo hinhubatiin, qubaa hingubatiin,\" jedhan, faayidaafi miidhaa isaa osoo hinbarin miidiyaa hawaasaatti fayyadamuun akkuma galaanaa kokkofalchisaa akka nama nyaatu hubachuun gaariidha."
+      ]
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "vis_ao_2017_1",
+      "page": 1,
+      "type": "scanned_exam_page_with_handwriting_and_rotation",
+      "description": "Fuula 1ffaa qormaata Afaan Oromoo kutaa 8ffaa (bara 2017/2025) kan barreeffama harkaa, mallattoo xirixxiraa/herregaa, fi garaagarummaa kallattii skaanii qabu. Barreeffamoonni harkaa hundi haqamaniiru."
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 1-3 jiraniif hiika walfakkii jecha kennamee filadhu.",
+      "prompt": "Godaanuu",
+      "options": {
+        "A": "Taa'uu",
+        "B": "Utaaluu",
+        "C": "Deemuu",
+        "D": "Gangalchuu"
+      },
+      "correct_answer": "C",
+      "explanation": "Jechi 'godaanuu' hiika walfakkii 'deemuu' ykn bakka tokkoo ka'anii gara biraa buufachuu qaba.",
+      "general_knowledge": "Godaansi namootaa sababoota garaagaraatiin (diinagdee, hawaasummaa, haala qilleensaa, nageenyaa) bakka jireenyaa tokkoo gara bakka biraatti socho'uudha.",
+      "formulas_rules_shortcuts": "Seera hiika walfakkii: Jecha gaafatameef hiika walitti dhihoo (synonym) kan qabu filadhu; 'taa'uun' (A) faallaa gocha sochii godaansuuti.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 2,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 1-3 jiraniif hiika walfakkii jecha kennamee filadhu.",
+      "prompt": "Deeguu",
+      "options": {
+        "A": "Hirmaachuu",
+        "B": "Qoqqooduu",
+        "C": "Sooromuu",
+        "D": "Hiyyoomuu"
+      },
+      "correct_answer": "A",
+      "explanation": "'Deeguu' jechuun gargaaruu, tumsuu, ykn hojii/dhimma tokko irratti qooda fudhachuu/hirmaachuudha.",
+      "general_knowledge": "Aadaa hawaasa Oromoo keessatti deeggarsiifi walgargaarsi (akka daboo, jigii, afooshaa) utubaa tokkummaafi misoomaati.",
+      "formulas_rules_shortcuts": "Seera walfakkii: Jechoota akka 'deeguu, gargaaruu, tumsuu, hirmaachuu' walitti dhiyaatan adda baasi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 3,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 1-3 jiraniif hiika walfakkii jecha kennamee filadhu.",
+      "prompt": "Eela",
+      "options": {
+        "A": "Dirree",
+        "B": "Tulluu",
+        "C": "Boolla",
+        "D": "Tabba"
+      },
+      "correct_answer": "C",
+      "explanation": "'Eela' jechuun boolla bishaanii kan namni ykn horiin bishaan keessaa waraabbatu ykn obaasuudha; kanaaf 'boolla' (C) wajjin walfakkaata.",
+      "general_knowledge": "Eela qotuun aadaa bulchiinsa bishaanii aadaa Oromoo (keessattuu Booranaafi naannawa isaa) keessatti beekamaadha.",
+      "formulas_rules_shortcuts": "Yaadannoo: Tulluufi tabbi (B, D) ol ka'iinsa agarsiisu; eelli gad fageenya/boolla (C) agarsiisa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 4,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 4-6 jiraniif hiika faallaa jecha kennamee filadhu.",
+      "prompt": "Sarbuu",
+      "options": {
+        "A": "Bittinsuu",
+        "B": "Saamuu",
+        "C": "Miidhuu",
+        "D": "Kabajuu"
+      },
+      "correct_answer": "D",
+      "explanation": "'Sarbuu' jechuun maqaa balleessuu, xiqqeessuu, ykn ulfina dhabsiisuudha. Faallaan isaa 'kabajuu' (D) dha.",
+      "general_knowledge": "Safuufi kabajaan namoota walii kennuu keessatti nama hin sarbuun, maqaa hin balleessuun barbaachisaadha.",
+      "formulas_rules_shortcuts": "Seera hiika faallaa (antonym): Gocha nama xiqqeessu ('sarbuu') faallaan isaa gocha ulfina kennu ('kabajuu') ta'a.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 5,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 4-6 jiraniif hiika faallaa jecha kennamee filadhu.",
+      "prompt": "Faayidaa",
+      "options": {
+        "A": "Bu'aa",
+        "B": "Miidhaa",
+        "C": "Gatii",
+        "D": "Qabeenya"
+      },
+      "correct_answer": "B",
+      "explanation": "'Faayidaa' jechuun bu'aa ykn tajaajila gaarii argamsiisudha. Hiikni faallaa isaa 'miidhaa' (B) dha.",
+      "general_knowledge": "Wantoonni baay'een yeroo sirriitti fayyadaman faayidaa qabu; yeroo dogoggoraan fayyadaman ammoo miidhaa fidu.",
+      "formulas_rules_shortcuts": "Faallaa jechootaa: Faayidaa ↔ Miidhaa; Bu'aa (A) walfakkiidha.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 6,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 4-6 jiraniif hiika faallaa jecha kennamee filadhu.",
+      "prompt": "Arjaa",
+      "options": {
+        "A": "Gaarii",
+        "B": "Fayyaa",
+        "C": "Doyna",
+        "D": "Baa'eessa"
+      },
+      "correct_answer": "C",
+      "explanation": "'Arjaa' jechuun nama waan qabu namaaf kennu, gargaaruufi hinwaakkanneedha. Faallaan isaa 'doyna' (doqna / waakkataa) dha.",
+      "general_knowledge": "Arjummaan amala gaarii hawaasa keessatti jaallatamu yoo ta'u, doynni/waakkataan nama waan qabu namaaf hin kenninedha.",
+      "formulas_rules_shortcuts": "Faallaa jechootaa: Arjaa ↔ Doyna (Doqna).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Fayyadama Jechootaa"
+    },
+    {
+      "number": 7,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 7-8 jiraniif jechoota waliin deeman filadhu.",
+      "prompt": "Jechoota asiin gadii keessaa kan 'Hambaa' waliin deemu kami?",
+      "options": {
+        "A": "tajaajilaa",
+        "B": "gaachanaa",
+        "C": "nyaataa",
+        "D": "aadaa"
+      },
+      "correct_answer": "D",
+      "explanation": "'Hambaa aadaa' jedhamee walitti dhufa (hambaa seenaafi aadaa dhalootaa dhalootatti darbu).",
+      "general_knowledge": "Hambaan aadaa qabeenya uummataa kan dhaloota darbe irraa gara dhaloota ammaafi egereetti darbudha.",
+      "formulas_rules_shortcuts": "Walitti dhufeenya jechootaa (collocation): 'Hambaa aadaa' ykn 'hambaa seenaa' waliin deema.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walitti Dhufeenya Jechootaa"
+    },
+    {
+      "number": 8,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 7-8 jiraniif jechoota waliin deeman filadhu.",
+      "prompt": "Jechoota asiin gadii keessaa kan 'Tumuu' waliin deemu kami?",
+      "options": {
+        "A": "sibila",
+        "B": "bishaan",
+        "C": "qilleensa",
+        "D": "dachee"
+      },
+      "correct_answer": "A",
+      "explanation": "'Sibila tumuu' jedhamee beekama; tumtuun sibila ho'isee meeshaalee adda addaa (akka eeboo, haamtuu, qottoo) ittiin tolcha.",
+      "general_knowledge": "Ogummaan sibila tumuu ogummaa harkaa durii kan faayidaa guddaa qabudha.",
+      "formulas_rules_shortcuts": "Walitti dhufeenya jechootaa: 'Sibila tumuu' gocha beekamaadha.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walitti Dhufeenya Jechootaa"
+    },
+    {
+      "number": 9,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Barattoonni cufti seera mana barumsaa kabajuu qabu.",
+      "underlined_word": "cufti",
+      "options": {
+        "A": "baay'een",
+        "B": "hundi",
+        "C": "muraasni",
+        "D": "qofti"
+      },
+      "correct_answer": "B",
+      "explanation": "Galumsa hima kanaa keessatti 'cufti' jechuun 'hundi' (barattoonni hundi) jechuudha.",
+      "general_knowledge": "Seeraafi naamusa mana barumsaa kabajuun barnoota nagaafi bu'a qabeessa taasisuuf gargaara.",
+      "formulas_rules_shortcuts": "Hiika galumsaa (contextual meaning): Jechoota waldhihoo 'cufti' fi 'hundi' wal bakka bu'uu danda'u.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 10,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Hojjattoonni waan dadhabaniif, gaaddisa jalatti boqotan.",
+      "underlined_word": "boqotan",
+      "options": {
+        "A": "bishaan",
+        "B": "qeensa",
+        "C": "haara galfatan",
+        "D": "dhugan"
+      },
+      "correct_answer": "C",
+      "explanation": "Hojjattoonni erga dadhabanii booda gaaddisa jalatti 'haara galfatan' (boqonnaa fudhatan).",
+      "general_knowledge": "Boqonnaafi haara galfannaan humna deebisee ijaaruuf barbaachisaadha.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: Dadhabuu booda 'boqochuu' = 'haara galfachuu'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 11,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Abdiin yeroo baay'ee waan isaa namaaf kennee gala.",
+      "underlined_word": "waan isaa",
+      "options": {
+        "A": "qarshii",
+        "B": "uffata",
+        "C": "humna",
+        "D": "dandeettii"
+      },
+      "correct_answer": "A",
+      "explanation": "Galumsa kennuu fi galuu keessatti jechi 'waan isaa' asitti 'qarshii' (A) agarsiisuu danda'a.",
+      "general_knowledge": "Hiikni jechaa yeroo baay'ee naannoo himaatti argamuun (galumsaan) murtaa'a.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: Himicha guutuu ilaaluun jecha galumsa sanaaf ta'u filadhu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 12,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Hiyyummaa balleessuuf, dargaggoonni shoora guddaa qabu.",
+      "underlined_word": "shoora",
+      "options": {
+        "A": "dabtara",
+        "B": "gahee",
+        "C": "kophee",
+        "D": "qalama"
+      },
+      "correct_answer": "B",
+      "explanation": "Hima kana keessatti 'shoora' jechuun 'gahee' (qooda hojii ykn gumaacha) jechuudha.",
+      "general_knowledge": "Dargaggoonni humnaafi dandeettii qabaniin misoomaafi hiyyummaa hir'isuu keessatti gahee olaanaa qabu.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: 'Shoora qabaachuu' = 'gahee qabaachuu'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 13,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Boontuun karaa kutaa waan deemteef, daftee mana geesse.",
+      "underlined_word": "karaa kutaa",
+      "options": {
+        "A": "daree",
+        "B": "baay'ee",
+        "C": "caccabaa",
+        "D": "daxxaamura"
+      },
+      "correct_answer": "D",
+      "explanation": "'Karaa kutuu' jechuun karaa gabaabsuuf ykn yeroo qusachuuf 'daxxaamura' (shortcut) deemuu agarsiisa.",
+      "general_knowledge": "Daxxaamurri karaa yeroo gabaabsuuf fayyadu yoo ta'u, yeroo tokko tokko of eeggannoo barbaada.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: 'Karaa kutuu' = 'daxxaamura deemuu'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 14,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Tulluun bara kana midhaan isaa gatii bushaan gate.",
+      "underlined_word": "gate",
+      "options": {
+        "A": "bitate",
+        "B": "gurgure",
+        "C": "dhibee",
+        "D": "baay'ee"
+      },
+      "correct_answer": "B",
+      "explanation": "Galumsa daldalaafi midhaanii keessatti 'gatii ... gate' jechuun gatii itti murteessuun 'gurgure' (B) jechuudha.",
+      "general_knowledge": "Qonnaan bultoonni oomisha isaanii gabaa irratti dhiyeessuun gurguratanii galii argatu.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: Oomisha gatii kennameen dabarsuun 'gurguruu' dha.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 15,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 9-15 jiran jechoota jala sararamaniif hiika galumsaa filadhu.",
+      "prompt": "Aadaan calaqqee jiruufi jireenya hawaasaati.",
+      "underlined_word": "calaqqee",
+      "options": {
+        "A": "agarsiiftuu",
+        "B": "foddaa",
+        "C": "gaachana",
+        "D": "qaqawwee"
+      },
+      "correct_answer": "A",
+      "explanation": "'Calaqqee' jechuun 'agarsiiftuu' ykn waan tokko ifatti mul'isudha; aadaan jiruufi jireenya hawaasaa calaqqisiisa.",
+      "general_knowledge": "Aadaan duudhaa, afaan, uffannaafi safuu hawaasaa kan agarsiisudha.",
+      "formulas_rules_shortcuts": "Hiika galumsaa: 'Calaqqee' = 'agarsiiftuu / mul'istuu'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hiika Galumsaa"
+    },
+    {
+      "number": 16,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 16-17 jiraniif, hiika jechamoota kennamanii filadhu.",
+      "prompt": "Harka qal'ate",
+      "options": {
+        "A": "Argate",
+        "B": "Huqqate",
+        "C": "Hiyyoome",
+        "D": "Duroome"
+      },
+      "correct_answer": "C",
+      "explanation": "Jechamni 'harka qal'ate' hiika 'hiyyoome' ykn waan kennu/argatu dhabuu agarsiisa.",
+      "general_knowledge": "Jechamni Afaan Oromoo hiika kallattii jechootaa irraa adda ta'e (figurative meaning) qaba.",
+      "formulas_rules_shortcuts": "Yaadannoo jechamaa: 'Harka qal'achuu' = hiyyoomuu / dhabuu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Jechamoota"
+    },
+    {
+      "number": 17,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 16-17 jiraniif, hiika jechamoota kennamanii filadhu.",
+      "prompt": "Quba qaba",
+      "options": {
+        "A": "Dhaga'eera",
+        "B": "Gabaabaadha",
+        "C": "Dheeraadha",
+        "D": "Quba harkaa qaba"
+      },
+      "correct_answer": "A",
+      "explanation": "Jechamni 'quba qaba' hiika 'beekuu ykn dhaga'eera' (odeeffannoo qabaachuu) agarsiisa.",
+      "general_knowledge": "Namni tokko waa'ee dhimma tokkoo odeeffannoo yoo qabaate 'quba qaba' jedhama.",
+      "formulas_rules_shortcuts": "Yaadannoo jechamaa: 'Quba qabaachuu' = beekuu / dhaga'uu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Jechamoota"
+    },
+    {
+      "number": 18,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himni \"Kunuu warri rafnaani\" jette sareen jedhu, akaakuu dubbii qolaa kam ibsa?",
+      "options": {
+        "A": "Akkasaa",
+        "B": "Arbeessuu",
+        "C": "Nameessa",
+        "D": "Bakka buusa"
+      },
+      "correct_answer": "C",
+      "explanation": "Sareen akka namaatti dubbachuufi yaaduu waan gooteef 'Nameessa' (personification) jedhama.",
+      "general_knowledge": "Dubbii qolaa keessatti amaloota namummaa (dubbachuu, yaaduu, kolfuu) wantoota lubbuu qaban kan biroo ykn lubbuu hin qabneef kennuun nameessa.",
+      "formulas_rules_shortcuts": "Akaakuu dubbii qolaa: Amala namaa → Nameessa; 'akka/fakkaata' → Akkasaa; garmalee ol kaasuufi gad xiqqeessuu → Arbeessuu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Dubbii Qolaa"
+    },
+    {
+      "number": 19,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himni \"Ilkaan ishee aannani\" jedhu, akaakuu dubbii qolaa kam ibsa?",
+      "options": {
+        "A": "Akkasaa",
+        "B": "Arbeessuu",
+        "C": "Nameessaa",
+        "D": "Bakka buusa"
+      },
+      "correct_answer": "D",
+      "explanation": "Ilkaan addeenyaafi qulqullina isaa ilaalchisee kallattiin 'aannani' (bakka bu'ee) waan jedhameef 'Bakka buusa' (metaphor) dha.",
+      "general_knowledge": "Dubbii bakka buusaa keessatti wanti tokko kallattiin waan biraatiin wal bira qabamee ibsama.",
+      "formulas_rules_shortcuts": "Seera dubbii qolaa: 'Ilkaan aannani' (jechi 'akka' hin jiru) → Bakka buusa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Dubbii Qolaa"
+    },
+    {
+      "number": 20,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Soorgoon walaloo, \"Nutti haa tolu jennee, Mana harree bulle.\" jedhuu kami?",
+      "options": {
+        "A": "Mana harree bulle.",
+        "B": "Nutti haa tolu jennee",
+        "C": "Mana harreen bultu bulle.",
+        "D": "Nama Gammachuu jedhamu argine"
+      },
+      "correct_answer": "A",
+      "explanation": "'Soorgoon' yaada walaloo keessaa isa sirrii ykn galma/bu'aa walalichaa agarsiisudha; asitti 'Mana harree bulle.' (A) dha.",
+      "general_knowledge": "Walaloo Afaan Oromoo keessatti soorgoon dhangaa/yaada ijoo walalichaa ibsuuf gargaara.",
+      "formulas_rules_shortcuts": "Soorgoo walaloo: Yaada giddu galeessaa ykn xumura yaada walalichaa ilaali.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walaloo Afaan Oromoo"
+    },
+    {
+      "number": 21,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Sookoon walaloo, \"Laga gama ceene boqonnaa fudhachuu, Gabaabaa ta'ullee arganne gammachuu\" jedhuu kami?",
+      "options": {
+        "A": "Haara galfii arganneerra",
+        "B": "Yeroo gabaabduu boqonne",
+        "C": "Eeyyama fudhachuuf, laga ceene",
+        "D": "Gammachuu guddaa arganne"
+      },
+      "correct_answer": "B",
+      "explanation": "'Sookoon' hiika walalichaa salphaa kan agarsiisudha; 'Yeroo gabaabduu boqonne' (B) yaada walalichaa ibsa.",
+      "general_knowledge": "Sookoon walaloo hiika jechoota walaloo keessa jiranii salphisuun ibsuuf tajaajila.",
+      "formulas_rules_shortcuts": "Sookoo walaloo: Yaada walaloo hiika ifaafi gabaabaan kaa'i.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walaloo Afaan Oromoo"
+    },
+    {
+      "number": 22,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Sangaa jedhee sangoota yoo jedhe, gurra jedhee __________ jedha.",
+      "options": {
+        "A": "gurroota",
+        "B": "gurraawwan",
+        "C": "gurra",
+        "D": "gurraalee"
+      },
+      "correct_answer": "B",
+      "explanation": "Afaan Oromoo keessatti maqaa 'gurra' jedhuuf maxxantuu baay'inaa '-wwan' yoo itti maxxanfamu 'gurraawwan' ta'a.",
+      "general_knowledge": "Afaan Oromoo keessatti baay'ina maqaa ibsuuf maxxantuuwwan baay'inaa adda addaa (-oota, -oolii, -wwan, -een, -an) ni jiru.",
+      "formulas_rules_shortcuts": "Seera danooma maqaa: gurra + -wwan → gurraawwan.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Baay'ina Maqaa"
+    },
+    {
+      "number": 23,
+      "section": "KUTAA TOKKO: FAYYADAMA JECHOOTAA",
+      "sub_direction": "Gaaffilee 18-23 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Jechoota asiin gadi keessaa kan '-wwan' maxxanfatee danoomu kami?",
+      "options": {
+        "A": "nama",
+        "B": "mure",
+        "C": "saree",
+        "D": "hoolaa"
+      },
+      "correct_answer": "C",
+      "explanation": "Jechoota kenname keessaa 'saree' jedhu '-wwan' maxxanfachuun 'sareeyyii/sareewwan' jedhamee danoomuu danda'a.",
+      "general_knowledge": "Maqoonni hunduu maxxantuu baay'inaa walfakkaataa hin fudhatan; akkaataa sagalee dhuma maqichaatiin filatama.",
+      "formulas_rules_shortcuts": "Maxxantuu baay'inaa (-wwan): Maqaa dubbachiisaa dhumarratti xumuramu irratti xiyyeeffadhu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Baay'ina Maqaa"
+    },
+    {
+      "number": 24,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Bishaan yoo jiraate fi __________ omishuun nidanda'ama. Kan hima kan guutuu taasisu kami?",
+      "options": {
+        "A": "Abonaa/ganna",
+        "B": "bona/ganna",
+        "C": "boonaa/gannaa",
+        "D": "boona/gaanna"
+      },
+      "correct_answer": "B",
+      "explanation": "Qubeecha dheerina sagalee sirrii qabu 'bona/ganna' (B) yoo ta'u, waqtii bonaatiifi gannaatiif oomisha argamsiisuuf bishaan barbaachisaa ta'uu ibsa.",
+      "general_knowledge": "Bonaafi ganni waqtiiwwan baranaa keessaa ijoodha; bishaan jallisii bona midhaan oomishuuf gargaara.",
+      "formulas_rules_shortcuts": "Qubeeffannaa sirrii: 'bona' (waqtii) fi 'ganna' (waqtii roobaa) qubee gabaabaa/dheeraa sirriin barreessi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Qubeeffannaa Sirrii"
+    },
+    {
+      "number": 25,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Siddiseen mucaa ishee __________ waan dhukkubeef, mana yaalaa geessite.",
+      "options": {
+        "A": "laga",
+        "B": "laagaa",
+        "C": "laaga",
+        "D": "lagaa"
+      },
+      "correct_answer": "A",
+      "explanation": "Hima kana keessatti 'laga' (A) galuun, mucaa ishee laga biraatti ykn laga keessatti waan dhukkubsateef mana yaalaa geessite jechuu agarsiisa.",
+      "general_knowledge": "Jechoota qubee dheeraafi gabaabaa (akka laga/lagaa) gidduu jiran adda baasanii barreessuun hiika himaa eega.",
+      "formulas_rules_shortcuts": "Qubeeffannaa: 'laga' (bakka/sulula/bishaan) fi 'lagaa' adda baasi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Qubeeffannaa"
+    },
+    {
+      "number": 26,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Afoolli Oromoo __________ beekumsaati. Kan hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "maadda",
+        "B": "maadaa",
+        "C": "mada",
+        "D": "madda"
+      },
+      "correct_answer": "D",
+      "explanation": "Jechi 'madda' (D) qubee 'dd' qabaatee 'burqaa/ka'umsa' jechuudha; afoolli madda beekumsaafi seenaa hawaasaati.",
+      "general_knowledge": "Afoolli (mammaaksa, hibboo, durdurii, geerarsa, weedduu) madda beekumsaafi safuu hawaasa Oromooti.",
+      "formulas_rules_shortcuts": "Qubeeffannaa: 'madda' (burqaa beekumsaa) qubee 'dd' wajjin sirriitti barreessi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Afoola"
+    },
+    {
+      "number": 27,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Mucaan mucucaatee __________ dhahe. Kan hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "lafa",
+        "B": "laafa",
+        "C": "lafaa",
+        "D": "laafaa"
+      },
+      "correct_answer": "C",
+      "explanation": "'Lafaa dhahe' jechuun lafa irraa ka'ee ykn lafaa kufee dhahe jechuudha; 'lafaa' (C) sirriidha.",
+      "general_knowledge": "Dheerinni dubbachiiftuu dhuma jechaa hiikaafi gahee caaslugaa jijjiiruu danda'a.",
+      "formulas_rules_shortcuts": "Qubeeffannaa: 'lafa' (dachee) vs 'lafaa' (irraa/gad).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Qubeeffannaa"
+    },
+    {
+      "number": 28,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Namni barate __________ isaaf falmachuu danda'a. Kan hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "miirga",
+        "B": "mirga",
+        "C": "miirgaa",
+        "D": "mirgga"
+      },
+      "correct_answer": "B",
+      "explanation": "Jechi 'mirga' (B) qubee tokko qofaatiin ('i' gabaabaafi 'r' tokko) barreeffama; namni barate mirga isaatiif falmachuu danda'a.",
+      "general_knowledge": "Barnoonni namoota mirgaafi dirqama isaanii akka hubataniifi itti fayyadaman gargaara.",
+      "formulas_rules_shortcuts": "Qubeeffannaa sirrii: 'mirga' (qubee 'i' gabaabaa, 'r' tokko).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Qubeeffannaa"
+    },
+    {
+      "number": 29,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Manni barumsaa keenya dirree __________ qaba. Kan hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "bal'aa",
+        "B": "bal'a",
+        "C": "baal'a",
+        "D": "baal'aa"
+      },
+      "correct_answer": "A",
+      "explanation": "Maqibsa 'bal'aa' (A) qubee 'a' dheeraa dhuma irratti qabaatee bal'ina dirree ibsa.",
+      "general_knowledge": "Dirreen mana barumsaa bal'aan tapha, ispoortiifi walga'iiwwan adda addaatiif ni oola.",
+      "formulas_rules_shortcuts": "Qubeeffannaa: 'bal'aa' (qubee hudhaa ''' fi 'aa' dheeraa).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Maqibsaafi Qubeeffannaa"
+    },
+    {
+      "number": 30,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Inni alkoolii baay'ee waan dhugeef, dhukkubsate. Hima kana keessatti bu'aan kami?",
+      "options": {
+        "A": "alkoolii dhuguu",
+        "B": "baay'ee",
+        "C": "dhukkubsate",
+        "D": "waan"
+      },
+      "correct_answer": "C",
+      "explanation": "Sababni alkoolii baay'ee dhuguu yoo ta'u, bu'aan (firii/miidhaan) isaa 'dhukkubsate' (C) dha.",
+      "general_knowledge": "Alkoolii baay'inaan dhuguun fayyaa qaamaafi sammuu irratti miidhaa geessisa.",
+      "formulas_rules_shortcuts": "Sababaafi Bu'aa: 'Waan ... -eef' sababa agarsiisa; gochi booda uumame ('dhukkubsate') bu'aadha.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Sababaafi Bu'aa"
+    },
+    {
+      "number": 31,
+      "section": "KUTAA LAMA: BARREESSUU",
+      "sub_direction": "Gaaffilee 24-31 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Laliseen waan jabaattee qo'atteef, qabxii olaanaa fiddee badhaafamte. Hima kana keessatti sababni kami?",
+      "options": {
+        "A": "Lalisee",
+        "B": "badhaafamte",
+        "C": "Waan qo'atteef",
+        "D": "qabxii olaanaa fidde"
+      },
+      "correct_answer": "C",
+      "explanation": "Sababni qabxii olaanaa fiduufi badhaafamuu 'Waan qo'atteef' (C) (jabaattee waan qo'atteef) jedhudha.",
+      "general_knowledge": "Qo'annaa cimeefi itti fufiinsa qabuun milkaa'ina barnootaa fida.",
+      "formulas_rules_shortcuts": "Sababaafi Bu'aa: Gaaffii 'Maaliif?' jedhuuf deebiin kennamu ('Waan qo'atteef') sababadha.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Sababaafi Bu'aa"
+    },
+    {
+      "number": 32,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 32-35 jiran dubbisa asiin gaditti kenname irratti hundaa'uun deebisi.",
+      "passage_id": "passage_1_abbaa_gadaa",
+      "prompt": "Keeyyata 1ffaa sarara 2ffaa irratti 'innis' kan jedhu yaada maalii bakka bu'a?",
+      "options": {
+        "A": "Abbaa Gadaa",
+        "B": "Maatiifi gosa",
+        "C": "Bulchiinsa",
+        "D": "Hayyoota"
+      },
+      "correct_answer": "A",
+      "explanation": "Keeyyata 1ffaa keessatti matadureen dubbatamaa jiru 'Abbaan Gadaa' waan ta'eef, 'innis' (inni + -s) Abbaa Gadaa bakka bu'a.",
+      "general_knowledge": "Bamaqaan dhuunfaa (inni / innis) maqaa dhuunfaa ykn mataduree dura dubbatame bakka bu'uun irra deddeebii hambisa.",
+      "formulas_rules_shortcuts": "Bamaqaa bakka bu'aa: Himoota duraa dubbisuun maqaa kanaan dura ka'e ('Abbaa Gadaa') adda baasi.",
+      "textbook_reference": "Kitaaba Gadaa Kutaa 7ffaa Yuunitii 17 / Afaan Oromoo - Bamaqaa"
+    },
+    {
+      "number": 33,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 32-35 jiran dubbisa asiin gaditti kenname irratti hundaa'uun deebisi.",
+      "passage_id": "passage_1_abbaa_gadaa",
+      "prompt": "Namni tokko Abbaa Gadaa ta'uuf, sadarkaalee Gadaa kam keessa darbuu qaba?",
+      "options": {
+        "A": "Dabballee hanga Kuusaa",
+        "B": "Gadaa hanga Gudguddaa",
+        "C": "Dabballee hanga Doorii",
+        "D": "Gaammee hanga Kuusaa"
+      },
+      "correct_answer": "C",
+      "explanation": "Keeyyata 3ffaa keessatti ifatti 'sadarkaalee Gadaa Dabballee hanga Doorii jiran keessa darbuun'is ulaagaa isa murteessaadha' jedha.",
+      "general_knowledge": "Sirna Gadaa keessatti miseensi tokko sadarkaalee Gadaa keessa dabruun muuxannoofi ga'umsa horata.",
+      "formulas_rules_shortcuts": "Odeeffannoo dubbisaa: Keeyyata 3ffaa sarara 4ffaa irratti 'Dabballee hanga Doorii' jedhamee ibsameera.",
+      "textbook_reference": "Kitaaba Gadaa Kutaa 7ffaa Yuunitii 17"
+    },
+    {
+      "number": 34,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 32-35 jiran dubbisa asiin gaditti kenname irratti hundaa'uun deebisi.",
+      "passage_id": "passage_1_abbaa_gadaa",
+      "prompt": "Keeyyata 4ffaa sarara 1ffaa irratti 'kunis' kan jedhu yaada kam bakka bu'a?",
+      "options": {
+        "A": "Haadha warraa hiikuu",
+        "B": "Seenduubee gaarii qabaachuu",
+        "C": "Loogii gochuu",
+        "D": "Abbaa Gadaa ta'uu"
+      },
+      "correct_answer": "B",
+      "explanation": "Sararri 1ffaan keeyyata 4ffaa 'Abbaa Gadaa ta'uuf ulaagaan inni sadaffaan immoo, seenduubee gaarii qabaachuudha' jedha; itti aansee 'kunis' jechuun 'seenduubee gaarii qabaachuu' ibsa.",
+      "general_knowledge": "Seenduubee gaarii qabaachuun naamusa, amanamummaafi safuu eeguu of keessatti qabata.",
+      "formulas_rules_shortcuts": "Bamaqaa akeektuu/bakka bu'aa ('kunis'): Yaada hima duraatti dhihoo jiru ('seenduubee gaarii qabaachuu') ilaali.",
+      "textbook_reference": "Kitaaba Gadaa Kutaa 7ffaa Yuunitii 17"
+    },
+    {
+      "number": 35,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 32-35 jiran dubbisa asiin gaditti kenname irratti hundaa'uun deebisi.",
+      "passage_id": "passage_1_abbaa_gadaa",
+      "prompt": "Mata dureen dubbisa kanaa maal ta'uu danda'a?",
+      "options": {
+        "A": "Abbaa Gadaa",
+        "B": "Marsaa Gadaa",
+        "C": "Gogeessa Gadaa",
+        "D": "Sadarkaalee Gadaa"
+      },
+      "correct_answer": "A",
+      "explanation": "Dubbisichi guutummaan waa'ee Abbaa Gadaa, filannoo isaafi ulaagaalee Abbaa Gadaa ta'uuf barbaachisan irratti xiyyeeffata; kanaaf 'Abbaa Gadaa' (A) dha.",
+      "general_knowledge": "Mata dureen dubbisaa yaada guutummaa dubbisichaa kan hammatuufi gabaabaa ta'uu qaba.",
+      "formulas_rules_shortcuts": "Mata duree argachuu: Jecha/yaada irra deddeebiin keeyyatoota hunda keessatti ka'e ('Abbaa Gadaa') filadhu.",
+      "textbook_reference": "Kitaaba Gadaa Kutaa 7ffaa Yuunitii 17"
+    },
+    {
+      "number": 36,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Abdiin sa'a aannanii bite. Kan jala sararame maali?",
+      "underlined_phrase": "sa'a aannanii",
+      "options": {
+        "A": "Gaalee maqaa",
+        "B": "Gaalee maqibsaa",
+        "C": "Gaalee gochimaa",
+        "D": "Gaalee durduubee"
+      },
+      "correct_answer": "A",
+      "explanation": "'Sa'a aannanii' gaalee maqaa (noun phrase) yoo ta'u, maqaan 'sa'a' jedhu maqaa 'aannanii' jedhuun ibsameedha.",
+      "general_knowledge": "Gaaleen maqaa maqaa muummee (head noun) fi jechoota isa ibsan/fooyyessan of keessaa qabaachuu danda'a.",
+      "formulas_rules_shortcuts": "Caasluga gaalee: Maqaa irratti hundaa'e → Gaalee maqaa; gochima irratti hundaa'e → Gaalee gochimaa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasluga Gaalee"
+    },
+    {
+      "number": 37,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Qanaleen mukarra teessee kolfiti. Kan jala sararame maali?",
+      "underlined_phrase": "mukarra teessee",
+      "options": {
+        "A": "Gaalee maqibsaa",
+        "B": "Gaalee maqaa",
+        "C": "Gaalee durduubee",
+        "D": "Gaalee gochimaa"
+      },
+      "correct_answer": "D",
+      "explanation": "Jechi 'teessee' gochima (gocha taa'uu) waan ta'eef, 'mukarra teessee' gaalee gochimaa (verb phrase) wajjin wal qabata.",
+      "general_knowledge": "Gaaleen gochimaa gochima muummee fi ibsitoota gochichaa (akka bakka, haala, yeroo) of keessaa qaba.",
+      "formulas_rules_shortcuts": "Gaalee gochimaa: Gochima ('teessee') of keessatti yoo qabaate gaalee gochimaa ilaali.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasluga Gaalee"
+    },
+    {
+      "number": 38,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Lammiin mana bal'aa ijaarrate. Kan jala sararame maal agarsiisa?",
+      "underlined_phrase": "mana bal'aa",
+      "options": {
+        "A": "Gaalee durduubee",
+        "B": "Gaalee gochimaa",
+        "C": "Gaalee maqibsaa",
+        "D": "Gaalee maqaa"
+      },
+      "correct_answer": "D",
+      "explanation": "'Mana bal'aa' gaalee maqaa yoo ta'u, maqaan 'mana' jedhu maqibsa 'bal'aa' jedhuun ibsameera.",
+      "general_knowledge": "Afaan Oromoo keessatti maqibsi yeroo baay'ee maqaa ibsu booda gala (fkn. mana bal'aa).",
+      "formulas_rules_shortcuts": "Gaalee maqaa: Maqaa + Maqibsa ('mana bal'aa') → Gaalee maqaa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasluga Gaalee"
+    },
+    {
+      "number": 39,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Mana bareedaa kana eenyutu ijaare? Hima kana keessatti bamaqaan akeektuu kami?",
+      "options": {
+        "A": "eenyu",
+        "B": "bareedaa",
+        "C": "ijaare",
+        "D": "kana"
+      },
+      "correct_answer": "D",
+      "explanation": "Jechi 'kana' (D) bamaqaa akeektuu (demonstrative pronoun) yoo ta'u, 'eenyu' (A) bamaqaa gaaffii (interrogative pronoun) dha.",
+      "general_knowledge": "Bamaqoonni akeektuu wantoota dhiyoo ykn fagoo jiran akeekuuf gargaaru (fkn. kana, sana, kanneen).",
+      "formulas_rules_shortcuts": "Bamaqaa akeektuu: kana, sana, kanneen, sun.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Bamaqaa"
+    },
+    {
+      "number": 40,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Lataan Finfinnee __________ Adaamaa deeme? Walqabsiistuun bakka duwwaa guutu kami?",
+      "options": {
+        "A": "fi",
+        "B": "yoo",
+        "C": "moo",
+        "D": "yookiin"
+      },
+      "correct_answer": "C",
+      "explanation": "Himaan kun hima gaaffii filannoo agarsiisu waan ta'eef, walqabsiistuu 'moo' (C) sirriidha.",
+      "general_knowledge": "Walqabsiistuun 'moo' gaaffii filannoo (alternative question) keessatti baay'inaan fayyada.",
+      "formulas_rules_shortcuts": "Walqabsiistuu gaaffii filannoo: '... moo ...?'",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walqabsiistuu"
+    },
+    {
+      "number": 41,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Inni ganama __________ ka'eef, dafee gale. Walqabsiistuun bakka duwwaa galu kami?",
+      "options": {
+        "A": "osoo",
+        "B": "waan",
+        "C": "yoo",
+        "D": "akkuma"
+      },
+      "correct_answer": "B",
+      "explanation": "Sababa dafee galuu ibsuuf 'waan ... -eef' (B: 'waan') walqabsiistuu sababaa sirriidha.",
+      "general_knowledge": "Walqabsiistuu sababaa himoota walitti fiduun sababa gocha tokkoo agarsiisa.",
+      "formulas_rules_shortcuts": "Walqabsiistuu sababaa: 'waan ... -eef' sababa ibsa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walqabsiistuu"
+    },
+    {
+      "number": 42,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Meetiin waggaa darbe barnoota ishee __________ . Gochimni hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "xumurte",
+        "B": "xumurti",
+        "C": "xumure",
+        "D": "xumuran"
+      },
+      "correct_answer": "A",
+      "explanation": "Matimni 'Meetii' (dhalaa, tokkoo) waan ta'eefi yeroon 'waggaa darbe' (darbe) waan ta'eef, gochimni 'xumurte' (A) walsima.",
+      "general_knowledge": "Afaan Oromoo keessatti gochimni korniyaa, baay'inaafi yeroo matimaa wajjin walsimuu qaba.",
+      "formulas_rules_shortcuts": "Walsimsiisa matimaafi gochimaa: Isheen (darbe) → gochima '-te' dhumatu ('xumurte').",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Walsimsiisa Matimaafi Gochimaa"
+    },
+    {
+      "number": 43,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Hawwiin bara dhufu qabxii olaanaa __________ . Gochimni hima kana guutuu taasisu kami?",
+      "options": {
+        "A": "galmeessite",
+        "B": "galmeessisti",
+        "C": "galmeessan",
+        "D": "galmeesse"
+      },
+      "correct_answer": "B",
+      "explanation": "Matimni 'Hawwii' (dhalaa, tokkoo) yoo ta'u, yeroon 'bara dhufu' (dhufu/yeroo ammaa-egeree) waan ta'eef 'galmeessisti' (B) sirriidha.",
+      "general_knowledge": "Gochimni korniyaa dhalaa yeroo dhufu/ittii fufuuf '-ti/-sti' dhumata.",
+      "formulas_rules_shortcuts": "Walsimsiisa yeroofi korniyaa: Isheen (bara dhufu) → 'galmeessisti'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Yeroo Gochimaa"
+    },
+    {
+      "number": 44,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himoota asiin gadii keessaa kan hima dachaa ta'e kami?",
+      "options": {
+        "A": "Abdiin kaleessa galgala kubbaa ilaale.",
+        "B": "Roobni waan roobeef, margi marge.",
+        "C": "Caalaan harka dhiqatee ciree nyaate.",
+        "D": "Lagni waan guuteef, riqichi cabee namoota fixe."
+      },
+      "correct_answer": "C",
+      "explanation": "Himni 'Caalaan harka dhiqatee ciree nyaate.' (C) gochoota walitti hidhaman lama ('dhiqatee' fi 'nyaate') kan matima tokko ('Caalaa') jalatti dhufan agarsiisa.",
+      "general_knowledge": "Hima dachaa (compound sentence) keessatti keeyyata/yaada walqabatoo lama walitti fidamanii argamu.",
+      "formulas_rules_shortcuts": "Caasluga himaa: Hima salphaa (A), xaxamaa (B/D), dachaa (C) adda baasi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasaa Himaa"
+    },
+    {
+      "number": 45,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himoota asiin gadii keessaa kan hima xaxamaa ta'e kami?",
+      "options": {
+        "A": "Waan dhukkubsateef, mana yaalaa deeme.",
+        "B": "Barsiisan ni barsiisa; barattoonnis nibaratu.",
+        "C": "Daraartuun mana barumsaa deemtee deebite.",
+        "D": "Waan qo'ateef, qabxii olaanaa fidee badhaafame."
+      },
+      "correct_answer": "A",
+      "explanation": "Himni 'Waan dhukkubsateef, mana yaalaa deeme.' (A) keeyyata hirkataa sababaa ('Waan dhukkubsateef') fi keeyyata of danda'aa ('mana yaalaa deeme') walitti qaba.",
+      "general_knowledge": "Himni xaxamaan (complex sentence) yoo xiqqaate keeyyata hirkataa tokkoofi keeyyata of danda'aa tokko qaba.",
+      "formulas_rules_shortcuts": "Hima xaxamaa: Keeyyata hirkataa ('Waan ... -eef') + Keeyyata of danda'aa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasaa Himaa"
+    },
+    {
+      "number": 46,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himoota asiin gadii keessaa kan hima raawwimaa ta'e kami?",
+      "options": {
+        "A": "Sangaan gurgurame.",
+        "B": "Biqiltuun dhaabame.",
+        "C": "Isheen biddeen tolchite.",
+        "D": "Manni Abdii ijaarame."
+      },
+      "correct_answer": "C",
+      "explanation": "Hima raawwimaa (active sentence) keessatti matimni ('Isheen') gocha ('tolchite') ofuma isaatiin raawwata.",
+      "general_knowledge": "Hima raawwimaa keessatti raawwataan gochichaa matima ta'ee mul'ata; hima taasimaa keessatti ammoo matimni gocha irratti raawwatame fudhata.",
+      "formulas_rules_shortcuts": "Raawwimaa vs Taasimaa: Matimni gocha yoo hojjete → Raawwimaa (C); gocha yoo fudhate → Taasimaa (A, B, D).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hima Raawwimaafi Taasimaa"
+    },
+    {
+      "number": 47,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Himoota asiin gadii keessaa kan hima taasimaa ta'e kami?",
+      "options": {
+        "A": "Isaan kubbaa taphatu.",
+        "B": "Wabiin kitaaba dubbisa.",
+        "C": "Barattoonni barachaa jiru.",
+        "D": "Manni barumsaa banameera."
+      },
+      "correct_answer": "D",
+      "explanation": "Hima 'Manni barumsaa banameera.' (D) keessatti matimni ('Manni barumsaa') gocha ('banameera') irratti raawwatame fudhata; kanaaf hima taasimaa (passive sentence) dha.",
+      "general_knowledge": "Hima taasimaa keessatti xiyyeeffannoon gocha raawwatameefi bu'aa isaa irratti kennama.",
+      "formulas_rules_shortcuts": "Hima taasimaa: Gochimni maxxantuu taasimaa ('-am-') qaba ('banameera').",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hima Raawwimaafi Taasimaa"
+    },
+    {
+      "number": 48,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Kumashiin kaleessa gabaa deemtee deebite. Hima kana keessatti matimni kami?",
+      "options": {
+        "A": "Kumashii",
+        "B": "kaleessa",
+        "C": "gabaa",
+        "D": "deemte"
+      },
+      "correct_answer": "A",
+      "explanation": "Matimni (subject) nama ykn waan gocha raawwatu/dubbatamuuf kennamudha; asitti 'Kumashii' (A) dha.",
+      "general_knowledge": "Matimniifi gochimni bu'uura hima guutuu uumuuf barbaachisoodha.",
+      "formulas_rules_shortcuts": "Matima argachuu: 'Eenyutu deemee deebi'e?' → Kumashii.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Caasaa Himaa"
+    },
+    {
+      "number": 49,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Jechoota asiin gadii keessaa kan fufii duraa maxxanfachuu danda'u kami?",
+      "options": {
+        "A": "nama",
+        "B": "mure",
+        "C": "saree",
+        "D": "hoolaa"
+      },
+      "correct_answer": "B",
+      "explanation": "Jechoota kenname keessaa 'mure' (B) gochima yoo ta'u, fufii duraa (prefix) akka 'hin-' ykn 'wal-' fudhachuu danda'a (fkn. hinmure, walmure).",
+      "general_knowledge": "Fufiin duraa (prefix) fuuldura hundee/jechichaa irratti maxxanfamuun hiika ykn haala jechaa jijjiira.",
+      "formulas_rules_shortcuts": "Fufii duraa (prefix): Fuuldura jechaatti maxxanfama (fkn. wal- + mure → walmure).",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Ijaarsa Jechootaa"
+    },
+    {
+      "number": 50,
+      "section": "KUTAA SADI: CAASLUGA",
+      "sub_direction": "Gaaffilee 36-50 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Jechoota asiin gadii keessaa kan fufii boodaa maxxanfatee danoomuu danda'u kami?",
+      "options": {
+        "A": "Jabbii",
+        "B": "cabe",
+        "C": "Tokko",
+        "D": "Diimaa"
+      },
+      "correct_answer": "A",
+      "explanation": "Maqaan 'Jabbii' (A) fufii boodaa baay'inaa (fkn. -oota → jabboota) fudhachuun danoomuu danda'a.",
+      "general_knowledge": "Fufiin boodaa (suffix) booda jechaatti maxxanfama.",
+      "formulas_rules_shortcuts": "Fufii boodaa (suffix): Dhuma jechaatti maxxanfama.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Ijaarsa Jechootaa"
+    },
+    {
+      "number": 51,
+      "section": "KUTAA AFUR: AFOOLA",
+      "sub_direction": "Gaaffilee 51-54 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Amma majii geessii biyya waliin geessi. Deebiin hibboo kanaa maali?",
+      "options": {
+        "A": "harka",
+        "B": "bilbila",
+        "C": "abjuu",
+        "D": "aduu"
+      },
+      "correct_answer": "D",
+      "explanation": "Hibboo kanaaf deebiin sirrii 'aduu' (D) dha; aduun yeroo baatuufi lixxu lafaafi biyya guutuu waliin geessi.",
+      "general_knowledge": "Hibboon afoola Afaan Oromoo keessaa isa tokko yoo ta'u, dandeettii yaaduufi kalaqaa barattootaa guddisa.",
+      "formulas_rules_shortcuts": "Hibboo: Fakkeenya wal bira qabame ('biyya waliin geessi') fi amala uumamaa ('aduu') walitti qabsiisi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hibboo"
+    },
+    {
+      "number": 52,
+      "section": "KUTAA AFUR: AFOOLA",
+      "sub_direction": "Gaaffilee 51-54 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Anoo ergaan dhaqaa atoo eessa dhaqxa? Deebiin hibboo kanaa maali?",
+      "options": {
+        "A": "Saree",
+        "B": "Gaaddidduu",
+        "C": "Hattuu",
+        "D": "Hiriyaa"
+      },
+      "correct_answer": "B",
+      "explanation": "Deebiin hibboo \"Anoo ergaan dhaqaa atoo eessa dhaqxa?\" jedhu 'Gaaddidduu' (B) dha; gaaddidduun yeroo hunda nama duukaa bu'a.",
+      "general_knowledge": "Gaaddidduun yeroo ifni (kan akka aduu ykn ibsaa) wanta irratti bu'u uumama.",
+      "formulas_rules_shortcuts": "Hibboo beekamaa: Nama duukaa deemu/dhaqu → Gaaddidduu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Hibboo"
+    },
+    {
+      "number": 53,
+      "section": "KUTAA AFUR: AFOOLA",
+      "sub_direction": "Gaaffilee 51-54 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Mammaaksi \"Akkeessa tafkii injiraan utaaltee cabdi\" jedhu mammaaksaan yoo hiikamu kam ta'a?",
+      "options": {
+        "A": "Ijji amma aboottee agartuun keessa hin jiru.",
+        "B": "Akka abaaluun sirbaan morma nama jallisa.",
+        "C": "Baraafi murxuxxee gadi jedhanii dabarfatu.",
+        "D": "Bara bofni nama hidde lootuunis nama kajeelti."
+      },
+      "correct_answer": "B",
+      "explanation": "Mammaaksi kun nama humnaafi dandeettii ofii hin qabneen nama biraa fakkaachuuf yaaluun miidhaa ofitti fiduu agarsiisa; 'Akka abaaluun sirbaan morma nama jallisa.' (B) hiika walfakkaataa qaba.",
+      "general_knowledge": "Mammaaksi og-afaan Oromoo keessatti ogummaafi gorsa hawaasaa kan dhalootatti dabarsudha.",
+      "formulas_rules_shortcuts": "Mammaaksa mammaaksaan hiikuu: Ergaa wal fakkaatu ('fakkaachuu/wal dorgomuu irratti of miidhuu') qabu filadhu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Mammaaksa"
+    },
+    {
+      "number": 54,
+      "section": "KUTAA AFUR: AFOOLA",
+      "sub_direction": "Gaaffilee 51-54 jiran akkaataa gaafatamtetti deebisi.",
+      "prompt": "Ergaa mammaaksa, \"Boru hinbeekneen qoda bukoon sagal\" jedhuu kami?",
+      "options": {
+        "A": "Qusannoo beekuun barbaachisaa ta'uu",
+        "B": "Qoda bukoo sagal qabaachuun barbaachisaa ta'uu",
+        "C": "Waanta argatan har'uma nyaachuun gaarii ta'uu",
+        "D": "Namni maqaa guyyaa boruu hin beekne jiraachuu"
+      },
+      "correct_answer": "A",
+      "explanation": "Mammaaksi kun waa'ee guyyaa boruu utuu hin beekiin waan qaban qusachuun barbaachisaa ta'uu agarsiisa; 'Qusannoo beekuun barbaachisaa ta'uu' (A) dha.",
+      "general_knowledge": "Qusannoon yeroo rakkinaafi jijjiiramaaf qophaa'uuf gargaara.",
+      "formulas_rules_shortcuts": "Ergaa mammaaksaa: Waan egeree utuu hin beekiin qusachuun → Qusannoo.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 7ffaa / 8ffaa - Mammaaksa"
+    },
+    {
+      "number": 55,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Keeyyata 2ffaa sarara 1ffaa keessatti jechi 'kun' jedhu maal bakka bu'a?",
+      "options": {
+        "A": "Miidiyaa hawaasaa",
+        "B": "Miidhaa miidiyaa",
+        "C": "Faayidaa miidiyaa",
+        "D": "Akkaataa fayyadamaa miidiyaa"
+      },
+      "correct_answer": "A",
+      "explanation": "Keeyyata 2ffaa sarara 1ffaa irratti 'Miidiyaan kun nama gamnummaafi sagantaadhaan hinfayyadamne...' jedha; kanaaf 'kun' kan jedhu 'Miidiyaa hawaasaa' (A) bakka bu'a.",
+      "general_knowledge": "Dubbisa keessatti bamaqaa akeektuu ('kun') hubachuuf keeyyata duraa ykn sarara sanuma ilaaluun murteessaadha.",
+      "formulas_rules_shortcuts": "Yaada bakka bu'aa: 'Miidiyaan kun' → Miidiyaa hawaasaa.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    },
+    {
+      "number": 56,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Yaanni ijoo keeyyata 2ffaa maali?",
+      "options": {
+        "A": "Maalummaa miidiyaa hawaasaa.",
+        "B": "Faayidaa miidiyaa hawaasaa.",
+        "C": "Baasii miidiyaa hawaasaa.",
+        "D": "Miidhaa miidiyaa hawaasaa."
+      },
+      "correct_answer": "D",
+      "explanation": "Keeyyatni 2ffaan akkaataa miidiyaan hawaasaa araada itti ta'uun yeroo gubuufi hojii/galii dhoorku ibsa; kanaaf yaanni ijoo isaa 'Miidhaa miidiyaa hawaasaa.' (D) dha.",
+      "general_knowledge": "Araadni miidiyaa hawaasaa yeroo qusannaa balleessuufi oomishtummaa hir'isuu danda'a.",
+      "formulas_rules_shortcuts": "Yaada ijoo keeyyataa: Fakkeenyotaafi sababoota keeyyatichi bal'inaan irratti dubbatu ('miidhaa') ilaali.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    },
+    {
+      "number": 57,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Keeyyata 2 sarara 5 irratti 'kana irraa kan ka'e' kan jedhu maal ibsa?",
+      "options": {
+        "A": "Yeroo fayyadama miidiyaa qoqqooduu.",
+        "B": "Odeeffannoo irraa odeeffannootti ce'uu.",
+        "C": "Odeeffannoo haalaan fayyadamuu.",
+        "D": "Miidiyaatti sagantaan fayyadamuu."
+      },
+      "correct_answer": "B",
+      "explanation": "Sarara duraa keessatti 'odeeffannoo haarawa tokko argee, kan biraatti osuma ce'uu yeroon sokka' jedha; 'kana irraa kan ka'e' kan jedhu odeeffannoo tokko irraa gara biraatti ce'uun yeroo dabarsuu ibsa.",
+      "general_knowledge": "Miidiyaa hawaasaa irratti osoo hin karoorfatiin odeeffannoo irraa gara odeeffannootti ce'uun yeroo guba.",
+      "formulas_rules_shortcuts": "Walqabsiistuu bu'aa ('kana irraa kan ka'e'): Himoota duraa keessatti gocha uumame ('odeeffannoo irraa gara biraatti ce'uu') wajjin wal qabsiisi.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    },
+    {
+      "number": 58,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Namni araada miidiyaa hawaasaatiin qabame maal ta'a?",
+      "options": {
+        "A": "Ko'ummaan isa hinmudatu.",
+        "B": "Miidhaa xinsammuu hinqabaatu.",
+        "C": "Yeroo isaatti seeraan hinfayyadamu.",
+        "D": "Hawaasummaaf xiyyeeflannoo kenna."
+      },
+      "correct_answer": "C",
+      "explanation": "Dubbisicha keessatti namni araada miidiyaa hawaasaatiin qabame 'yeroo ofii qoqqoodee itti fayyadamuu hindanda'u' jedhameera; kanaaf 'Yeroo isaatti seeraan hinfayyadamu.' (C) sirriidha.",
+      "general_knowledge": "Sagantaa qabaachuun fayyadamuun miidhaa araadaa ni xiqqeessa.",
+      "formulas_rules_shortcuts": "Dubbisa irraa deebisuu: Filannoo yaada dubbisaa wajjin wal simu ('yeroo seeraan hinfayyadamu') filadhu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    },
+    {
+      "number": 59,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Akka dubbisichaatti namoonni miidiyaa hawaasaa fayyadaman yeroo hagamií keessatti odeeffannoo addunyaa argatu?",
+      "options": {
+        "A": "Guyyaa tokkotti",
+        "B": "Guyyaa muraasatti",
+        "C": "Torban tokkotti",
+        "D": "Sekondii muraasatti"
+      },
+      "correct_answer": "D",
+      "explanation": "Keeyyata 1ffaa irratti 'sekoondii muraasa keessatti odeeffannoo addunyaarra jiru argachuus waliif dabarsuus danda'u' jedha; kanaaf 'Sekondii muraasatti' (D) dha.",
+      "general_knowledge": "Teeknooloojiin odeeffannoofi quunnamtii saffisaan odeeffannoo addunyaa waliin ga'uuf gargaara.",
+      "formulas_rules_shortcuts": "Fakkeenya/lakkoofsa yeroo dubbisaa: 'sekoondii muraasa keessatti'.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    },
+    {
+      "number": 60,
+      "section": "DUBBISA GARTUU (QAAXAMA DUBBIFAMU)",
+      "sub_direction": "Gaaffilee 55-60 jiran dubbisa asiin gaditti kenname dubbisuun deebisi.",
+      "passage_id": "passage_2_miidiyaa_hawaasaa",
+      "prompt": "Matadureen dubbisa kanaa maal ta'uu danda'a?",
+      "options": {
+        "A": "Miidiyaa hawaasaa",
+        "B": "Karoora qabaachuu",
+        "C": "Alkoolii dhuguu",
+        "D": "Tamboo xuuxuu"
+      },
+      "correct_answer": "A",
+      "explanation": "Dubbisichi guutummaan waa'ee miidiyaa hawaasaa, faayidaafi miidhaa isaa irratti kan hundaa'e waan ta'eef 'Miidiyaa hawaasaa' (A) dha.",
+      "general_knowledge": "Mata dureen dubbisaa dhimma ijoo keeyyatoota hundaa walitti qabee ibsa.",
+      "formulas_rules_shortcuts": "Mata duree dubbisaa: Yaada guutummaa dubbisichaa kan ibsu ('Miidiyaa hawaasaa') filadhu.",
+      "textbook_reference": "Kitaaba Afaan Oromoo Kutaa 8ffaa Fuula 69"
+    }
+  ]
+}
