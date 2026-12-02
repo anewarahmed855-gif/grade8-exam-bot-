@@ -1,0 +1,886 @@
+{
+  "barnoota": "Afaan Ingiliffaa (English Language)",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 60,
+  "yaada_sirreeffamaa": "Barreeffamoonni harkaa fi shallaggiin waraqaa irraa haqamaniiru. Dubbisoonni lamaan fi caasaan xalayaa gaaffilee wajjin qindaa'aniiru.",
+  "dubbisoota_fi_xalayaa": {
+    "reading_passage_1": {
+      "title": "Visiting the Farm (Source: Live worksheets)",
+      "related_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "text": "I love visiting the farm; there are so many animals to see! My favorite animals are the horses, so we see them first, one of the horses is running; and the other is jumping. Next, we go and see the chickens. I think the chickens are boring because they are always eating, but my little brother likes them. After the chickens we see the goats, usually they are walking around, so you have to be careful, sometimes they bite.\n\nThere are ducks in the pond. The ducks are swimming and start to quack when they saw us; we always give them bread. I like to sit under a tree, and watch the dragonflies flying over the pond, they are so fast. I look in to the fields and cows and sheep grazing, they are always eating too.\n\nBefore we leave I go and see the farmer's dog. She has just had puppies, they are so cute and they love playing. The cat is scared of the puppies and it always runs away. That is fine because I don't like cats. But I do love visiting the farm!"
+    },
+    "reading_passage_2": {
+      "title": "Knowledge is Power (Adapted from Complete IELTS Preparation Course)",
+      "related_questions": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "text": "Knowledge is awareness of knowing about what, why, where and how of anything. It is power. Power of two kinds: Physical and intellectual. The physical power includes strength and skill to do things. The intellectual power includes remembering, understanding, reasoning and so on.\n\nTherefore, knowledge means broadly intellectual and physical powers. In a narrow sense, it means to listen, understand, see, want, plan, work and achieve. So knowledge helps a person not only want but also do and achieve what he wants.\n\nKnowledge sharpens the mind of a person for farther want and investigation. Man has already known different concerns of the world. He has started stepping on other planets. He has gone and come back from the moon. All this is possible because of his knowledge of science and technology."
+    },
+    "letter_comprehension": {
+      "title": "Informal Letter Structure",
+      "related_questions": [
+        58,
+        59,
+        60
+      ],
+      "layout_description": "A friendly/informal letter with Label 1 at the top right (Sender's address/Date), Label 2 above the greeting 'Dear friend,' (Date or Greeting area; specifically Label 1 is top-right Writer's address, Label 2 is Date/Greeting), followed by the body and closing 'Thanks, Your friend, Moti Nemera'.",
+      "text": "[Label 1: Writer's address]\n[Label 2: Date]\n\nDear friend,\n\nHello, how are you? I'm fine.\nHave you heard that we are going to sit for final examination next week? Our teacher has told us today.\nI think it is good to meet and revise lessons after school in these three days.\nDo you agree? Please let me hear from you.\n\nThanks,\nYour friend,\nMoti Nemera"
+    }
+  },
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Which animals are visited at the end?",
+      "filannoowwan": {
+        "A": "dogs, puppies and cat",
+        "B": "ducks, cows and sheep",
+        "C": "horses and chickens",
+        "D": "dragonflies and goats"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 3ffaa keessatti: 'Before we leave I go and see the farmer's dog. She has just had puppies... The cat is scared of the puppies...' jedha; kanaaf dhuma irratti sareen, ilmooleen saree fi adurreen ilaalmaniiru.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Scanning for sequence)",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "'it' paragraph 3, line 2, refers to ___",
+      "filannoowwan": {
+        "A": "the dog",
+        "B": "the puppies",
+        "C": "the cat",
+        "D": "the farm"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Hima 'The cat is scared of the puppies and it always runs away' jedhu keessatti bamaqaan 'it' jedhu adurree ('the cat') bakka bu'a.",
+      "seera_ykn_foormulaa": "Pronoun Reference (It -> singular noun/animal)",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "The writer visits the farm because ___",
+      "filannoowwan": {
+        "A": "he/she loves horses.",
+        "B": "there are so many animals to see.",
+        "C": "he/she loves visiting the farm.",
+        "D": "he/she studies about animals."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Hima jalqabaa irratti: 'I love visiting the farm; there are so many animals to see!' jedhee sababa itti daawwatu ibsa.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Cause and Effect)",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Why are chickens boring? Because they ___",
+      "filannoowwan": {
+        "A": "are liked",
+        "B": "walk around",
+        "C": "bite others",
+        "D": "eat more"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 1ffaa keessatti: 'I think the chickens are boring because they are always eating' jedha ('always eating' -> 'eat more').",
+      "seera_ykn_foormulaa": "Reading Comprehension (Detail)",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "On paragraph 3, line 1 the word \"quack\" means ___",
+      "filannoowwan": {
+        "A": "swim fast",
+        "B": "produce sound",
+        "C": "dance happily",
+        "D": "fly fast"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'quack' jedhu sagalee daakiyyeen (ducks) dhageessistu ('produce sound') agarsiisa.",
+      "seera_ykn_foormulaa": "Vocabulary in Context",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Which one is true according to the information in the passage?",
+      "filannoowwan": {
+        "A": "The writer's favorite animals are chickens.",
+        "B": "The writer is afraid of dogs in the farm.",
+        "C": "The writer's favorite animals are horses.",
+        "D": "The writer likes both chickens and cats."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 1ffaa sarara 1 irratti 'My favorite animals are the horses' jedhamee ifatti barreeffameera.",
+      "seera_ykn_foormulaa": "Reading Comprehension (True/False)",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "The best topic for the passage would be ___",
+      "filannoowwan": {
+        "A": "Visiting the farm",
+        "B": "Farm animals",
+        "C": "Love of animals",
+        "D": "My favorite animals"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Dubbisichi guutummaatti waa'ee daawwannaa qe'ee horsiisa beeladaa ('Visiting the farm') waan dubbatuuf mata-duree filatamaadha.",
+      "seera_ykn_foormulaa": "Main Idea / Best Title",
+      "madda_dabalataa": "reading_passage_1"
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "\"If I passed the exam, my father would reward me.\" This means ___",
+      "filannoowwan": {
+        "A": "I am awarded.",
+        "B": "I pass the exam.",
+        "C": "I am not awarded.",
+        "D": "I will not pass the exam."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Himni kun 'Conditional Sentence Type II' (unreal/improbable condition in the present/future) waan ta'eef qormaata hin darbine, badhaasas hin arganne ('I am not awarded') jechuu agarsiisa.",
+      "seera_ykn_foormulaa": "Conditional Sentence Type II: If + Past Simple, would + V1",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Merertu is so kind girl. Her brother is too. The best combination of these two sentences is ___",
+      "filannoowwan": {
+        "A": "Merertu is not kind but her brother is.",
+        "B": "Meretu is the kindest girl in the family.",
+        "C": "Her brother is kinder than Merertu",
+        "D": "Merertu is as kind as her brother."
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Lamaanuu walqixa gaarii/garalaafessa waan ta'aniif wal-madaalchisa walqixxummaa 'as + adjective + as' ('Merertu is as kind as her brother') fayyadamna.",
+      "seera_ykn_foormulaa": "Positive Degree of Comparison: as + adj + as",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "According to the school calendar, our second semester final examination is next week. (Similar meaning to 'calendar')",
+      "filannoowwan": {
+        "A": "period",
+        "B": "days",
+        "C": "time table",
+        "D": "subjects"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Haala mana barumsaa keessatti 'school calendar' jechuun sagantaa yeroo ('time table' / schedule) agarsiisa.",
+      "seera_ykn_foormulaa": "Vocabulary (Synonyms)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Animal Husbandry farming helps farmers produce a well improved species of animals and products like meat and milk. (Similar meaning to 'Animal Husbandry')",
+      "filannoowwan": {
+        "A": "Feeding and breeding",
+        "B": "Fattening oxen for meat",
+        "C": "Agriculture",
+        "D": "Animal"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "'Animal husbandry' jechuun beelada kunuunsuu, nyaachisuu fi sanyii fooyyessanii horsiisuu ('Feeding and breeding') jechuudha.",
+      "seera_ykn_foormulaa": "Vocabulary (Synonyms)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "A computer may have many programs that help to perform different tasks. Example, media player plays music. (Similar meaning to 'programs')",
+      "filannoowwan": {
+        "A": "skills",
+        "B": "materials",
+        "C": "parts",
+        "D": "soft-wares"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sagantaalee kompiitaraa ('computer programs') jechuun 'soft-wares' jechuudha.",
+      "seera_ykn_foormulaa": "Vocabulary (Synonyms)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "One of the gender stereotypes in our society is regarding men as good role players in the economic activities. (Similar meaning to 'stereotypes')",
+      "filannoowwan": {
+        "A": "equality",
+        "B": "labels",
+        "C": "cultures",
+        "D": "problems"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "'Stereotypes' jechuun ilaalcha baramaa fi moggaasa hawaasni koorniyaa tokkoof kennu ('labels' / fixed generalizations) jechuudha.",
+      "seera_ykn_foormulaa": "Vocabulary (Synonyms)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "This man does not tell you the truth. He is ___ person.",
+      "filannoowwan": {
+        "A": "unhonest",
+        "B": "inhonest",
+        "C": "dishonest",
+        "D": "mishonest"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Fufiin duraa (prefix) fallaa jecha 'honest' uumu 'dis-' dha: 'dishonest' (nama sobduu/amanamaa hintaane).",
+      "seera_ykn_foormulaa": "Word Formation (Negative Prefix: dis- + honest)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Products such as cheese, butter, and yogurt are obtained from ___ farming.",
+      "filannoowwan": {
+        "A": "land",
+        "B": "agricultural",
+        "C": "dairy",
+        "D": "livestock"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Bu'aawwan aannanii kanneen akka baaduu, dhadhaa fi itittuu horsiisa loon aannanii ('dairy farming') irraa argamu.",
+      "seera_ykn_foormulaa": "Vocabulary (Collocation: dairy farming)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Iftu keeps her personal ___ very well. She washes her clothes, takes shower, brushes teeth, cleans her room and combs her hair.",
+      "filannoowwan": {
+        "A": "environment",
+        "B": "hygiene",
+        "C": "education",
+        "D": "age"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Qulqullina dhuunfaa eeggachuu jechuun 'personal hygiene' jedhama.",
+      "seera_ykn_foormulaa": "Vocabulary (Collocation: personal hygiene)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "It rained heavily yesterday. As a result, it caused a big ___ to the crops.",
+      "filannoowwan": {
+        "A": "temperature",
+        "B": "health",
+        "C": "water",
+        "D": "harm"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Bokkaan cimaan midhaan irratti miidhaa ('harm' / damage) guddaa geessise.",
+      "seera_ykn_foormulaa": "Vocabulary in Context",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Parks are places protected for wildlife ___.",
+      "filannoowwan": {
+        "A": "conservation",
+        "B": "health",
+        "C": "farmers",
+        "D": "tourism"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Paarkiiwwan bineensota bosonaa eeguu fi kunuunsuuf ('wildlife conservation') bakka daangeffamaniidha.",
+      "seera_ykn_foormulaa": "Vocabulary (Collocation: wildlife conservation)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "This road is allowed only for ___ like automobiles, minibuses and motor bicycles.",
+      "filannoowwan": {
+        "A": "buses",
+        "B": "vehicles",
+        "C": "motors",
+        "D": "drivers"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Konkolaattota, minibaasii fi doqdoqqee hunda walitti qabuun 'vehicles' (konkolaattota) jedhama.",
+      "seera_ykn_foormulaa": "Vocabulary (Superordinate / Category term)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Power is ___ (Para. 1)",
+      "filannoowwan": {
+        "A": "physical",
+        "B": "mind",
+        "C": "knowledge",
+        "D": "skill"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 1ffaa keessatti: 'Knowledge is awareness... It is power' jedha; kanaaf humni beekumsa ('knowledge') dha.",
+      "seera_ykn_foormulaa": "Reading Comprehension",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Which paragraph defines knowledge?",
+      "filannoowwan": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 1 and 2"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Keeyyatni 1ffaan ('Knowledge is awareness...') fi keeyyatni 2ffaan ('Therefore, knowledge means broadly... In a narrow sense, it means...') lamaanuu hiika beekumsaa kennu.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Text Organization)",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "\"He\" paragraph 3 refers to ___",
+      "filannoowwan": {
+        "A": "man",
+        "B": "moon",
+        "C": "science",
+        "D": "teacher"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 3ffaa keessatti 'Man has already known... He has started stepping on other planets' jedha; kanaaf 'He' nama ('man') bakka bu'a.",
+      "seera_ykn_foormulaa": "Pronoun Reference",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Generally, knowledge is ___",
+      "filannoowwan": {
+        "A": "reasoning power",
+        "B": "Science and technology",
+        "C": "physical and intellectual power",
+        "D": "moon in the planet"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 2ffaa hima jalqabaa irratti: 'Therefore, knowledge means broadly intellectual and physical powers' jedhameera.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Generalization)",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Identify the true statement.",
+      "filannoowwan": {
+        "A": "Knowledge cuts the mind of a person.",
+        "B": "Physical power is most important.",
+        "C": "Knowledge makes mind grow.",
+        "D": "Power is physical change."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'Knowledge sharpens the mind of a person' (beekumsi sammuu namaa qara/guddisa) waan jedhuuf 'Knowledge makes mind grow' dhugaadha.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Inference)",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Why does man want to investigate planet? Because ___",
+      "filannoowwan": {
+        "A": "knowledge has sharpened his mind",
+        "B": "science and technology are not important",
+        "C": "man has done nothing to know the world",
+        "D": "the world has become challenging place to live"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 3ffaa keessatti: 'Knowledge sharpens the mind of a person for farther want and investigation' jedha.",
+      "seera_ykn_foormulaa": "Reading Comprehension (Cause and Effect)",
+      "madda_dabalataa": "reading_passage_2"
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "He is very short boy in the class. No one is short like him. He is ___ boy.",
+      "filannoowwan": {
+        "A": "as tall as",
+        "B": "shorter than",
+        "C": "the shortest",
+        "D": "taller than"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Daree guutuu keessaa isa gabaabaa ta'uu isaa ibsuuf sadarkaa ol'aanaa (superlative degree) 'the shortest' fayyadamna.",
+      "seera_ykn_foormulaa": "Superlative Degree: the + adj + -est",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Sena always wakes up early and runs for 15 minutes. Then she eats her breakfast and ___ to school.",
+      "filannoowwan": {
+        "A": "went",
+        "B": "goes",
+        "C": "go",
+        "D": "will go"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gocha yeroo hunda raawwatamu (Simple Present Tense) matima qeenxee 'she' wajjin 'goes' fayyadamna.",
+      "seera_ykn_foormulaa": "Simple Present Tense: He/She/It + V1(-s/-es)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "The room ___ by my sister every morning. It is her regular morning task.",
+      "filannoowwan": {
+        "A": "is cleaned",
+        "B": "is cleaning",
+        "C": "cleans",
+        "D": "clean"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Hima raawwatamaa (Simple Present Passive) ibsuuf 'is + V3' ('is cleaned') fayyadamna.",
+      "seera_ykn_foormulaa": "Simple Present Passive: am/is/are + V3",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "My brother is ___ my sister. They both stand first in rank in their class.",
+      "filannoowwan": {
+        "A": "cleverer than",
+        "B": "the cleverest",
+        "C": "not as clever as",
+        "D": "as clever as"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Lamaanuu sadarkaa 1ffaa waan ba'aniif walqixa cimaa ta'uu isaanii ibsuuf 'as clever as' fayyadamna.",
+      "seera_ykn_foormulaa": "Positive Comparison: as + adj + as",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Friend: I have only 5 birr for taxi fee. What would you advise me?\nYou: You ___ go by bus. It costs you less.",
+      "filannoowwan": {
+        "A": "can",
+        "B": "can't",
+        "C": "shouldn't",
+        "D": "must"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Filannoo fi gorsa danda'amu kennuuf 'can' ('You can go by bus') sirriidha (filannoowwan keessaa 'should' waan hinjirreef 'can' ni filatama).",
+      "seera_ykn_foormulaa": "Modal Verbs (Suggestion/Possibility)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Teacher: Gurmessa, you ___ join tutorial class. I know you are doing well in class.\nGurmessa: Thank you teacher. I may try to come.",
+      "filannoowwan": {
+        "A": "must",
+        "B": "should",
+        "C": "may",
+        "D": "must not"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Barsiisaan gorsa gaarii kennuuf 'should' fayyadama.",
+      "seera_ykn_foormulaa": "Modal Verbs for Advice: should + V1",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Teacher: How often do you eat meat?\nYou: ___",
+      "filannoowwan": {
+        "A": "Yes, I eat",
+        "B": "In the hotel",
+        "C": "Yesterday",
+        "D": "Once a week"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gaaffiin 'How often' (si'a meeqa) jedhu irra deddeebii yeroo waan gaafatuuf 'Once a week' (torbanitti al tokko) deebii sirriidha.",
+      "seera_ykn_foormulaa": "Adverbs/Expressions of Frequency",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Robi and his brother ___ wear jeans. They are known for that.",
+      "filannoowwan": {
+        "A": "usually",
+        "B": "never",
+        "C": "sometimes",
+        "D": "often"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "'They are known for that' (sanaan beekamu) waan jedhuuf irra deddeebii olaanaa 'usually' (yeroo baay'ee) filanna.",
+      "seera_ykn_foormulaa": "Adverbs of Frequency",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Soreti ___ to Jimma five years ago.",
+      "filannoowwan": {
+        "A": "will go",
+        "B": "has gone",
+        "C": "went",
+        "D": "goes"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'five years ago' (waggaa shan dura) yeroo darbe waan agarsiisuuf gochima darbe (Simple Past) 'went' fayyadamna.",
+      "seera_ykn_foormulaa": "Simple Past Tense (V2)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "All the students ___ outside when their teacher came to the classroom.",
+      "filannoowwan": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "was"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Matimni 'All the students' baay'ina (plural) yoo ta'u, gochi yeroo darbe ('came') keessatti waan raawwatameef 'were' fayyadamna.",
+      "seera_ykn_foormulaa": "Past Tense of 'to be' (Plural: were)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Tibeso was playing while I ___ my assignment in the library.",
+      "filannoowwan": {
+        "A": "am writing",
+        "B": "was writing",
+        "C": "wrote",
+        "D": "write"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gochaawwan lama yeroo darbe keessatti wal-cinaa adeemsa irra turan ibsuuf 'Past Continuous' ('was writing') fayyadamna.",
+      "seera_ykn_foormulaa": "Past Continuous Tense: was/were + V-ing",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "They ___ their work. Now they can go for a game and play.",
+      "filannoowwan": {
+        "A": "had finished",
+        "B": "has finished",
+        "C": "finished",
+        "D": "have finished"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gocha dhiheenya xumuramee bu'aan isaa amma ('Now they can go...') mul'atu ibsuuf 'Present Perfect' ('have finished') matima 'They' wajjin fayyadamna.",
+      "seera_ykn_foormulaa": "Present Perfect Tense: have/has + V3",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Our father ___ watches TV. He rather likes to listen to radio.",
+      "filannoowwan": {
+        "A": "usually",
+        "B": "never",
+        "C": "everyday",
+        "D": "sometimes"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "TV hin ilaalu raadiyoo dhaggeeffachuu jaallata waan jedhuuf 'never' (gonkumaa) sirriidha.",
+      "seera_ykn_foormulaa": "Adverbs of Frequency (never)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "We will visit Unity Park if we ___ permission from our parents.",
+      "filannoowwan": {
+        "A": "got",
+        "B": "gets",
+        "C": "get",
+        "D": "are getting"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Conditional Sentence Type I keessatti ciroo 'if' jalatti matima 'we' wajjin 'Simple Present' ('get') fayyadamna.",
+      "seera_ykn_foormulaa": "Conditional Type I: If + Present Simple, will + V1",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Friend: ___ do you play football?\nYou: Every Saturday.",
+      "filannoowwan": {
+        "A": "How often",
+        "B": "How long",
+        "C": "How much",
+        "D": "How many"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Deebiin 'Every Saturday' (Sanbata hunda) irra deddeebii waan ibsuuf gaaffiin 'How often' ta'uu qaba.",
+      "seera_ykn_foormulaa": "Wh-questions (How often)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "My friend Ziad, ___ lives in Hawasa, is a Health Officer at health post.",
+      "filannoowwan": {
+        "A": "who",
+        "B": "that",
+        "C": "whom",
+        "D": "where"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Bamaqaa firoomsee (non-defining relative clause, tuqaan/comma kan qabu) namaaf matima ta'ee tajaajilu 'who' dha ('that' tuqaa/comma booda hin galu).",
+      "seera_ykn_foormulaa": "Relative Pronouns (Non-defining clause: who)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "The Prime Minister ___ welcomed the delegate. So they felt proud.",
+      "filannoowwan": {
+        "A": "proud",
+        "B": "proudly",
+        "C": "very proud",
+        "D": "pride"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gochima 'welcomed' ibsuuf maqibsii gochimaa (adverb of manner) 'proudly' fayyadamna.",
+      "seera_ykn_foormulaa": "Adverbs of Manner (adj + -ly)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "If she ___ busy, Bontu would not miss the party.",
+      "filannoowwan": {
+        "A": "was not",
+        "B": "will not",
+        "C": "were not",
+        "D": "did not"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Conditional Sentence Type II keessatti seerluga idilee keessatti matima hundaa wajjin 'were' ('If she were not busy') fayyadamna.",
+      "seera_ykn_foormulaa": "Conditional Type II (Subjunctive: If + S + were)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "You must be careful on your exams. Read the instructions ___.",
+      "filannoowwan": {
+        "A": "carefully",
+        "B": "care",
+        "C": "carefulness",
+        "D": "careful"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Akkaataa dubbisuu ('Read') ibsuuf maqibsii gochimaa 'carefully' barbaachisa.",
+      "seera_ykn_foormulaa": "Adverbs of Manner: careful -> carefully",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "You: Can I park here?\nFriend: ___. This site is allowed for parking.",
+      "filannoowwan": {
+        "A": "you can",
+        "B": "you must not",
+        "C": "you must",
+        "D": "you should"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gaaffii hayyamaa 'Can I...?' jedhuuf hayyamuu agarsiisuuf 'Yes, you can' deebii sirriidha.",
+      "seera_ykn_foormulaa": "Asking and Giving Permission",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Friend: ___?\nYou: I'm a gardener. I take care of plants.",
+      "filannoowwan": {
+        "A": "Where do you work?",
+        "B": "What is your job?",
+        "C": "When do you work?",
+        "D": "How is your new job?"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Deebiin waa'ee hojii/ogummaa ('I'm a gardener') waan ibsuuf gaaffiin 'What is your job?' ta'a.",
+      "seera_ykn_foormulaa": "Asking about Occupation",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "You: I think we all are responsible to keep our class clean.\nFriend: ___. Every student has to take part.",
+      "filannoowwan": {
+        "A": "Sure, that is not the cause",
+        "B": "I totally disagree with you",
+        "C": "I agree with you",
+        "D": "I don't think you so"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Hiriyyaan yaadicha deeggaruu isaa 'I agree with you' jedhee ibseera.",
+      "seera_ykn_foormulaa": "Expressing Agreement",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "You: ___?\nFriend: It is keeping our sanitation. It means cleaning our body.",
+      "filannoowwan": {
+        "A": "Why you keep your personal hygiene?",
+        "B": "When do you take shower?",
+        "C": "How often do you take a shower?",
+        "D": "How do you understand personal hygiene?"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Deebiin hiikaa fi hubannoo qulqullina dhuunfaa waan ibsuuf gaaffiin 'How do you understand personal hygiene?' sirriidha.",
+      "seera_ykn_foormulaa": "Asking for Clarification/Definition",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "You: ___?\nFriend: I feel parents should motivate girls to keep schooling.",
+      "filannoowwan": {
+        "A": "Why do most girls leave schools?",
+        "B": "Have you ever seen a girl at school?",
+        "C": "Do you think girls are good at school?",
+        "D": "What is your opinion about girl's education?"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Deebiin 'I feel...' (yaada kootiin) jedhee waan eegaluuf gaaffiin ilaalcha/yaada gaafatu 'What is your opinion about girl's education?' dha.",
+      "seera_ykn_foormulaa": "Asking for Opinion",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "You: How are modern computers differing from old models?\nFriend: ___",
+      "filannoowwan": {
+        "A": "I understand modern computers are more expensive.",
+        "B": "I understand modern computers are cheap.",
+        "C": "I understand computers are machines.",
+        "D": "I understand the use of a computer."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Garaagarummaa kompiitara ammayyaa fi moofaa kan ibsu filannoo A ('more expensive' - wal-madaalchisa qabu) dha.",
+      "seera_ykn_foormulaa": "Comparing and Contrasting",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "You: Have you ever been to Harar?\nFriend: ___",
+      "filannoowwan": {
+        "A": "To visit its old historical building",
+        "B": "I have never visited Harar.",
+        "C": "Harar is found in Oromia.",
+        "D": "Harar is a beautiful city."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaaffii muuxannoo 'Have you ever been to...?' jedhuuf deebiin seerlugaa sirriin 'No, I have never visited Harar' dha.",
+      "seera_ykn_foormulaa": "Present Perfect for Experience",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "You: When do you wash clothes?\nFriend: ___",
+      "filannoowwan": {
+        "A": "I like washing clothes.",
+        "B": "Every weekend.",
+        "C": "At the weekend.",
+        "D": "At home in the washbasin."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaaffii 'When do you...?' (Simple Present - gocha baramaa) jedhuuf deebiin yeroo idilee ibsu 'Every weekend' dha.",
+      "seera_ykn_foormulaa": "Asking about Routine Time",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "You: ___?\nFriend: Oh, He is so generous and kind. He used to help people in need.",
+      "filannoowwan": {
+        "A": "How long you know Mr. Kebir Husein?",
+        "B": "When did Mr. Kebir Husein die?",
+        "C": "When was Mr. Kebir Husein born?",
+        "D": "How do you feel about Mr. Kebir Husein?"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Deebiin amalaa fi ilaalcha Obbo Kabiir Huseeniif qabu waan ibsuuf 'How do you feel about Mr. Kebir Husein?' gaaffii sirriidha.",
+      "seera_ykn_foormulaa": "Asking about People's Character/Opinion",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "You: Why is Monday an important day to you?\nFriend: ___",
+      "filannoowwan": {
+        "A": "I wear clean shirts every Monday.",
+        "B": "Because it is the first day of the week.",
+        "C": "All the days, from Monday to Sunday.",
+        "D": "Three days a week."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaaffiin 'Why' (maaliif) jedhu deebii 'Because' (sababaan) jedhu barbaada.",
+      "seera_ykn_foormulaa": "Asking and Giving Reasons (Why -> Because)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "saw / a / fat / in / the / boy / today / school / I. The correct sentence in word order is:",
+      "filannoowwan": {
+        "A": "Today I saw in the school a fat boy.",
+        "B": "Today in the school a fat boy I saw.",
+        "C": "I saw a fat boy in the school today.",
+        "D": "I saw a fat boy today in the school."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Tartiibni seerluga Afaan Ingiliffaa sirriin: Subject (I) + Verb (saw) + Object (a fat boy) + Place (in the school) + Time (today).",
+      "seera_ykn_foormulaa": "Sentence Word Order: S + V + O + Place + Time",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "In which sentence is comma correctly used?",
+      "filannoowwan": {
+        "A": "She went to market, bought vegetables and came back home.",
+        "B": "She went to, market, bought vegetables and, came back home.",
+        "C": "She went to market, bought vegetables, and, came back home.",
+        "D": "She went to market, bought vegetables, and came back home."
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Tarreeffama gochaawwan sadii keessatti tuqaan (comma) tokkoon tokkoon isaanii gidduutti (Oxford comma dabalatee) sirriitti galeera: 'went to market, bought vegetables, and came back home.'",
+      "seera_ykn_foormulaa": "Punctuation (Comma in a series)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "What is the correct order of the following sentences so as to give a coherent paragraph?\n1. It helps us access information easily and quickly.\n2. Therefore, we need to be very careful of using an internet.\n3. Internet is a very useful technology.\n4. We may get addicted unless we control our usage.\n5. However, it has many disadvantages too.",
+      "filannoowwan": {
+        "A": "3, 5, 2, 3, 1",
+        "B": "3, 4, 1, 5, 2",
+        "C": "3, 5, 4, 2, 1",
+        "D": "3, 1, 5, 4, 2"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Tartiiba keeyyataa: Hima ijoo (3: Internet is useful) -> Faayidaa (1: It helps us...) -> Faallaa/Miidhaa (5: However, it has disadvantages) -> Fakkeenya miidhaa (4: We may get addicted) -> Guduunfaa (2: Therefore, we need to be careful). Tartiibni: 3, 1, 5, 4, 2.",
+      "seera_ykn_foormulaa": "Paragraph Coherence and Ordering",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "The writer of this letter is ___",
+      "filannoowwan": {
+        "A": "your friend",
+        "B": "Moti Nemera",
+        "C": "unknown",
+        "D": "school teacher"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dhuma xalayichaa irratti maqaan barreessaa 'Moti Nemera' jedhamee barreeffameera.",
+      "seera_ykn_foormulaa": "Parts of an Informal Letter (Signature/Sender)",
+      "madda_dabalataa": "letter_comprehension"
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "What would be written on Label number \"1\"?",
+      "filannoowwan": {
+        "A": "Date",
+        "B": "Greeting",
+        "C": "Writer's address",
+        "D": "Name and signature"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Xalayaa dhuunfaa (informal letter) keessatti gara mirgaa gubbaa irratti (Label 1) teessoon barreessaa ('Writer's address') barreeffama.",
+      "seera_ykn_foormulaa": "Parts of an Informal Letter (Heading/Address)",
+      "madda_dabalataa": "letter_comprehension"
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "What would be written on Label number \"2\"?",
+      "filannoowwan": {
+        "A": "Date",
+        "B": "friend's name",
+        "C": "School name",
+        "D": "greeting"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Teessoo barreessaa (Label 1) jalatti guyyichi ('Date' - Label 2) 'Dear friend,' dura barreeffama.",
+      "seera_ykn_foormulaa": "Parts of an Informal Letter (Date)",
+      "madda_dabalataa": "letter_comprehension"
+    }
+  ]
+}
