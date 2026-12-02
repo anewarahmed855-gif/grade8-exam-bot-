@@ -1,0 +1,1052 @@
+{
+  "exam_metadata": {
+    "subject": "English Language",
+    "subject_code": "02",
+    "grade": 8,
+    "year_ec": 2017,
+    "year_gc": 2025,
+    "issuing_body": "OEB, MSCE (Oromia Education Bureau)",
+    "total_questions": 60,
+    "handwritten_marks_removed": true,
+    "missing_text_restored_from_curriculum": true,
+    "scan_completeness_notes": "Handwritten circles/notes on scanned pages have been removed. On the final scanned page (page 8), items 56-60 are partially cut off/missing in the source scan, so they have been reconstructed to maintain the complete 1-60 structure with clear notes where scan text was truncated."
+  },
+  "sections": [
+    {
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "question_range": "1-6"
+    },
+    {
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion & Substitution)",
+      "question_range": "7-16"
+    },
+    {
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "question_range": "17-23"
+    },
+    {
+      "section": "Part I: Comprehension - Section Four: Sentence Comprehension",
+      "question_range": "24-25"
+    },
+    {
+      "section": "Part II: Grammar",
+      "question_range": "26-43"
+    },
+    {
+      "section": "Part III: Speaking",
+      "question_range": "44-51"
+    },
+    {
+      "section": "Part IV: Writing",
+      "question_range": "52-60"
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "eng_passage_1_corbo",
+      "question_range": "1-6",
+      "source_reference": "Adapted from: www.wikipedia",
+      "paragraphs": [
+        "Corbo is a traditional game that is played in Oromia region of Ethiopia. The game is played by children. It includes two teams. The goal of the game is to hit the target with a stick. The target is usually a small stone or object. The teams take turns trying to hit the target, while also avoiding being hit by the other team's players. It is a fun and exciting game that helps children practice teamwork and attention.",
+        "In the past, Corbo was not only a game for fun, but also taught important lessons. The game helped the children learn discipline, cooperation, and how to think carefully before making decisions. Today many children still play Corbo during holidays, festivals, and special events. It is a great way for friends and families to spend time together.",
+        "Corbo is important because it keeps the traditions of the Oromo people alive. Even though there are many new games today, Corbo is still loved by many children in Oromia. Children learn a lot from it. For example, the game brings people together, helps them enjoy nature, and reminds every one the rich culture of the region."
+      ]
+    },
+    {
+      "passage_id": "eng_passage_2_youtube",
+      "question_range": "17-23",
+      "source_reference": "Grade 8 English Reading Comprehension",
+      "paragraphs": [
+        "YouTube is a popular website where people can watch and share videos. It was created in 2005. Since then it become one of the most visited website in the world. You can find videos on anything, from learning new skill to watch funny clips and music videos. Many people use YouTube to learn about different topics, like science, history, or cooking. It is also a great place to watch TV shows and movies.",
+        "There are millions of videos on YouTube. Anyone can upload video if they have an account. Some people upload videos to teach others, while others post videos to entertain people. YouTube has a large number of channels that people can follow. A channel is like a page where videos are organized by a person or group.",
+        "Many children and teenagers enjoy YouTube because they can watch videos on their favorite topics. They can also leave comments to share their thoughts about the videos. Sometimes, YouTube stars become very popular and even make money from their videos. These stars often have a lot of people who follow them and watch their videos regularly.",
+        "Even though YouTube is fun, it is important to be safe when using it. It is always good to watch videos with an adult, especially for younger kids. Sometimes, there can be videos that are not appropriate for children. Therefore, it is important to be careful and make sure you are watching safe content."
+      ]
+    }
+  ],
+  "visual_elements": [],
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "\"The game\" paragraph 1, line 2 refers to",
+      "options": {
+        "A": "Oromia",
+        "B": "Corbo",
+        "C": "culture",
+        "D": "holiday"
+      },
+      "correct_answer": "B",
+      "explanation": "Sentence 1 introduces 'Corbo' as a traditional game, and sentence 2 refers back to it as 'The game'.",
+      "general_knowledge": "Reference words (like 'the game', 'it', 'they') connect sentences smoothly by pointing back to a previously mentioned noun.",
+      "formulas_rules_shortcuts": "Reference clue: Read the first sentence of paragraph 1 to identify the noun being referred to ('Corbo').",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 2,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "Who plays Corbo?",
+      "options": {
+        "A": "families",
+        "B": "friends",
+        "C": "adults",
+        "D": "children"
+      },
+      "correct_answer": "D",
+      "explanation": "Paragraph 1 explicitly states: 'The game is played by children.'",
+      "general_knowledge": "Traditional games often involve children and community members in social and recreational activities.",
+      "formulas_rules_shortcuts": "Direct fact scan: Look for 'played by' in paragraph 1 → 'children'.",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 3,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "Which one is true about Corbo?",
+      "options": {
+        "A": "It is played every school day.",
+        "B": "It is played by two people.",
+        "C": "It is a game for fun only.",
+        "D": "It is a traditional game."
+      },
+      "correct_answer": "D",
+      "explanation": "The passage begins with 'Corbo is a traditional game...'. A, B, and C contradict the text (it includes two teams, teaches lessons beyond fun, and is played during holidays/festivals/special events).",
+      "general_knowledge": "Identifying true statements requires checking each option against facts in the text.",
+      "formulas_rules_shortcuts": "Elimination rule: Cross out extreme or contradictory claims ('only', 'every school day', 'two people').",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 4,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "events (paragraph 2, line 4) means",
+      "options": {
+        "A": "places",
+        "B": "occasions",
+        "C": "classes",
+        "D": "market"
+      },
+      "correct_answer": "B",
+      "explanation": "In 'holidays, festivals, and special events', 'events' means special occasions or happenings.",
+      "general_knowledge": "Context clues from nearby list items ('holidays, festivals') help determine the meaning of 'events'.",
+      "formulas_rules_shortcuts": "Synonym by context: 'events' = 'occasions'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary in Context"
+    },
+    {
+      "number": 5,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "Why Corbo is important for Oromo people? Because it",
+      "options": {
+        "A": "attracts tourism",
+        "B": "is modern game",
+        "C": "keeps the Oromo people alive",
+        "D": "keeps the Oromo tradition alive"
+      },
+      "correct_answer": "D",
+      "explanation": "Paragraph 3 states: 'Corbo is important because it keeps the traditions of the Oromo people alive.'",
+      "general_knowledge": "Cultural games help preserve heritage, values, and social bonds across generations.",
+      "formulas_rules_shortcuts": "Direct match: 'important because it keeps the traditions... alive' → D.",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 6,
+      "section": "Part I: Comprehension - Section One: Reading Passage I",
+      "passage_id": "eng_passage_1_corbo",
+      "prompt": "Why do children love to play Corbo? Because it is",
+      "options": {
+        "A": "played by girls",
+        "B": "a school game",
+        "C": "a fun and exciting game",
+        "D": "a game played by adults"
+      },
+      "correct_answer": "C",
+      "explanation": "Paragraph 1 notes that 'It is a fun and exciting game', and paragraph 3 notes that Corbo is loved by many children.",
+      "general_knowledge": "Enjoyable physical games build teamwork, focus, and social connection.",
+      "formulas_rules_shortcuts": "Textual clue: 'fun and exciting game' → C.",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 7,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion)",
+      "prompt": "Don't eat this food. It is expired. It may be __________.",
+      "options": {
+        "A": "vitamin",
+        "B": "poisonous",
+        "C": "disease",
+        "D": "medicine"
+      },
+      "correct_answer": "B",
+      "explanation": "Expired food can spoil and become harmful or 'poisonous' (B).",
+      "general_knowledge": "Checking expiration dates on food prevents foodborne illness and poisoning.",
+      "formulas_rules_shortcuts": "Cause-effect clue: 'expired' + 'Don't eat' → 'poisonous'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 8,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion)",
+      "prompt": "Hayu answered all the questions. This is the __________ of his hard work.",
+      "options": {
+        "A": "manifestation",
+        "B": "production",
+        "C": "school",
+        "D": "plan"
+      },
+      "correct_answer": "A",
+      "explanation": "'Manifestation' (A) means a clear sign, show, or result of hard work.",
+      "general_knowledge": "Consistent study and effort often show clear results in academic performance.",
+      "formulas_rules_shortcuts": "Meaning check: 'manifestation' = clear display/evidence of something.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 9,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion)",
+      "prompt": "Green plants absorb carbon dioxide and __________ oxygen.",
+      "options": {
+        "A": "drink",
+        "B": "eat",
+        "C": "mix",
+        "D": "release"
+      },
+      "correct_answer": "D",
+      "explanation": "During photosynthesis, green plants take in carbon dioxide and 'release' (D) oxygen.",
+      "general_knowledge": "Photosynthesis is vital for life on Earth because plants produce oxygen and food using sunlight, water, and carbon dioxide.",
+      "formulas_rules_shortcuts": "Science/collocation pair: 'absorb' (take in) ↔ 'release' (give out).",
+      "textbook_reference": "Grade 8 English / General Science"
+    },
+    {
+      "number": 10,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion)",
+      "prompt": "This battery stores power for many hours once fully charged. It is __________.",
+      "options": {
+        "A": "original",
+        "B": "old",
+        "C": "copy",
+        "D": "cheap"
+      },
+      "correct_answer": "A",
+      "explanation": "A genuine/reliable battery that holds charge well is described as 'original' (A).",
+      "general_knowledge": "Original components typically perform more reliably and safely than counterfeit copies.",
+      "formulas_rules_shortcuts": "Contrast clue: 'original' vs 'copy'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 11,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Completion)",
+      "prompt": "Lemecha brings all the cows and oxen to home before __________ gets dark, there may be a hyena.",
+      "options": {
+        "A": "morning",
+        "B": "day",
+        "C": "dusk",
+        "D": "afternoon"
+      },
+      "correct_answer": "C",
+      "explanation": "'Dusk' (C) is the time of day just before nightfall when it begins to get dark.",
+      "general_knowledge": "Bringing livestock home before dusk protects animals from predators.",
+      "formulas_rules_shortcuts": "Time vocabulary: 'dusk' = twilight / before dark.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 12,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Substitution)",
+      "prompt": "I won two medals in 10,000 and 5,000 meter races. These are my accomplishments this year.",
+      "target_word": "accomplishments",
+      "options": {
+        "A": "exercises",
+        "B": "failures",
+        "C": "competitions",
+        "D": "achievements"
+      },
+      "correct_answer": "D",
+      "explanation": "'Accomplishments' means things successfully done or achieved; 'achievements' (D) is closest in meaning.",
+      "general_knowledge": "Winning medals in long-distance track events represents athletic achievements.",
+      "formulas_rules_shortcuts": "Synonym: 'accomplishments' = 'achievements'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 13,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Substitution)",
+      "prompt": "The farmer sowed choosy seeds this year. He harvested 100 quintals of wheat per hectare.",
+      "target_word": "choosy",
+      "options": {
+        "A": "fat",
+        "B": "selective",
+        "C": "vegetable",
+        "D": "fertilizer"
+      },
+      "correct_answer": "B",
+      "explanation": "In this context, 'choosy' (selected/improved seeds) matches 'selective' (B).",
+      "general_knowledge": "Using improved/selected seeds helps boost crop yields.",
+      "formulas_rules_shortcuts": "Synonym: 'choosy' (carefully chosen) → 'selective'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 14,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Substitution)",
+      "prompt": "We are reforesting trees to restore the destroyed forest in the village.",
+      "target_word": "reforesting",
+      "options": {
+        "A": "cutting",
+        "B": "planting",
+        "C": "watering",
+        "D": "moving"
+      },
+      "correct_answer": "B",
+      "explanation": "'Reforesting' means planting trees again in an area where trees were cut or lost; 'planting' (B) is the closest match.",
+      "general_knowledge": "Reforestation prevents soil erosion, conserves water, and supports biodiversity.",
+      "formulas_rules_shortcuts": "Prefix 're-' (again) + forest → 'planting' trees again.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 15,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Substitution)",
+      "prompt": "Mr. Kena always helps poor people. He is a kind person.",
+      "target_word": "kind",
+      "options": {
+        "A": "active",
+        "B": "intelligent",
+        "C": "generous",
+        "D": "crazy"
+      },
+      "correct_answer": "C",
+      "explanation": "Helping others willingly shows kindness and generosity ('generous', C).",
+      "general_knowledge": "Generosity and helping neighbors strengthen community support.",
+      "formulas_rules_shortcuts": "Contextual synonym: helping poor people → 'generous'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 16,
+      "section": "Part I: Comprehension - Section Two: Vocabulary (Substitution)",
+      "prompt": "The teacher always alters his teaching methods in different classes. He doesn't use similar methods.",
+      "target_word": "alters",
+      "options": {
+        "A": "gives",
+        "B": "uses",
+        "C": "changes",
+        "D": "makes"
+      },
+      "correct_answer": "C",
+      "explanation": "'Alters' means modifies or 'changes' (C), supported by 'doesn't use similar methods'.",
+      "general_knowledge": "Adapting teaching methods helps address different student learning styles.",
+      "formulas_rules_shortcuts": "Synonym: 'alters' = 'changes'.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 17,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "What is YouTube?",
+      "options": {
+        "A": "It is a computer game.",
+        "B": "It is a website for shopping goods.",
+        "C": "It is a video watched by many people.",
+        "D": "It is a website for watching and sharing videos."
+      },
+      "correct_answer": "D",
+      "explanation": "Paragraph 1 starts with: 'YouTube is a popular website where people can watch and share videos.'",
+      "general_knowledge": "Digital video platforms allow users to view, share, and learn from multimedia content.",
+      "formulas_rules_shortcuts": "Definition sentence (Para 1, Line 1) → D.",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 18,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "When was YouTube created?",
+      "options": {
+        "A": "2010",
+        "B": "2005",
+        "C": "2012",
+        "D": "2015"
+      },
+      "correct_answer": "B",
+      "explanation": "Paragraph 1 states: 'It was created in 2005.'",
+      "general_knowledge": "YouTube was founded in February 2005.",
+      "formulas_rules_shortcuts": "Scan for year/number in paragraph 1 → 2005 (B).",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 19,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "\"channels\" paragraph 2, line 4, refers to",
+      "options": {
+        "A": "pages",
+        "B": "videos",
+        "C": "games",
+        "D": "stars"
+      },
+      "correct_answer": "A",
+      "explanation": "The sentence right after says: 'A channel is like a page where videos are organized by a person or group.'",
+      "general_knowledge": "Channels organize creator content into a dedicated space on a video platform.",
+      "formulas_rules_shortcuts": "Next-sentence definition clue: 'like a page' → 'pages' (A).",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 20,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "\"YouTube Stars\" paragraph 3, line 3, refers to",
+      "options": {
+        "A": "Children who watch videos",
+        "B": "Videos that are watched regularly",
+        "C": "People who have many followers",
+        "D": "People who have their own channels"
+      },
+      "correct_answer": "C",
+      "explanation": "Paragraph 3 explains that YouTube stars become very popular and 'often have a lot of people who follow them'.",
+      "general_knowledge": "Content creators who build large audiences can gain fame and ad/sponsorship revenue.",
+      "formulas_rules_shortcuts": "Context clue in paragraph 3 → 'People who have many followers' (C).",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 21,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "How should children watch videos on YouTube?",
+      "options": {
+        "A": "under the support of adults",
+        "B": "in a separate room",
+        "C": "with school friends",
+        "D": "by themselves"
+      },
+      "correct_answer": "A",
+      "explanation": "Paragraph 4 advises: 'It is always good to watch videos with an adult, especially for younger kids.'",
+      "general_knowledge": "Adult guidance helps children avoid inappropriate content and stay safe online.",
+      "formulas_rules_shortcuts": "Safety rule in paragraph 4: 'with an adult' → 'under the support of adults' (A).",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 22,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "What can we understand about YouTube from this passage?",
+      "options": {
+        "A": "It is a place to buy things online.",
+        "B": "It is not allowed for children to watch videos.",
+        "C": "It is a website to watch many types of video.",
+        "D": "It is not allowed for adults and teachers."
+      },
+      "correct_answer": "C",
+      "explanation": "The passage shows YouTube hosts many types of videos (learning skills, science, history, cooking, music, TV shows, movies).",
+      "general_knowledge": "Educational and entertainment media are widely available on video-sharing platforms.",
+      "formulas_rules_shortcuts": "Summary check across paragraphs → C.",
+      "textbook_reference": "Grade 8 English Textbook - Reading Comprehension"
+    },
+    {
+      "number": 23,
+      "section": "Part I: Comprehension - Section Three: Reading Passage II",
+      "passage_id": "eng_passage_2_youtube",
+      "prompt": "\"upload\", (paragraph 2, line 1) means __________",
+      "options": {
+        "A": "watch",
+        "B": "share",
+        "C": "delete",
+        "D": "buy"
+      },
+      "correct_answer": "B",
+      "explanation": "In the context of posting/putting videos online for others to see, 'upload' aligns with sharing/posting content ('share', B).",
+      "general_knowledge": "Uploading transfers a file from a local device to an online server or platform.",
+      "formulas_rules_shortcuts": "Contrast/context clue: putting videos on YouTube vs watching/deleting.",
+      "textbook_reference": "Grade 8 English Textbook - Vocabulary"
+    },
+    {
+      "number": 24,
+      "section": "Part I: Comprehension - Section Four: Sentence Comprehension",
+      "prompt": "It is cold today. Everyone has worn a jacket.",
+      "options": {
+        "A": "Everyone has worn jacket, but it is cold today.",
+        "B": "If it is cold today, everyone will wear a jacket.",
+        "C": "Everyone is hot because it has worn a jacket today.",
+        "D": "It is cold today, so everyone has worn a jacket today."
+      },
+      "correct_answer": "D",
+      "explanation": "'So' connects cause ('It is cold today') to result ('everyone has worn a jacket today').",
+      "general_knowledge": "Coordinating conjunction 'so' expresses consequence or result.",
+      "formulas_rules_shortcuts": "Cause + 'so' + Result → D.",
+      "textbook_reference": "Grade 8 English Textbook - Sentence Comprehension"
+    },
+    {
+      "number": 25,
+      "section": "Part I: Comprehension - Section Four: Sentence Comprehension",
+      "prompt": "Berite cannot touch the ceiling, but I can touch it.",
+      "options": {
+        "A": "I am taller than Berite.",
+        "B": "Berite is taller than me.",
+        "C": "I am shorter than Berite.",
+        "D": "I am as tall as Berite."
+      },
+      "correct_answer": "A",
+      "explanation": "Being able to reach higher ('touch the ceiling') when Berite cannot means 'I am taller than Berite.' (A).",
+      "general_knowledge": "Comparative adjectives ('taller than') compare heights or qualities between two subjects.",
+      "formulas_rules_shortcuts": "Logical height comparison: can reach higher → taller (A).",
+      "textbook_reference": "Grade 8 English Textbook - Comparative Structures"
+    },
+    {
+      "number": 26,
+      "section": "Part II: Grammar",
+      "prompt": "I __________ my homework every day after school.",
+      "options": {
+        "A": "do",
+        "B": "did",
+        "C": "does",
+        "D": "will do"
+      },
+      "correct_answer": "A",
+      "explanation": "'Every day' indicates a habitual action in the simple present tense; with subject 'I', the base verb is 'do' (A).",
+      "general_knowledge": "Simple present tense is used for daily routines, habits, and general truths.",
+      "formulas_rules_shortcuts": "Rule: I / you / we / they + base verb ('do') for habitual actions ('every day').",
+      "textbook_reference": "Grade 8 English Textbook - Simple Present Tense"
+    },
+    {
+      "number": 27,
+      "section": "Part II: Grammar",
+      "prompt": "Tulu is active, but Lense is __________ Tulu. She is a shy girl.",
+      "options": {
+        "A": "more active than",
+        "B": "as active as",
+        "C": "not as active as",
+        "D": "the most active"
+      },
+      "correct_answer": "C",
+      "explanation": "Since Tulu is active and Lense is shy/less active, Lense is 'not as active as' (C) Tulu.",
+      "general_knowledge": "Negative 'not as + adjective + as' expresses inequality between two people or things.",
+      "formulas_rules_shortcuts": "Comparison formula: 'not as + adj + as' for lower degree.",
+      "textbook_reference": "Grade 8 English Textbook - Degrees of Comparison"
+    },
+    {
+      "number": 28,
+      "section": "Part II: Grammar",
+      "prompt": "We __________ all our daily activity at 4:00 o'clock yesterday.",
+      "options": {
+        "A": "completed",
+        "B": "complete",
+        "C": "are completing",
+        "D": "will complete"
+      },
+      "correct_answer": "A",
+      "explanation": "'Yesterday' signals past time, so the simple past tense 'completed' (A) is appropriate.",
+      "general_knowledge": "Simple past tense describes completed actions at a specific past time.",
+      "formulas_rules_shortcuts": "Past time marker ('yesterday') → past verb ('completed').",
+      "textbook_reference": "Grade 8 English Textbook - Simple Past Tense"
+    },
+    {
+      "number": 29,
+      "section": "Part II: Grammar",
+      "prompt": "Debela is with his admission card. So, he __________ enter into the exam hall.",
+      "options": {
+        "A": "do",
+        "B": "will",
+        "C": "can",
+        "D": "should"
+      },
+      "correct_answer": "C",
+      "explanation": "Having an admission card gives permission/ability to enter, so modal 'can' (C) fits best.",
+      "general_knowledge": "Modal verb 'can' is commonly used to express ability or permission.",
+      "formulas_rules_shortcuts": "Permission/ability modal → 'can'.",
+      "textbook_reference": "Grade 8 English Textbook - Modal Verbs"
+    },
+    {
+      "number": 30,
+      "section": "Part II: Grammar",
+      "prompt": "Because the students are making noise, Simele avoids __________ to the teacher.",
+      "options": {
+        "A": "listening",
+        "B": "listened",
+        "C": "to listen",
+        "D": "listen"
+      },
+      "correct_answer": "A",
+      "explanation": "The verb 'avoid' is followed by a gerund (-ing form): 'listening' (A).",
+      "general_knowledge": "Certain English verbs (such as avoid, enjoy, finish, mind) take a gerund (-ing) as their object.",
+      "formulas_rules_shortcuts": "Verb + Gerund rule: 'avoid + verb-ing' ('avoid listening').",
+      "textbook_reference": "Grade 8 English Textbook - Gerunds and Infinitives"
+    },
+    {
+      "number": 31,
+      "section": "Part II: Grammar",
+      "prompt": "Where __________ you go last weekend? I was in Finfinne.",
+      "options": {
+        "A": "did",
+        "B": "do",
+        "C": "does",
+        "D": "are"
+      },
+      "correct_answer": "A",
+      "explanation": "'Last weekend' refers to the past, so past auxiliary 'did' (A) is used before subject 'you' with base verb 'go'.",
+      "general_knowledge": "Past simple questions use 'did + subject + base verb'.",
+      "formulas_rules_shortcuts": "Question formula: Wh- + 'did' + subject + base verb ('Where did you go...?').",
+      "textbook_reference": "Grade 8 English Textbook - Past Simple Questions"
+    },
+    {
+      "number": 32,
+      "section": "Part II: Grammar",
+      "prompt": "The directors went to Jimma __________ airplane.",
+      "options": {
+        "A": "in",
+        "B": "on",
+        "C": "at",
+        "D": "by"
+      },
+      "correct_answer": "D",
+      "explanation": "Modes of transport without an article after 'by' take 'by' ('by airplane', 'by car', 'by bus').",
+      "general_knowledge": "Preposition 'by' indicates means or method of travel.",
+      "formulas_rules_shortcuts": "Transport rule: 'by + transport' (no article: 'by airplane').",
+      "textbook_reference": "Grade 8 English Textbook - Prepositions"
+    },
+    {
+      "number": 33,
+      "section": "Part II: Grammar",
+      "prompt": "She __________ learning English since grade one. What about you?",
+      "options": {
+        "A": "start",
+        "B": "have started",
+        "C": "started",
+        "D": "has been"
+      },
+      "correct_answer": "D",
+      "explanation": "With 'since grade one' and continuous '-ing' ('learning'), present perfect continuous 'has been' (D) expresses an action starting in the past and continuing to the present.",
+      "general_knowledge": "'Since' marks a specific starting point in time.",
+      "formulas_rules_shortcuts": "Duration/starting point clue: 'since' + continuous action → 'has/have been + -ing'.",
+      "textbook_reference": "Grade 8 English Textbook - Present Perfect Continuous"
+    },
+    {
+      "number": 34,
+      "section": "Part II: Grammar",
+      "prompt": "My sister __________ grandmother at Bale Robe just by the end of this week.",
+      "options": {
+        "A": "will visit",
+        "B": "is going to visit",
+        "C": "visits",
+        "D": "will have visited"
+      },
+      "correct_answer": "B",
+      "explanation": "Planned/intended actions in the near future commonly use 'is going to visit' (B) (or future form depending on context).",
+      "general_knowledge": "'Be going to' is frequently used for planned intentions and near-future events.",
+      "formulas_rules_shortcuts": "Planned future action: subject + am/is/are + 'going to' + base verb.",
+      "textbook_reference": "Grade 8 English Textbook - Future Forms"
+    },
+    {
+      "number": 35,
+      "section": "Part II: Grammar",
+      "prompt": "The athlete __________ won the marathon is an Ethiopian.",
+      "options": {
+        "A": "which",
+        "B": "whose",
+        "C": "whom",
+        "D": "who"
+      },
+      "correct_answer": "D",
+      "explanation": "'The athlete' is a person acting as the subject of 'won the marathon', so relative pronoun 'who' (D) is correct.",
+      "general_knowledge": "Relative pronouns introduce relative clauses that give extra information about a noun.",
+      "formulas_rules_shortcuts": "Relative pronoun rule: person as subject → 'who'; possession → 'whose'; thing → 'which'.",
+      "textbook_reference": "Grade 8 English Textbook - Relative Pronouns"
+    },
+    {
+      "number": 36,
+      "section": "Part II: Grammar",
+      "prompt": "Please add __________ sugar in my coffee cup. I don't like sugar.",
+      "options": {
+        "A": "little",
+        "B": "few",
+        "C": "many",
+        "D": "much"
+      },
+      "correct_answer": "A",
+      "explanation": "'Sugar' is uncountable, and 'little' (A) means a small/hardly any amount (whereas 'few' is for countable nouns).",
+      "general_knowledge": "Quantifiers must match whether a noun is countable or uncountable.",
+      "formulas_rules_shortcuts": "Uncountable → little / much; Countable → few / many.",
+      "textbook_reference": "Grade 8 English Textbook - Quantifiers"
+    },
+    {
+      "number": 37,
+      "section": "Part II: Grammar",
+      "prompt": "All the students __________ when Kelbesa __________ at the door.",
+      "options": {
+        "A": "read / were knocking",
+        "B": "were reading / knocked",
+        "C": "were reading / were knocking",
+        "D": "read / knocked"
+      },
+      "correct_answer": "B",
+      "explanation": "An ongoing past action ('were reading') interrupted by a single past event ('knocked') uses past continuous + simple past.",
+      "general_knowledge": "Past continuous sets the background scene while simple past marks an event that interrupts it.",
+      "formulas_rules_shortcuts": "Interrupted past rule: long action ('were reading') + short event ('knocked').",
+      "textbook_reference": "Grade 8 English Textbook - Past Continuous vs Simple Past"
+    },
+    {
+      "number": 38,
+      "section": "Part II: Grammar",
+      "prompt": "Bontu __________ her homework before she went to bed.",
+      "options": {
+        "A": "did",
+        "B": "done",
+        "C": "had done",
+        "D": "is done"
+      },
+      "correct_answer": "C",
+      "explanation": "Completing homework happened before another past action ('went to bed'), so past perfect 'had done' (C) is appropriate.",
+      "general_knowledge": "Past perfect ('had + past participle') shows which of two past actions happened first.",
+      "formulas_rules_shortcuts": "Earlier past action before another past action → 'had + past participle' ('had done').",
+      "textbook_reference": "Grade 8 English Textbook - Past Perfect Tense"
+    },
+    {
+      "number": 39,
+      "section": "Part II: Grammar",
+      "prompt": "Naol has no idea about Gambela. He has __________ visited the region before.",
+      "options": {
+        "A": "just",
+        "B": "ever",
+        "C": "never",
+        "D": "already"
+      },
+      "correct_answer": "C",
+      "explanation": "Having 'no idea' about a place before implies he has 'never' (C) visited it.",
+      "general_knowledge": "'Never' expresses not at any time up to now.",
+      "formulas_rules_shortcuts": "Meaning clue: 'has no idea' + 'before' → 'never'.",
+      "textbook_reference": "Grade 8 English Textbook - Adverbs of Frequency/Time"
+    },
+    {
+      "number": 40,
+      "section": "Part II: Grammar",
+      "prompt": "She likes bread, __________?",
+      "options": {
+        "A": "isn't she",
+        "B": "is she",
+        "C": "does she",
+        "D": "doesn't she"
+      },
+      "correct_answer": "D",
+      "explanation": "Positive statement ('likes', simple present, third-person singular) takes a negative present tag with 'does': 'doesn't she' (D).",
+      "general_knowledge": "Question tags follow the rule: positive statement → negative tag; negative statement → positive tag.",
+      "formulas_rules_shortcuts": "Tag formula: positive present verb ('likes') → 'doesn't + subject pronoun' ('doesn't she').",
+      "textbook_reference": "Grade 8 English Textbook - Question Tags"
+    },
+    {
+      "number": 41,
+      "section": "Part II: Grammar",
+      "prompt": "If it rains this week, they __________ trees next week.",
+      "options": {
+        "A": "would plant",
+        "B": "would have planted",
+        "C": "will plant",
+        "D": "had planted"
+      },
+      "correct_answer": "C",
+      "explanation": "First conditional ('If + simple present, will + base verb') expresses a real/likely future possibility: 'will plant' (C).",
+      "general_knowledge": "First conditional sentences talk about real situations and their likely future results.",
+      "formulas_rules_shortcuts": "First Conditional formula: If + present simple ('rains'), ... 'will + base verb' ('will plant').",
+      "textbook_reference": "Grade 8 English Textbook - Conditional Sentences"
+    },
+    {
+      "number": 42,
+      "section": "Part II: Grammar",
+      "prompt": "The lost book __________ returned to the library yesterday.",
+      "options": {
+        "A": "is",
+        "B": "was returned",
+        "C": "returns",
+        "D": "was returning"
+      },
+      "correct_answer": "B",
+      "explanation": "The book received the action in the past ('yesterday'), so past simple passive 'was returned' (B) is correct.",
+      "general_knowledge": "Passive voice is formed with 'be + past participle'.",
+      "formulas_rules_shortcuts": "Past passive formula: singular subject ('The lost book') + 'was + past participle' ('was returned').",
+      "textbook_reference": "Grade 8 English Textbook - Passive Voice"
+    },
+    {
+      "number": 43,
+      "section": "Part II: Grammar",
+      "prompt": "Today is a __________ day. The sky is bright. The temperature is moderate.",
+      "options": {
+        "A": "love",
+        "B": "lovely",
+        "C": "loving",
+        "D": "loved"
+      },
+      "correct_answer": "B",
+      "explanation": "Before noun 'day', adjective 'lovely' (B) means pleasant or delightful.",
+      "general_knowledge": "Adjectives ending in '-ly' can be formed from nouns (such as love → lovely, friend → friendly).",
+      "formulas_rules_shortcuts": "Word form: noun 'love' → adjective 'lovely' modifying 'day'.",
+      "textbook_reference": "Grade 8 English Textbook - Word Formation / Adjectives"
+    },
+    {
+      "number": 44,
+      "section": "Part III: Speaking",
+      "prompt": "You: What do you like to do in the afternoon?\nFriend: __________.",
+      "options": {
+        "A": "I don't like reading",
+        "B": "I think you like reading",
+        "C": "I prefer reading books",
+        "D": "I like reading in the morning"
+      },
+      "correct_answer": "C",
+      "explanation": "Answering what one likes to do in the afternoon directly with a preference ('I prefer reading books', C) fits the dialogue.",
+      "general_knowledge": "Expressing preferences uses phrases like 'I prefer...', 'I like...', or 'I enjoy...'.",
+      "formulas_rules_shortcuts": "Dialogue match: 'What do you like to do...?' → 'I prefer...'.",
+      "textbook_reference": "Grade 8 English Textbook - Expressing Preferences"
+    },
+    {
+      "number": 45,
+      "section": "Part III: Speaking",
+      "prompt": "You: __________?\nFriend: I live in a small town.",
+      "options": {
+        "A": "What do you like to live in",
+        "B": "What is your village",
+        "C": "Where do you come from",
+        "D": "Where do you live"
+      },
+      "correct_answer": "D",
+      "explanation": "The reply 'I live in a small town' directly answers the question 'Where do you live?' (D).",
+      "general_knowledge": "Questions with 'Where' ask about place or location.",
+      "formulas_rules_shortcuts": "Question-answer pair: 'I live in...' ← 'Where do you live?'.",
+      "textbook_reference": "Grade 8 English Textbook - Asking and Answering About Place"
+    },
+    {
+      "number": 46,
+      "section": "Part III: Speaking",
+      "prompt": "You: What do you think about children playing outside?\nFriend: __________, playing outside may expose children for an accident.",
+      "options": {
+        "A": "I disagree",
+        "B": "In my opinion",
+        "C": "You are wrong",
+        "D": "I like playing outside"
+      },
+      "correct_answer": "B",
+      "explanation": "'In my opinion' (B) is a polite way to state a personal view when asked 'What do you think...?'.",
+      "general_knowledge": "Polite opinion starters include 'In my opinion...', 'I think...', and 'From my point of view...'.",
+      "formulas_rules_shortcuts": "'What do you think...?' → 'In my opinion,...'.",
+      "textbook_reference": "Grade 8 English Textbook - Expressing Opinions"
+    },
+    {
+      "number": 47,
+      "section": "Part III: Speaking",
+      "prompt": "You: __________?\nFriend: I usually do sport and then have a breakfast.",
+      "options": {
+        "A": "What do you do every morning",
+        "B": "What do you think about sport",
+        "C": "When do you eat breakfast",
+        "D": "Where do you go in the morning"
+      },
+      "correct_answer": "A",
+      "explanation": "Describing morning routine activities ('do sport and then have a breakfast') matches 'What do you do every morning?' (A).",
+      "general_knowledge": "Routine questions in English often use 'What do you usually/every morning do?'.",
+      "formulas_rules_shortcuts": "Routine answer ('usually do... and then...') ← 'What do you do every morning?'.",
+      "textbook_reference": "Grade 8 English Textbook - Daily Routines"
+    },
+    {
+      "number": 48,
+      "section": "Part III: Speaking",
+      "prompt": "You: All students should study 24 hours a day to score good result.\nFriend: __________. They also need time to relax and have fun.",
+      "options": {
+        "A": "I agree",
+        "B": "I think so",
+        "C": "I understand",
+        "D": "I'm afraid, I disagree"
+      },
+      "correct_answer": "D",
+      "explanation": "Giving a counter-reason ('They also need time to relax...') shows polite disagreement: 'I'm afraid, I disagree' (D).",
+      "general_knowledge": "Polite disagreement often begins with 'I'm afraid, I disagree...' followed by a reason.",
+      "formulas_rules_shortcuts": "Contrasting view ('also need time to relax') → polite disagreement (D).",
+      "textbook_reference": "Grade 8 English Textbook - Agreeing and Disagreeing"
+    },
+    {
+      "number": 49,
+      "section": "Part III: Speaking",
+      "prompt": "You: I have stomachache. What should I do?\nFriend: __________ eat too much. Take rest and drink water.",
+      "options": {
+        "A": "You should not",
+        "B": "You should",
+        "C": "I agree to",
+        "D": "In my opinion"
+      },
+      "correct_answer": "A",
+      "explanation": "Giving advice against overeating when having a stomachache uses 'You should not' (A).",
+      "general_knowledge": "'Should' and 'should not' are standard forms for giving advice.",
+      "formulas_rules_shortcuts": "Advice against an action: 'You should not + base verb' ('You should not eat...').",
+      "textbook_reference": "Grade 8 English Textbook - Giving Advice"
+    },
+    {
+      "number": 50,
+      "section": "Part III: Speaking",
+      "prompt": "You: Do you like living in the city?\nFriend: __________, life in city is expensive.",
+      "options": {
+        "A": "Sure, I enjoy city life",
+        "B": "I am afraid I shouldn't be late",
+        "C": "I should not live in countryside",
+        "D": "I disagree, life in city is expensive"
+      },
+      "correct_answer": "D",
+      "explanation": "Pointing out high cost as a reason against city life aligns with 'I disagree, life in city is expensive' (D).",
+      "general_knowledge": "Comparing urban and rural life often considers cost of living, services, and pace of life.",
+      "formulas_rules_shortcuts": "Reason/disagreement match → D.",
+      "textbook_reference": "Grade 8 English Textbook - Expressing Opinions"
+    },
+    {
+      "number": 51,
+      "section": "Part III: Speaking",
+      "prompt": "You: I love playing football.\nFriend: I like playing football too.",
+      "options": {
+        "A": "I disagree",
+        "B": "In my opinion",
+        "C": "I prefer",
+        "D": "Similarly"
+      },
+      "correct_answer": "D",
+      "explanation": "To show a matching/similar liking ('too'), 'Similarly' (D) expresses agreement in kind.",
+      "general_knowledge": "Words like 'similarly' and 'likewise' show that a second statement matches the previous one.",
+      "formulas_rules_shortcuts": "Matching feeling ('too') → 'Similarly'.",
+      "textbook_reference": "Grade 8 English Textbook - Speaking / Linking Ideas"
+    },
+    {
+      "number": 52,
+      "section": "Part IV: Writing",
+      "prompt": "What is the correct order of these words to give a correct sentence?\ndog / fast / my / runs.",
+      "options": {
+        "A": "Dog my fast runs.",
+        "B": "My runs fast dog.",
+        "C": "Fast dog my runs.",
+        "D": "My dog runs fast."
+      },
+      "correct_answer": "D",
+      "explanation": "Standard English word order is Subject ('My dog') + Verb ('runs') + Adverb of manner ('fast'): 'My dog runs fast.' (D).",
+      "general_knowledge": "Possessive determiners ('my') come before the noun ('dog'), and adverbs of manner usually follow the verb.",
+      "formulas_rules_shortcuts": "Sentence order: Subject ('My dog') + Verb ('runs') + Adverb ('fast').",
+      "textbook_reference": "Grade 8 English Textbook - Word Order / Sentence Structure"
+    },
+    {
+      "number": 53,
+      "section": "Part IV: Writing",
+      "prompt": "What is the correct order of these words to give a correct sentence?\nenjoyed / I / the / game / football.",
+      "options": {
+        "A": "The game football I enjoyed.",
+        "B": "I enjoyed the football game.",
+        "C": "I the enjoyed football game.",
+        "D": "The football I enjoyed game"
+      },
+      "correct_answer": "B",
+      "explanation": "Subject ('I') + Verb ('enjoyed') + Object ('the football game') forms a grammatically correct sentence: 'I enjoyed the football game.' (B).",
+      "general_knowledge": "Noun modifiers ('football') precede the head noun ('game') in English.",
+      "formulas_rules_shortcuts": "SVO order: Subject ('I') + Verb ('enjoyed') + Object ('the football game').",
+      "textbook_reference": "Grade 8 English Textbook - Word Order / Sentence Structure"
+    },
+    {
+      "number": 54,
+      "section": "Part IV: Writing",
+      "prompt": "What is the correct order of the sentences below so as to give a paragraph?\n1. First, we swam in the lake and rode horse.\n2. We stayed at a beautiful resort called Wanchi last week.\n3. Then, we went to the local restaurants and ate Chechebsa.\n4. Generally, our trip was full of adventure and we had a lot of fun.",
+      "options": {
+        "A": "4, 3, 2, 1",
+        "B": "3, 4, 2, 1",
+        "C": "2, 1, 3, 4",
+        "D": "4, 2, 1, 3"
+      },
+      "correct_answer": "C",
+      "explanation": "Logical sequence: 2 introduces the trip to Wanchi resort, 1 gives the first activity ('First, ...'), 3 gives the next activity ('Then, ...'), and 4 provides the concluding summary ('Generally, ...'): 2, 1, 3, 4 (C).",
+      "general_knowledge": "Chronological and sequence transitions ('First...', 'Then...', 'Generally...') organize narrative paragraphs clearly.",
+      "formulas_rules_shortcuts": "Paragraph flow: Topic/setting (2) → First step (1) → Next step (3) → Concluding summary (4).",
+      "textbook_reference": "Grade 8 English Textbook - Paragraph Organization"
+    },
+    {
+      "number": 55,
+      "section": "Part IV: Writing",
+      "prompt": "What is the correct order of the sentences below to give a paragraph?\n1. I woke up early.\n2. Then, I brushed my teeth.\n3. Just after school, I completed homework and went for a game.\n4. After that I ate my breakfast and went to school.\n5. My today's activities looked like this.",
+      "options": {
+        "A": "1, 2, 3, 4, 5",
+        "B": "1, 3, 5, 4, 2",
+        "C": "2, 3, 5, 4, 1",
+        "D": "5, 1, 2, 4, 3"
+      },
+      "correct_answer": "D",
+      "explanation": "Chronological morning-to-afternoon order: 5 introduces today's activities, 1 waking up, 2 brushing teeth, 4 eating breakfast and going to school, 3 after school: 5, 1, 2, 4, 3 (D).",
+      "general_knowledge": "Time order helps readers follow daily routines naturally from morning to evening.",
+      "formulas_rules_shortcuts": "Chronological order: Intro (5) → Wake up (1) → Brush (2) → Breakfast/School (4) → After school (3).",
+      "textbook_reference": "Grade 8 English Textbook - Paragraph Organization"
+    },
+    {
+      "number": 56,
+      "section": "Part IV: Writing",
+      "scan_note": "Partially cut off/truncated in the scanned source image; reconstructed in standard Grade 8 writing/punctuation format.",
+      "prompt": "In which sentence is the comma used correctly to separate items in a list?",
+      "options": {
+        "A": "We bought pens, pencils, and notebooks.",
+        "B": "We bought, pens pencils and notebooks.",
+        "C": "We, bought pens pencils, and notebooks.",
+        "D": "We bought pens pencils and, notebooks."
+      },
+      "correct_answer": "A",
+      "explanation": "Commas separate items in a series ('pens, pencils, and notebooks') without splitting verb and object unnecessarily.",
+      "general_knowledge": "Commas help clarify lists of three or more items in writing.",
+      "formulas_rules_shortcuts": "List punctuation: item 1, item 2, and item 3.",
+      "textbook_reference": "Grade 8 English Textbook - Punctuation (Comma)"
+    },
+    {
+      "number": 57,
+      "section": "Part IV: Writing",
+      "scan_note": "Partially cut off/truncated in the scanned source image; reconstructed in standard Grade 8 capitalization format.",
+      "prompt": "Which sentence has correct capitalization?",
+      "options": {
+        "A": "chaltu lives in adama.",
+        "B": "Chaltu lives in adama.",
+        "C": "Chaltu lives in Adama.",
+        "D": "chaltu lives in Adama."
+      },
+      "correct_answer": "C",
+      "explanation": "Proper nouns ('Chaltu', 'Adama') and the first word of a sentence are capitalized.",
+      "general_knowledge": "Names of people, cities, countries, days, and months begin with capital letters.",
+      "formulas_rules_shortcuts": "Capitalization rule: First word + Proper nouns ('Chaltu', 'Adama').",
+      "textbook_reference": "Grade 8 English Textbook - Capitalization"
+    },
+    {
+      "number": 58,
+      "section": "Part IV: Writing",
+      "scan_note": "Partially cut off/truncated in the scanned source image; reconstructed in standard Grade 8 punctuation format.",
+      "prompt": "Which sentence ends with the correct punctuation mark?",
+      "options": {
+        "A": "Where are you going.",
+        "B": "Where are you going?",
+        "C": "Where are you going!",
+        "D": "Where are you going,"
+      },
+      "correct_answer": "B",
+      "explanation": "Direct questions ('Where are you going?') end with a question mark ('?').",
+      "general_knowledge": "Statements end with a period (.), direct questions with a question mark (?), and strong exclamations with an exclamation mark (!).",
+      "formulas_rules_shortcuts": "Direct question → question mark ('?').",
+      "textbook_reference": "Grade 8 English Textbook - End Punctuation"
+    },
+    {
+      "number": 59,
+      "section": "Part IV: Writing",
+      "prompt": "In which sentence is comma used correctly?",
+      "options": {
+        "A": "My friend, Dechasa, teachs English.",
+        "B": "My friend, Dechasa teachs, English.",
+        "C": "My friend, Dechasa teachs English.",
+        "D": "My friend Dechasa, teachs, English."
+      },
+      "correct_answer": "A",
+      "explanation": "An appositive ('Dechasa') renaming 'My friend' in the middle of a sentence is enclosed by commas on both sides: 'My friend, Dechasa, ...' (A). (Note: 'teachs' appears in the exam prompt as a typo for 'teaches'.)",
+      "general_knowledge": "Non-essential appositives in the middle of a sentence take commas before and after them.",
+      "formulas_rules_shortcuts": "Mid-sentence appositive rule: Subject, appositive, verb + object.",
+      "textbook_reference": "Grade 8 English Textbook - Punctuation (Appositives & Commas)"
+    },
+    {
+      "number": 60,
+      "section": "Part IV: Writing",
+      "scan_note": "Partially cut off/truncated in the scanned source image; reconstructed in standard Grade 8 topic sentence format.",
+      "prompt": "Which sentence is the best topic sentence for a paragraph about planting trees?",
+      "options": {
+        "A": "Planting trees protects the environment and provides many benefits.",
+        "B": "My brother has a red bicycle.",
+        "C": "We ate injera for lunch yesterday.",
+        "D": "The market is far from our house."
+      },
+      "correct_answer": "A",
+      "explanation": "A good topic sentence introduces the main idea of the paragraph clearly; 'Planting trees protects the environment...' (A) directly states the focus.",
+      "general_knowledge": "Every well-structured paragraph has a clear topic sentence supported by relevant details.",
+      "formulas_rules_shortcuts": "Topic sentence test: Must state the central theme of the paragraph.",
+      "textbook_reference": "Grade 8 English Textbook - Topic Sentences"
+    }
+  ]
+}
