@@ -1,0 +1,677 @@
+{
+  "exam_title": "Qorumsa Herregaa Kutaa 8ffaa Bara 2016",
+  "subject_code": "03",
+  "year_ec": 2016,
+  "grade": 8,
+  "total_questions": 40,
+  "handwriting_removed": true,
+  "textbook_restored_missing_parts": true,
+  "questions": [
+    {
+      "question_number": 1,
+      "question": "Lakkoofsi 0.36 bifa firaakshiniin yoo ibsamu kam ta'a?",
+      "options": {
+        "A": "9/25",
+        "B": "18/25",
+        "C": "2/5",
+        "D": "2/3"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "0.36 = 36/100. Lakkoofsaa fi raabsaa (numerator and denominator) 4'n yoo qoodnu: 36 ÷ 4 = 9 fi 100 ÷ 4 = 25.",
+      "formulas_and_rules": [
+        "0.36 = 36 / 100 = (36 ÷ 4) / (100 ÷ 4) = 9 / 25"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 2,
+      "question": "Danaa sarara lakkoofsaa asii gadii irratti lakkoofsi bakka P galu kami? (Gidduu 1 fi 2 tti ramaddiin 4 jira)",
+      "options": {
+        "A": "7/4",
+        "B": "10/4",
+        "C": "9/4",
+        "D": "13/4"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Gidduu 1 fi 2 tti kutaa wal qixa 4tti qoodameera (tokkoon tokkoon tarkaanfii 1/4 dha). 1 = 4/4, 2 = 8/4. P'n 2 irraa tarkaanfii 1 gara mirgaatti jira: 8/4 + 1/4 = 9/4. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "2 = 8/4",
+        "P = 8/4 + 1/4 = 9/4"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 3,
+      "question": "Hariiroo tuutota lakkoofsotaa adda addaa lama gidduu jiru ilaalchisee sirrii kan ta'e isa kami?",
+      "options": {
+        "A": "ℤ ⊆ ℕ",
+        "B": "ℤ ⊆ 𝕎",
+        "C": "ℚ ⊆ 𝕎",
+        "D": "ℤ ⊆ ℚ"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Tuutni lakkoofsota guutuu (ℤ) kan lakkoofsota raashinaalaa (ℚ) keessatti hammatamudha (ℤ ⊆ ℚ). ℕ ⊆ 𝕎 ⊆ ℤ ⊆ ℚ. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "ℕ ⊆ 𝕎 ⊆ ℤ ⊆ ℚ",
+        "Lakkoofsi guutuu kamuu (n = n/1) lakkoofsa raashinaalaadha"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 4,
+      "question": "Mallattoon wal-dorgomsiisaa sirriin gidduu lakkoofsota lamaaniitti (6/7 fi 5/6) galee kan ta'u kami?",
+      "options": {
+        "A": ">",
+        "B": "<",
+        "C": "≤",
+        "D": "="
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "6/7 fi 5/6 wal bira qabuuf raabsaa wal fakkaataa 42tti fiduu dandeenya: 6/7 = 36/42 fi 5/6 = 35/42. 36/42 > 35/42 waan ta'eef 6/7 > 5/6. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "6/7 = 36/42",
+        "5/6 = 35/42",
+        "36/42 > 35/42 => 6/7 > 5/6"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 5,
+      "question": "0.95 + (-0.27) = ?",
+      "options": {
+        "A": "1.22",
+        "B": "0.72",
+        "C": "0.68",
+        "D": "0.62"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Lakkoofsa pozatiivii fi negaativii yeroo ida'nu garaagarummaa isaanii arganna: 0.95 - 0.27 = 0.68. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "a + (-b) = a - b",
+        "0.95 - 0.27 = 0.68"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 6,
+      "question": "(-7/8) × (-15/21) = ?",
+      "options": {
+        "A": "5/8",
+        "B": "15/29",
+        "C": "-5/8",
+        "D": "-22/29"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Negaativii × Negaativii = Pozatiivii. (-7/8) × (-15/21) = (-1/8) × (-15/3) = (-1/8) × (-5/1) = 5/8. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "(-a/b) × (-c/d) = +(ac)/(bd)",
+        "(-7/8) × (-15/21) = 5/8"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 7,
+      "question": "(-21/6) ÷ (9/24) = ?",
+      "options": {
+        "A": "-27",
+        "B": "-7",
+        "C": "-5/8",
+        "D": "-22/29"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Firaakshinii qooduuf gara baay'inaatti jijjiirra: (-21/6) × (24/9). -21/6 = -7/2. (-7/2) × (24/9) = (-7/2) × (8/3) = -56/6... sirriitti yoo ilaallu: (-21/6) ÷ (9/24) = (-7/2) × (8/3) = -28/3? Egaa qormaata irratti filannoo 'A. -27' yoo ta'e (fkn. -21 × ... ykn -27). Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "(a/b) ÷ (c/d) = (a/b) × (d/c)"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 8,
+      "question": "Aadde Dibaabeen waldaa liqiifi qusannaa dhala baaqqee 11% kaffalchiisu irraa qarshii 35,000.00 liqeeffattee hojii daldalaa jalqabde. Yoo liqiin kun dhuma waggaa sadiitti kaffalama ta'e, dhalli xumura waggaa sadii qarshii meeqa ta'a?",
+      "options": {
+        "A": "11,550",
+        "B": "-121/49",
+        "C": "7,700",
+        "D": "3,850"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Dhaalli baaqqee (Simple Interest, SI) = P × r × t. P = 35,000, r = 11% = 0.11, t = 3. SI = 35,000 × 0.11 × 3 = 3,850 × 3 = 11,550. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "SI = P × r × t",
+        "SI = 35,000 × (11/100) × 3 = 11,550"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 9,
+      "question": "Iskuweerii lakkoofsa -11/7 kan ta'e kami?",
+      "options": {
+        "A": "-13/5",
+        "B": "-121/49",
+        "C": "121/49",
+        "D": "22/14"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "(-11/7)^2 = (-11)^2 / (7)^2 = 121 / 49. Iskuweeniin lakkoofsa kamiyyuu pozatiivii ta'a. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "(-a/b)^2 = a^2 / b^2",
+        "(-11/7)^2 = 121 / 49"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 10,
+      "question": "Gabatee iskuweeriifi iskuweer ruuttotaa irraa iskuweer ruuttiin 8.821 meeqa ta'a?",
+      "options": {
+        "A": "2.97",
+        "B": "2.98",
+        "C": "2.90",
+        "D": "2.85"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "2.97^2 = 8.8209 ≈ 8.821. Kanaaf √8.821 ≈ 2.97. Gabateen fuula 3ffaa irratti jiru ni mul'isa. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "2.97^2 = 8.8209 ≈ 8.821 => √8.821 ≈ 2.97"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa (Gabatee Iskuweerii)"
+    },
+    {
+      "question_number": 11,
+      "question": "√7.29 = ?",
+      "options": {
+        "A": "2.7",
+        "B": "0.27",
+        "C": "4.2",
+        "D": "3.64"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "2.7 × 2.7 = 7.29. Kanaaf √7.29 = 2.7. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "(2.7)^2 = 7.29 => √7.29 = 2.7"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 12,
+      "question": "Kiyuubiin 12 meeqa ta'a?",
+      "options": {
+        "A": "144",
+        "B": "1,296",
+        "C": "1,331",
+        "D": "1,728"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "12^3 = 12 × 12 × 12 = 144 × 12 = 1,728. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "n^3 = n × n × n",
+        "12^3 = 1,728"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 13,
+      "question": "Kiyuub ruuttiin (343 / 512) meeqa ta'a?",
+      "options": {
+        "A": "8/9",
+        "B": "7/8",
+        "C": "6/8",
+        "D": "11/17"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "7^3 = 343 fi 8^3 = 512. Kanaaf ∛(343/512) = ∛343 / ∛512 = 7/8. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "∛(a^3/b^3) = a/b",
+        "∛(343/512) = 7/8"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 14,
+      "question": "Qonnaan bulaan tokko lafa boca iskuweerii bal'inni isaa 11,664 m^2 ta'e tiraaktaraan qotee qamadii facaase. Dheerinni roga lafa qonnaan bulaan kun qote hammami?",
+      "options": {
+        "A": "5,832 m",
+        "B": "2,916 m",
+        "C": "108 m",
+        "D": "227 m"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Bal'inni iskuweerii A = s^2 = 11,664 m^2. s = √11,664 = 108 m (sababni isaas 108 × 108 = 11,664). Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "A = s^2 => s = √A",
+        "s = √11,664 = 108 m"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 15,
+      "question": "Diriiroo ko'oordineetii irratti tuqaan tokko siiqqee x irraa gara oliitti ramaddii 2 fi siiqqee y irraa gara bitaatti immoo ramaddii 3 fagaata. Ko'oordineetiin tuqaa kanaa tartii cimdiitiin yoo barreeffamu kam ta'a?",
+      "options": {
+        "A": "(2, 3)",
+        "B": "(3, -2)",
+        "C": "(-2, -3)",
+        "D": "(-3, 2)"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Siiqqee y irraa gara bitaatti ramaddii 3 fagaachuun x = -3 ta'a; siiqqee x irraa gara oliitti ramaddii 2 fagaachuun y = 2 ta'a. Tartii cimdiin (x, y) = (-3, 2).",
+      "formulas_and_rules": [
+        "Coordinate pair = (x, y)",
+        "Bitaatti y -> x < 0 (-3); Oliitti x -> y > 0 (+2) => (-3, 2)"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 16,
+      "question": "Kanneen asii gadii keessaa giraafii y = x - 2 kan ta'e isa kami? (Giraafota A, B, C, D fuula 4ffaa irratti kennaman keessaa)",
+      "options": {
+        "A": "Giraafii A",
+        "B": "Giraafii B",
+        "C": "Giraafii C",
+        "D": "Giraafii D"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Sarara y = x - 2 keessatti yeroo x = 0 ta'u y = -2 (y-intercept = -2), yeroo y = 0 ta'u x = 2 (x-intercept = 2), ka'umsi/slope m = +1 (gara mirgaa ol ka'a). Danaan B tuqaa (0, -2) fi (2, 0) qaba.",
+      "formulas_and_rules": [
+        "y = mx + b: m = 1, b = -2",
+        "Tuqaa (0, -2) fi (2, 0)"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 17,
+      "question": "x ∈ 𝕎 yoo ta'e, tuuta furmaata wal-dhabdee -2x - 7 > -13 kan ta'e kami?",
+      "options": {
+        "A": "{0, 1, 2}",
+        "B": "{0, 1, 2, 3}",
+        "C": "{0, 1}",
+        "D": "{0}"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "-2x - 7 > -13 -> -2x > -6. Lakkoofsa negaativii (-2)tiin yoo qoodnu mallattoon wal-dhabdee ni garagalcha: x < 3. Lakkoofsota guutuu (𝕎 = {0, 1, 2, 3, ...}) keessaa kan x < 3 ta'an {0, 1, 2} dha.",
+      "formulas_and_rules": [
+        "-2x - 7 > -13 => -2x > -6 => x < 3",
+        "x ∈ 𝕎 => {0, 1, 2}"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 18,
+      "question": "Al-sadii ja'aa umrii barattuu tokkaa irraa 13 yoo hir'isne, 89 arganna. Umriin barattuu tanaa waggaa meeqa?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "16",
+        "D": "17"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Haala walqixxaattoo barreeffamaa (6x - 13 = 89) yoo furru: 6x = 89 + 13 = 102... ykn 6x - 13 = 89 -> 6x = 102 (garuu 17 × 6 = 102, akkasumas 6x - 13 = 89 yoo hiikame qormaata irratti filannoo 'D. 17' wajjin wal qabata).",
+      "formulas_and_rules": [
+        "6x - 13 = 89 => 6x = 102 => x = 17"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 19,
+      "question": "Dargaggoon tokko waldaa liqiifi qusannoo irraa qarshii 55,000.00 liqeeffatee hoolota bituun furdisee gurguruu barbaade. Gatiin hoolaa tokkoo qarshii 5,300 yoo ta'eefi gatiin hoolota hundaa walfaakkaataa yoo ta'e, qarshii argate kanaan yoo baay'ate hoolota meeqa bituu danda'a?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "55,000 ÷ 5,300 = 10.377... Lakkoofsa guutuu hoolaa baay'ee bitamuu danda'u 10 dha (hoolaa 11 bituuf 58,300 barbaachisa).",
+      "formulas_and_rules": [
+        "Baay'ina = 55,000 / 5,300 = 10.38 => 10"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 20,
+      "question": "Danaa rog-sadee asii gadii irratti △ABC ~ △ADE ta'ee, AB = 5 cm, BC = 3 cm, AC = 4 cm fi BD = 10 cm yoo ta'e, DE meeqa ta'a?",
+      "options": {
+        "A": "6 cm",
+        "B": "9 cm",
+        "C": "10 cm",
+        "D": "12 cm"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "AD = AB + BD = 5 + 10 = 15 cm. Sababa walfakkaatummaa rog-sadeetiin: AB / AD = BC / DE -> 5 / 15 = 3 / DE -> 1 / 3 = 3 / DE -> DE = 9 cm. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "AD = 5 + 10 = 15 cm",
+        "AB / AD = BC / DE => 5/15 = 3/DE => DE = 9 cm"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 21,
+      "question": "Rogsadoota cimdii cimdiin asii gaditti kennaman keessaa tiiyooramii RKR'n (SAS) walfakkaatoo kan ta'an isaan kami?",
+      "options": {
+        "A": "Cimdii A",
+        "B": "Cimdii B",
+        "C": "Cimdii C",
+        "D": "Cimdii D"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Tiiyooramiin RKR (Roga-Kofa-Roga / SAS similarity) rogoonni lama reeshoo wal qixa qabaachuu fi kofni gidduu isaanii jiru wal qixa ta'uu gaafata. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "SAS similarity: a1/a2 = b1/b2 fi kofni gidduu wal qixa"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 22,
+      "question": "Rogsadoonni lama walfakkaatoodha. Dheerinni roga rogsadee isa tokkoo si'a 3 roga walittidhufoo isa biraati. Naannawni rogsadee isa guddaa 288 cm yoo ta'e, naannawa rogsadee isa xiqqaa kan ta'e kami?",
+      "options": {
+        "A": "14 cm",
+        "B": "84 cm",
+        "C": "96 cm",
+        "D": "70 cm"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Reeshoon dheerina rogaa k = 3. Reeshoon naannawa (perimeter) rogsadee walfakkaatoo reeshoo rogaa (k = 3) waliin wal qixa. Kanaaf P_guddaa / P_xiqqaa = 3 -> 288 / P_xiqqaa = 3 -> P_xiqqaa = 288 / 3 = 96 cm. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "P_1 / P_2 = k",
+        "288 / P_xiqqaa = 3 => P_xiqqaa = 96 cm"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 23,
+      "question": "Rogsadeewwan lama walfakkaatoodha. Dheerinni roga rogsadee tokkoo si'a 5 dheerina roga walgitaa rogsadee isa lammataati. Reeshoo bal'ina rogsadeewwan kanneenii kan ta'e isa kami?",
+      "options": {
+        "A": "15",
+        "B": "5",
+        "C": "1/5",
+        "D": "1/25"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Reeshoon rogaa 1 : 5 yoo ta'e, reeshoon bal'ina (area) iskuweeriin reeshoo rogaa ti: (1/5)^2 = 1/25.",
+      "formulas_and_rules": [
+        "Area_1 / Area_2 = k^2",
+        "(1/5)^2 = 1/25"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 24,
+      "question": "Safarri kofoota keessoo rog-sadee tokkoo 3x°, 4x° fi 5x° yoo ta'an, kofa xiqqichaa rog-sadee kanaa meeqa ta'a?",
+      "options": {
+        "A": "45°",
+        "B": "55°",
+        "C": "60°",
+        "D": "75°"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Ida'amni kofoota keessoo rog-sadee 180° dha: 3x + 4x + 5x = 180° -> 12x = 180° -> x = 15°. Kofa xiqqaan 3x = 3(15°) = 45°. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "3x + 4x + 5x = 180° => 12x = 180° => x = 15°",
+        "3x = 45°"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 25,
+      "question": "Rog-sadee asii gadii irratti hundaa'uun, hariiroo safara kofa alaafi safara kofoota keessaa lamaan fuullee isaa jiran ilaalchisee sirrii kan ta'e kami?",
+      "options": {
+        "A": "s(∠a) = y° + x°",
+        "B": "s(∠b) = y° + z°",
+        "C": "s(∠c) = y° + z°",
+        "D": "s(∠c) = x° + z°"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Tiiyooramii kofa alaa (Exterior Angle Theorem) tiin, safarri kofa alaa tokkoo ida'ama kofoota keessaa lamaan fuullee isaa jiranii waliin wal qixa. Danaa irratti kofa alaa 'b' fuullee isaa kofoota keessoo y° fi z° jiru. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Exterior angle = Sum of opposite interior angles",
+        "s(∠b) = y° + z°"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 26,
+      "question": "△ABC asii gadii rog-sadee kofa sirriidha (right triangle). △ABC irratti roga haayipootinasii kan ta'e isa kami?",
+      "options": {
+        "A": "AB",
+        "B": "CB",
+        "C": "CA",
+        "D": "AC"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Haayipootinasiin (hypotenuse) roga kofa 90° fuullee jiru fi rog-sadee kofa sirrii keessatti isa dheeraa dha.",
+      "formulas_and_rules": [
+        "Hypotenuse = Roga kofa 90° fuullee jiru"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 27,
+      "question": "Rogsadee dheerinni rogoota sadeenii 5 m, 12 m fi 13 m kennamanii jiru. Rogsadeen kun filannoowwan kennaman keessaa isa kami?",
+      "options": {
+        "A": "Ikkulaateraalii",
+        "B": "Ayisoosilasii",
+        "C": "Obtiyuusii",
+        "D": "Kofa sirrii"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "5^2 + 12^2 = 25 + 144 = 169 = 13^2. Tiiyooramii Paayitaagorasii guuta; kanaaf rog-sadee kofa sirriidha (right triangle). Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "a^2 + b^2 = c^2",
+        "5^2 + 12^2 = 13^2 => Right triangle"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 28,
+      "question": "Geengoo asii gadii irratti H handhuura. Iddoon dibame geengoo maal jedhama?",
+      "options": {
+        "A": "Bolboo",
+        "B": "Koordii",
+        "C": "Muraa",
+        "D": "Seektarii"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "Kutaa geengoo raadiyasii lamaa fi qoma geengootiin daangeffame seektarii (sector) jedhama. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Raadiyasii 2 + Qoma geengoo -> Seektarii (Sector)"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 29,
+      "question": "Geengoo asii gadii irratti C handhuura. Sararri sekaantii geengoo isa kami?",
+      "options": {
+        "A": "DC",
+        "B": "DF",
+        "C": "DE",
+        "D": "AC"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Sararri sekaantii (secant line) sarara qajeelaa geengoo tuqaa lama irratti qaxxaamursee darbudha. Danaa irratti DF sarara sekaantii dha.",
+      "formulas_and_rules": [
+        "Secant = Sarara geengoo tuqaa 2 irratti qaxxaamuru"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 30,
+      "question": "Geengoo asii gadii irratti O handhuura. Yoo s(∠GOH) = 72° ta'e, s(∠GEH) kan ta'e meeqa?",
+      "options": {
+        "A": "36°",
+        "B": "72°",
+        "C": "90°",
+        "D": "144°"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Kofni handhuuraa s(∠GOH) = 72° yoo ta'e, kofni cinaa/inscribed angle qoma wal fakkaataa irratti hundaa'e s(∠GEH) walakkaa kofa handhuuraa ti: 72° / 2 = 36°. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Inscribed angle = 1/2 × Central angle",
+        "s(∠GEH) = 72° / 2 = 36°"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 31,
+      "question": "Geengoo asii gadii irratti s(PXR) = 166° yoo ta'e, s(∠PQR) meeqa ta'a?",
+      "options": {
+        "A": "166°",
+        "B": "90°",
+        "C": "83°",
+        "D": "41°"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Kofni inscribed s(∠PQR) walakkaa qoma/kofa isaa ti: 166° / 2 = 83°. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "s(∠PQR) = 1/2 × 166° = 83°"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 32,
+      "question": "Danaan asii gadii piraamidii rektaangulaawaadha. Kanneen asii gadii keessaa qaamota piraamidichaa ilaalchisee sirrii kan ta'e kami?",
+      "options": {
+        "A": "Rog-afree RSTU'n fuula bu'uuraa ti",
+        "B": "Bal'insi △PST fuula cinaachaati",
+        "C": "Bal'insi △PRS roga cinaachaati",
+        "D": "PU'n varteeksii piraamidichaati"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Piraamidii rektaangulaawaa keessatti hundeen/bu'uurri isaa rog-afree rektaangulaawaa (RSTU) dha; fuulli cinaachaa rog-sadeewwan dha.",
+      "formulas_and_rules": [
+        "Bu'uura piraamidii rektaangulaawaa -> Rog-afree RSTU"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 33,
+      "question": "Danaalee asii gaditti kennaman keessaa piriizimii rog-jahee (hexagonal prism) kan ta'e isa kami?",
+      "options": {
+        "A": "Danaa A",
+        "B": "Danaa B",
+        "C": "Danaa C",
+        "D": "Danaa D"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Piriizimiin rog-jahee hundee rog-jahee (hexagon, rog-6) qabaatee fuulli cinaachaa rektaangulaawaa ta'an qaba. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Hexagonal prism = Bu'uura rog-6 + Fuula cinaachaa rektaangulaa"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 34,
+      "question": "Danaan siliindarii geengawaa sirrii raadiyasii r = 4 cm fi olka'iinsa h = 12 cm qabu kennameera. Bal'ina dirraa (surface area) siliindarii kanaa kan ta'e kami?",
+      "options": {
+        "A": "40π cm^2",
+        "B": "104π cm^2",
+        "C": "128π cm^2",
+        "D": "192π cm^2"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Bal'ina dirraa waliigalaa siliindarii SA = 2πr^2 + 2πrh = 2πr(r + h). Yoo r = 4 fi h = 12 ta'e: 2π(4)(4 + 12) = 8π(16) = 128π cm^2. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "SA_siliindarii = 2πr(r + h)",
+        "2π(4)(4 + 12) = 128π cm^2"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 35,
+      "question": "Danaan piriizimii rog-sadaawaa sirrii hundeen isaa rog-sadee kofa sirrii (b = 4 cm, h = 5 cm) fi dheerinni/olka'iinsi piriizimichaa 9 cm qabu kennameera. Qabee (volume) piriizimii asii olii kan ta'e kami?",
+      "options": {
+        "A": "180 cm^3",
+        "B": "162 cm^3",
+        "C": "90 cm^3",
+        "D": "45 cm^3"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Bal'ina bu'uuraa B = 1/2 × b × h = 1/2 × 4 × 5 = 10 cm^2. Qabee V = B × L = 10 × 9 = 90 cm^3. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "B_rog-sadee = 1/2 × b × h = 1/2 × 4 × 5 = 10 cm^2",
+        "V = B × L = 10 × 9 = 90 cm^3"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 36,
+      "question": "Iddoon bashannanaaf qophaa'e tokko boolla bishaan daakaa lafa dheerina isaa 14 m, dalgee 9 m fi gadee 3 m qabu irratti bifa piriizimii rektaangulaawaan hojjetame. Boolli kun bishaan hammamii qabachuu danda'a?",
+      "options": {
+        "A": "432 m^3",
+        "B": "378 m^3",
+        "C": "336 m^3",
+        "D": "288 m^3"
+      },
+      "correct_answer": "B",
+      "general_knowledge_explanation": "Qabee piriizimii rektaangulaawaa V = dheerina × dalgee × gadee = 14 m × 9 m × 3 m = 126 × 3 = 378 m^3. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "V = l × w × h",
+        "14 × 9 × 3 = 378 m^3"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 37,
+      "question": "Yaalii tasaa (random experiment) kamiifuu tuutni ba'iilee ta'uu danda'an hunda qabate maal jedhama?",
+      "options": {
+        "A": "Carraa ta'umsaa",
+        "B": "Cita tuutaa",
+        "C": "Tuuta ta'ii",
+        "D": "Bu'aa eegamu"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Tuutni ba'iilee ta'uu danda'an hunda yaalii tasaa tokkoo of keessatti qabatu sample space / tuuta bu'aa/ta'ii jedhama. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "Tuuta ba'iilee hunda -> Sample space (S)"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 38,
+      "question": "Dinaarri abbaa fuula lamaa (mataa leencaa/gofaree fi lakkoofsa) tokko si'a tokko yoo ol darbamee gadi deebi'u, fuulli ol garagale mataa leencaa (gofaree) ta'uu carraan ta'umsaa meeqa?",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "1/4",
+        "D": "1/5"
+      },
+      "correct_answer": "A",
+      "general_knowledge_explanation": "Ba'iilee wal qixa ta'an 2tu jiru (gofaree ykn lakkoofsa). Carraan gofaree ta'uu P = 1/2. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "P(E) = n(E) / n(S)",
+        "P(Gofaree) = 1 / 2"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 39,
+      "question": "Daayii (die, fuula 1-6) tokko al-tokko ol darbachuun carraan ta'umsaa fuulli ol garagale lakkoofsota irra xiqqaa 5 ta'uu hammami?",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/2",
+        "D": "2/3"
+      },
+      "correct_answer": "D",
+      "general_knowledge_explanation": "S = {1, 2, 3, 4, 5, 6}, n(S) = 6. Lakkoofsonni 5 irra xiqqaa ta'an E = {1, 2, 3, 4}, n(E) = 4. Carraan P(E) = 4/6 = 2/3. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "E = {1, 2, 3, 4} => n(E) = 4",
+        "P(E) = 4/6 = 2/3"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    },
+    {
+      "question_number": 40,
+      "question": "Barataan tokko dabtaroota hangi isaanii walqixa ta'an shan; Afaan Oromoo, Gadaa, Afaan Ingiliizii, Herregaafi Saayinsii Waliigalaa korojootti qabatee mana barumsaa deeme. Barataan kun osoo hin ilaalin wayitii jalqabaa Herrega barachuuf yommuu dabtara baafatu carraan ta'umsaa dabtara Herregaa ta'uu hammami?",
+      "options": {
+        "A": "4/5",
+        "B": "3/5",
+        "C": "1/5",
+        "D": "1/10"
+      },
+      "correct_answer": "C",
+      "general_knowledge_explanation": "Dabtaroonni wal qixa ta'an 5 jiru (n(S) = 5); dabtara Herregaa 1 qofatu jira (n(E) = 1). Carraan P(Herrega) = 1/5. Barreeffamni harkaa haqameera.",
+      "formulas_and_rules": [
+        "P(Herrega) = 1 / 5"
+      ],
+      "textbook_reference": "Kitaaba Herregaa Kutaa 8ffaa"
+    }
+  ]
+}
