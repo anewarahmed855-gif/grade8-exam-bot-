@@ -1,0 +1,729 @@
+{
+  "barnoota": "Barnoota Lammummaa",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 60,
+  "yaada_sirreeffamaa": "Barreeffamoonni harkaa (qubeewwan namootaan sararaman/filataman) haqamaniiru; iddoo barreeffamni hin mul'anne yookaan harkaan tuqame kitaabolee barnootaa kutaa 8ffaa BBO irratti hundaa'uun guutamee sirreeffameera.",
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Kanneen armaan gadii keessaa amala gaarummaa kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Xawalwaallummaa",
+        "B": "Ofittummaa",
+        "C": "Garalaafummaa",
+        "D": "Ejjennoo dhabuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Garalaafummaan namaaf yaaduu, miira namaa hubachuu fi rakkina namaa irratti gaddanii gargaaruu waan ta'eef amala gaarummaa agarsiisa."
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Gaarummaa ilaalchisee adda kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Namoota fakkeenya gaarii qaban irraa kan baratamuudha",
+        "B": "Muuxannoo jireenyaan gabbachuu kan danda'uudha",
+        "C": "Namaaf waan gaarii yaaduufi hojjachuu jechuudha",
+        "D": "Uumaamaan kan nuuf kennamuudha"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gaarummaan amala baramaa fi muuxannoo, leenjii akkasumas fakkeenya namootaatiin gabbachuu danda'uudha malee uumamaan namaaf kennamu miti."
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Kanneen armaan gadii keessaa amaloota dhala namaa gaariifi badaa ta'an adda baasee kan qorátu isa kami?",
+      "filannoowwan": {
+        "A": "Naamusa",
+        "B": "Safuu",
+        "C": "Lammummaa",
+        "D": "Aadaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Naamusi (ethics) gochaa fi amala dhala namaa keessaa isa sirrii fi dogoggoraa, gaarii fi badaa adda baasee xiinxaluu fi qoruudha."
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Qajeeltoowwan gaarummaa armaan gadii keessaa humnan, qabeenyafi yeroo ofii aarsaa gochuun hawaasaafi biyya ofii tajaajiluu kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Sirrummaa",
+        "B": "Arjummaa",
+        "C": "Naamusa Qabaachuu",
+        "D": "Bilchina Qabaachuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Arjummaan ofittummaa irraa fagaachuun humna, yeroo, beekumsaa fi qabeenya ofii hawaasaafi namoota biroof kennuu fi tajaajiluu agarsiisa."
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "Sirna hojiirraa oolmaa heera biyya tokkoo kan ibsu maal jedhama?",
+      "filannoowwan": {
+        "A": "Heera",
+        "B": "Heerummaa",
+        "C": "Qaajeeltoowwan",
+        "D": "Tumaatilee"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Heerummaan (constitutionalism) tumaaleen heeraa hundi hojiirra ooluu isaanii, mootummaan heeraan daangeffamuu fi kabajamuu heeraati."
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Qajeeltoowwan gaarummaa armaan gadii keessaa adeemsa rakkisaa, ulfaataafi walxaxaa ta'e keessa kutannoon darbuufi moo'achuu kan jbsu isa kami?",
+      "filannoowwan": {
+        "A": "Amanamummaa",
+        "B": "Garalaafummaa",
+        "C": "Cichoomina",
+        "D": "Arjummaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Cichoominni (perseverance/resilience) qormaataa fi rakkoo jireenyaa keessatti abdii kutachuu dhabuun kaayyoo ofii galmaan ga'uuf cichanii hojjechuudha."
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "Qajeeltoowwan gaarummaa ilaalchisee yaadni dogoggora ta'e kami?",
+      "filannoowwan": {
+        "A": "Ittigaafatamummaafi hirmaannaa lammiilee laaffisa",
+        "B": "Kaayyoo jireenyaa sirrii ta'e hordofuuf gargaara",
+        "C": "Waan gaariifi badaa adda baasuuf gargaara",
+        "D": "Waliin jireenya hawaasummaa dagaagsa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gaarummaa fi qajeeltoowwan isaa lammiileen itti gaafatamummaa akka fudhatan, hawaasa keessatti hirmaatanii fi walitti dhufeenyi gaariin akka jiraatu gargaaru malee hinlaaffisan."
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Kanneen armaan gadii keessaa gahee gaarummaan jireenya guyyúu keessatti qabu kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Feedhii dhunfaaf dursa keennuu",
+        "B": "Yeroo hunda hiriyoota ofii waliin taphaan dabarsuu",
+        "C": "Manneen barnootaa keessatti hirmaannaa taasisuu",
+        "D": "Hawaasaa keessatti gahee isaan irraa eegamurraa ofqusachuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Manneen barnootaa keessatti hojiiwwan tola ooltummaa, gargaarsaa fi hawaasummaa irratti hirmaachuun gaarummaa hojiin agarsiisuudha."
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Aangoon qaamolee bulchiinsa mootummaa gara gadii jiraniif kan qoodamu yookaan harka mootummaa giddugaleessaan kan to'atamu ta'uu kan agarsiisu isa kami?",
+      "filannoowwan": {
+        "A": "Caaseffama mootummaa",
+        "B": "Sirna bulchiinsa mootummaa",
+        "C": "Sirna Dimokiraatawaa",
+        "D": "Mootummaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Caaseffamni mootummaa (state structure) aangoon mootummaa giddugaleessaa fi qaamolee bulchiinsa gadii jiran gidduutti akkamitti akka qoodamu yookaan walitti qabamu ibsa."
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "Caaseffamoota mootummaa armaan gadii keessaa aangoon guutummaan guututti mootummaa giddugaleessaatiin kan too'atamu isa kami?",
+      "filannoowwan": {
+        "A": "Caaseffama mootummaa federaalawaa",
+        "B": "Caaseffama mootummaa tokkummaawaa",
+        "C": "Caaseffama mootummaa konfederaalawaa",
+        "D": "Caaseffama mootummaa walmakaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Caaseffama mootummaa tokkummaawaa (unitary state) keessatti aangoon olaanaan mootummaa giddugaleessaa qofa harkatti walitti qabamee to'atama."
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Kanneen armaan gadii keessaa amala caaseffama mootummaa federaalawaa kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Naannoleen bulchiinsa giddugaleessaa irratti hirkatanii hojjachuu",
+        "B": "Bulchiinsi giddugaleessaa naannolee irratti olaantummaa qabaachuu",
+        "C": "Aangoon haraka mootummaa giddu-galeessaa qofa jiraachuu",
+        "D": "Qoodinsa aangoo heera irratti hundaa'ee qabaachuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirna federaalawaa keessatti aangoon mootummaa federaalaa fi mootummoota naannoo gidduutti heeraan ifatti qoodamee jira."
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "Kanneen armaan, gadii keessaa tokko címina mootummaa tokkummaawaa ibsa.",
+      "filannoowwan": {
+        "A": "Hawaasatti dhiyaatanii hogganuuf baay'ee mijataadha",
+        "B": "Mirga ofiin ofbulchuu sabaaf sabalamootaa nijajjabeessa",
+        "C": "Naannolee hundarratti hoggansa walfakkaataa kennuuf mijataadha",
+        "D": "Aangoon guutumaa guutuutti akka harka naannolee jiraatu taasisa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Mootummaan tokkummaawaa seeraa fi imaammata walfakkaataa biyyattii guutuu irratti hojiirra oolchuuf mijataadha."
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Kanneen armaan gadii keessaa hanqina caaseffamni mootummaa federaalawaa qabu kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Mirga ofin of bulchuu jajabeessa",
+        "B": "Sirna sabdaneessummaa dagaagsa",
+        "C": "Biyyoota bal'ina lafaa qabaniif mijataadha",
+        "D": "Hoggansa walfakkaataa kennuuf rakkisaadha"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sababa naannoleen aangoo of danda'anii bulchuu qabaniif, caaseffama federaalaa keessatti hoggansaa fi bulchiinsi naannolee hunda irratti guutummaatti walfakkaataa ta'uun rakkisaadha."
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Sirnoota bulchiinsa mootummaa armaan gadii keessa sirni muummee ministeeraan hogganamu isa kami?",
+      "filannoowwan": {
+        "A": "Paarlaamentawaa",
+        "B": "Pirezedaantaawaa",
+        "C": "Federaalawaa",
+        "D": "Konfederaalawaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Sirna bulchiinsa paarlaamentawaa keessatti qaamni seera raawwachiisaa olaanaan muummicha ministeeraan hoogganama."
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Sirna bulchiinsa mootummaa pirezedaantawaa ilaalchisee sirrii kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Pirezedaantiin dura bu'aa mootummaa qofa ta'ee tajaajila",
+        "B": "Pırezedaantiin dura bu'aa bulchiinsaa qofa ta'ee tajaajila",
+        "C": "Pirezadaantiifi seera baaftuun paarlaamaadhaan filatamu",
+        "D": "Pirezedaantiin kallattiidhaan ummataan filatama"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirna pirezedaantawaa keessatti pirezedaantiin kallattiidhaan ummataan (yookaan filannoo addaatiin) filatama, akkasumas dura bu'aa mootummaa fi bulchiisaa ta'ee tajaajila."
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Biyyoota armaan gadii keessaa biyyi sima bulchiinsa pirezedaantawaa hordoftu ishee kami?",
+      "filannoowwan": {
+        "A": "Itoophiyaa",
+        "B": "Ameerikaa",
+        "C": "Jaappaan",
+        "D": "Hindii"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Ameerikaan (USA) sirna bulchiinsa mootummaa pirezedaantawaa hordofti; Itoophiyaa, Jaappaanii fi Hindiin immoo sirna paarlaamentawaa hordofu."
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Sirna bulchiinsa Paarlaamentawaa keessatti cimina sirna bulchiinsaa kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Bakka bu'oota ummataa filachuu",
+        "B": "Muummicha ministeeraa muuduu",
+        "C": "Walitti dhufeenya qaama seera baasuu fi raawwachiisaa jabeessuu",
+        "D": "Aangoo wal-madaalchisuuf rakkisaa ta'uu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Sirna paarlaamentawaa keessatti qaamni seera baasuu fi seera raawwachiisaa (kaabinee) walitti dhufeenya cimaa qabu, kunis wal-tumsaa fi to'annoo salphaa uuma. (Waraqaa irraa iddoo harkaan tuqame/hinmul'anne sirreeffame)."
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Walitti dhufeenya dameewwan qaamolee mootummaa seera baasan, seera tumaniifi seera raawwachiisan gidduu jiru kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Sirna bulchiinsa mootummaa",
+        "B": "Caaseffama mootummaa",
+        "C": "Dimookraasii Itoophiyaa",
+        "D": "Paartilee siyaasaa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Sirni bulchiinsa mootummaa (form of government) caaseffamaa fi walitti dhufeenya qaamolee mootummaa (seera baasuu, raawwachiisuu fi hiikuu) ibsa. (Waraqaa irraa iddoo harkaan tuqame sirreeffame)."
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Kanneen armaan gadii keessaa mootummaa bulchiinsa mootummaa kan adda taasisu isa kami?",
+      "filannoowwan": {
+        "A": "Mootummaan qabatamaan qaama mul'atudha",
+        "B": "Mootummaan qaama hinmul'anneedha",
+        "C": "Mootummaa kan dhufee darbudha",
+        "D": "Mootummaan kan jijjiramudha"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Mootummaan (government) namoota filatamanii yookaan muudamanii aangoo qabatan waan ta'eef qabatamaan qaama mul'atudha."
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Yeroo amma kana biyyi keenya Itoophiyaan sirna bulchiinsa mootummaa kam hordofaa jirti?",
+      "filannoowwan": {
+        "A": "Sirna bulchiinsa pirezedaantawaa",
+        "B": "Sirna bulchiinsa Paarlaamentawaa",
+        "C": "Sirna bulchiinsa walmakaa",
+        "D": "Sina bulchiinsa gonfoo"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Itoophiyaan akka Heera Mootummaa 1987 (1995)tti sirna bulchiinsa mootummaa federaalaa paarlaamentawaa hordofti."
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Kanneen armaan gadii keessa amala sirna bulchiinsa mootummaa pirezedaantawaa kan ibsu kami?",
+      "filannoowwan": {
+        "A": "Angoo ol'aanaan harka muummicha ministeeraa jiraachuu",
+        "B": "Pirezedaantiin yeroo aangoo murtaa'aa qabaachuu dhabuu",
+        "C": "Angoo ol'aanaan harka pirezedaantii jiraachuu",
+        "D": "Qoodinsi aangoo jiraachuu dhabuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Sirna pirezedaantawaa keessatti pirezedaantiin aangoo olaanaa seera raawwachiisuu qaba."
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Simi bulchiinsa mootummaa perizedaantiin qofaatti filamee aangoo seera raawwachiisuu muummicha ministeera waliin qooddatu isa kami?",
+      "filannoowwan": {
+        "A": "Sirna bulchiinsa pirezedaantawaa",
+        "B": "Sirna bulchiinsa Paarlaamentawaa",
+        "C": "Sirna bulchiinsa Abbaa Irree",
+        "D": "Sirna bulchiinsa Walmakaa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirna bulchiinsa walmakaa (semi-presidential / hybrid) keessatti pirezedaantiin ummataan filamee aangoo muummicha ministeeraa waliin qooddata."
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Sirnoota bulchiinsa mootummaa Itoophiyaa keessa sirni aangoon dhaalaan daddarbaa ture isa kami?",
+      "filannoowwan": {
+        "A": "Sirna bulchiisa Gadaa",
+        "B": "Sirna bulchiinsa MFDRI",
+        "C": "Sirna bulchiinsaa Mootummaa Gonfoo",
+        "D": "Sirna bulchiinsaa Mootummaa Abbaa Irree"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Sirna Mootummaa Gonfoo (mootummaa abbootii irree/moototaa) keessatti aangoon dhiigaa fi dhaalaan maatii mootii keessatti daddarbaa ture."
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Kanneen armaan gadii keessaa cimina sina bulchiinsaa mootummaa Dargii kan agarsiisu isa kami?",
+      "filannoowwan": {
+        "A": "Kabaja mirga dhala namaa eegsisuu",
+        "B": "Mootummaafi amantaa gargar baasuu",
+        "C": "Aangoon siyaasaa sanyiin darbuu",
+        "D": "Sirna paartii tokko hordofuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Mootummaan Dargii (1966–1983 ALH) mootummaa fi amantaa adda baasuun labsii baaseera; garuu mirga namoomaa irratti sarbama cimaa raawwateera."
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Kanneen armaan gadii keessaa hanqina mootummaan Gonfoo Itoophiyaa kan agarsiisu kami?",
+      "filannoowwan": {
+        "A": "Olaantummaan seeraa jiraachuu",
+        "B": "Aangoon siyaasaa filannoon darbuu",
+        "C": "Mirgootni ofiin ofbulchuu jiraachuu",
+        "D": "Mootummaafi amantaan walkeessa jiraachuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirna Gonfoo keessatti mootummaa fi amantaan walitti hidhamanii (walkeessa) turan, mirgi ofiin of bulchuu fi filannoon dimookiraatawaan hinjiru ture."
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "Heera MDFRI keessatti mirgi beekkamtii seeraa hinarganne isa kami?",
+      "filannoowwan": {
+        "A": "Mirgoota ofiin ofbulchuu",
+        "B": "Afaaniifi aadaa ofii guddisuu",
+        "C": "Ol'aantummaa saba tokkoo mul'isuu",
+        "D": "Bakka bu'iinsa madaalawaa qabaachuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Heerri MFDRI walqixxummaa sabootaa fi sablammootaa labsuu malee ol'aantummaa saba tokkootiif beekkamtii hinkennu."
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Sirna dimookiraasii ilaalchisee dogoggora kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Sirna aaangoon siyaasaa ol'aanaan kan abbootii aangoo itti ta'eedha",
+        "B": "Sirna ummanni bakka bu'aa isaa sagalee caalmaan itti filatuudha.",
+        "C": "Sirna paartiilee siyaasaa lamaafi sanaa ol of-keessaa qabaatudha.",
+        "D": "Sirna mootummaafi amantiin garaagari itti ta'eedha."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Dimookiraasii keessatti aangoon ol'aanaan kan ummataati malee kan abbootii aangoo dhuunfaa miti."
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Qajeeltoowwan dimookiraasii armaan gadii keessaa maddiifi abbaan aangoo ummataa ta'uu isaa kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Qoodinsa Aangoo",
+        "B": "Ittigaafatamummaa",
+        "C": "Ol'aantummaa Seeraa",
+        "D": "Birmadummaan Ummataa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Birmadummaan ummataa (popular sovereignty) aangoon siyaasaa hundi ummata irraa akka madduu fi abbaan aangoo ummata ta'uu ibsa."
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Duudhaalee armaan gadii keessaa adda kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Waldanda'uu",
+        "B": "Haqummaa",
+        "C": "Loogummaa",
+        "D": "Hammattummaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Loogummaan (bias/favoritism) duudhaa dimookiraasii fi gaarummaa kan faallessu yoo ta'u, waldanda'uun, haqummaa fi hammattummaan duudhaalee gaarii dha."
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Barattoonni mana barumsaa keessatti kabaja haala kamiin calaqqisiisuu danda'u?",
+      "filannoowwan": {
+        "A": "Faayidaa dhuunfaaf duursa kennuun",
+        "B": "Hangafootaafi barsiisoota kabajuun",
+        "C": "Hogganaa mana burumsaa qofa kabajuun",
+        "D": "Garaagarummaaf beekkamtii kennuu dhiisuun"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Barsiisota, hangafootaa fi namoota biroo kabajuun mana barumsaa keessatti amala kabajaa agarsiisuudha."
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Kanneen armaan gadii keessaa seera ol'aanaa biyyaa ta'uun kan tajaajilu isa kami?",
+      "filannoowwan": {
+        "A": "Heera",
+        "B": "Qajelfamoota",
+        "C": "Dambiiwwan",
+        "D": "Hojimaata"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Heerri mootummaa (constitution) seera ol'aanaa biyyaa ti; seerotaa fi dambiiwwan biroo hundi heera waliin walsimuu qabu."
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Sirna Gadaa keessatti jaarmiyaan dubartootni mirga isaanii ittiin kabachiifatan maal jedhama?",
+      "filannoowwan": {
+        "A": "Qarree",
+        "B": "Siinqee",
+        "C": "Callee",
+        "D": "Ateetee"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sirna Siinqee dubartoonni Oromoo mirgaa fi nageenya isaanii ittiin eeggatanii fi kabachiifatan jaarmiyaa hawaasummaa fi siyaasaa guddaadha."
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Jaarmiyaalee xabboo armaan gadii keessaa sirna Oromoon ittiin walbulchu isa kami?",
+      "filannoowwan": {
+        "A": "Kanchii",
+        "B": "Awwaasiyan",
+        "C": "Luwaa",
+        "D": "Gadaa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sirni Gadaa sirna bulchiinsa dimookiraatawaa, hawaasummaa, dinagdee fi amantaa kan ummanni Oromoo ittiin of bulchaa tureedha."
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Jaarmiyaa dimookiraasii xabboo armaan gadii keessaa mirga dubarttootaa kabachiisuufi aangomsuu irratti kan xiyyeeffatuu isa kami?",
+      "filannoowwan": {
+        "A": "Yajookaa",
+        "B": "Kanchii",
+        "C": "Abbaagaar",
+        "D": "Guurii"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sirni Kanchii (keessattuu ummata Kambaataa/naannoo sanaa keessatti) mirga dubartootaa eeguu fi kabachiisuu irratti beekamaadha."
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Kanneen armaan gadii keessaa carraa dimokraasii Itoophiyaan qabdu kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Duudhaaleefi jaarmiyaalee xabboo ijaarsa dimookiraasiidhaaf bu'uura ta'an qabaachuu",
+        "B": "Hojimaatni sirni kenna tajaajilaa mootummaa ilaalcha paartii siyaasaa irraa walaba ta'uu",
+        "C": "Sabaa himaaleen hawaasaa walaba ta'an, dhugaafi loogii irraa bilisa ta'e tamsaasan jiraachuu",
+        "D": "O'laantummaa seeraa sirnaan hojiirra oolaa jiraachuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Itoophiyaan sirna Gadaa fi jaarmiyaalee araaraa/bulchiinsaa xabboo (indigenous institutions) hedduu waan qabduuf ijaarsa dimookiraasiif carraa guddaa qabdi."
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Kanneen armaan gadii keessaa ulaagaalee naamusa gaarii kan hintaane isa kami?",
+      "filannoowwan": {
+        "A": "Yaada sababaan deeggarame dhiyeessuu",
+        "B": "Ejjennoo raafaimaa qabaachuu",
+        "C": "Gadfageenyaan yaaduu",
+        "D": "Murtoo sirrii murteessuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Ejjennoo raafamaa qabaachuun murtoo fi ilaalcha irratti cichoomina dhabuu waan ta'eef ulaagaa naamusa gaarii miti."
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Kaayyoo heeraa ilaalchisce yaadni dogoggora ta'e kami?",
+      "filannoowwan": {
+        "A": "Sirma bulchiinsa mootummaa ibsuu",
+        "B": "Haala caaseffamaa mootummaa ibsuu",
+        "C": "Walabummaa abbootii seeraa daangessuu",
+        "D": "Aangoo qaamota bulchiinsa mootummaa dangeessuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Heerri walabummaa abbootii seeraa (manneen murtii) eegaa malee hindaangessu; qaamolee bulchiinsa mootummaa ni daangessa."
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Barbaachisummaa heeraa ilaalchisee yaadni sirrii ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Birmadummaa uummataa mirkaneessa",
+        "B": "Walqixxummaa saboota laaffisa",
+        "C": "Mirgoota bu'uuraa sarba",
+        "D": "Faayidaa waloo laaffisa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Heerri birmadummaa ummataa, mirga lammiilee fi bulchiinsa seeraa mirkaneessuuf gargaara."
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Biyyoota armaan gadii keessaa biyyi heera barreeffamaan hinqindoofne qabdu ishii kami?",
+      "filannoowwan": {
+        "A": "Itoophiyaa",
+        "B": "Ameerikaa",
+        "C": "Naayijeeriyaa",
+        "D": "Isiraa'eel"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Isiraa'eel (akkuma Ingiliizii/UK) heera barreeffamaan walitti qindaa'e guutuu hinqabdu; seerota adda addaa fi duudhaalee irratti hundoofti."
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Kanneen armaan gadii keessaa biyyi heera salphaatti fooyya'uu danda'u qabdu ishee kami?",
+      "filannoowwan": {
+        "A": "Kaanaadaa",
+        "B": "Ameerikaa",
+        "C": "Ingiliizii",
+        "D": "Itoophiyaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Ingiliiziin (United Kingdom) heera hinqindaa'in (unwritten/flexible constitution) waan qabduuf seerota salphaatti fooyyessuu dandeessi."
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "Kanneen armaan gadii keessaa gahee heerummaan nagaafi tasgabbii mirkaneessuu keessatti qabu kan ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Seer-maleessummaan jajabeessuu",
+        "B": "Bulchiinsi akka feeteen akka uumamu taasisuu",
+        "C": "Nageenyaa lammiilee kabachiisuu",
+        "D": "Miira nageenyaa lammiilee dadhabsiisuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Heerummaan seeraa fi sirna bulchiinsaa waan mirkaneessuuf nageenyaa fi tasgabbii lammiilee eegsisuuf gargaara."
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "Migoota namoomaa armaan gadii keessaa mirga dhaloota tokkoffaa jedhamce beekamu isa kami?",
+      "filannoowwan": {
+        "A": "Mirga Siiviliifi Siyaasaa",
+        "B": "Mirgoota Obbolummaa",
+        "C": "Mirga Diinagdee, Hawaasummaafi Aadaa",
+        "D": "Mirga barachuufi tajaajila fayyaa argachuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Mirgoonni siivilii fi siyaasaa (akka mirga lubbuun jiraachuu, yaada kennuu, filachuu) mirga dhaloota tokkoffaa (first-generation rights) jedhamu."
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "Kanneen armaan gadíi keessaa kan mirga obbolummaa ibsu isa kami?",
+      "filannoowwan": {
+        "A": "Mirga lubbuun jiraachuu",
+        "B": "Mirga nageenya qaamaa",
+        "C": "Mirga nagaa fi misoomaa",
+        "D": "Mirga barachuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Mirgoonni obbolummaa / tokkummaa (third-generation / solidarity rights) mirga nagaa, misoomaa fi naannoo qulqulluu argachuu of keessatti qabatu. (Waraqaa irraa iddoo harkaan tuqame sirreeffame)."
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "Akka heera MFDRI tti mirga walqixxummaa ilaalchisee yaadni dogoggoraa isa kami?",
+      "filannoowwan": {
+        "A": "Walqixxummaa afaanii",
+        "B": "Walqixxummaa amantaa",
+        "C": "Walqixxummaa koorniyaa",
+        "D": "Walqixxummaa qabeenyan"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Walqixxummaan seera duraa walqixxummaa mirgaa fi carraa agarsiisa malee namoonni hundi qabeenya walqixa akka qabaatan dirqisiisuu miti."
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "Kanneen armaan gadii keessaa tokko mirgoota namummaa heeraa mootummaa naannoolee keessatti ramadama.",
+      "filannoowwan": {
+        "A": "Mirga qarshii maxxansuu",
+        "B": "Miga lubbuun jiraachuu",
+        "C": "Mirga raayyaa itti biyyaa ijaaruu",
+        "D": "Mirga qunnamntii biyya alaa taasisuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Mirgi lubbuun jiraachuu mirga namoomaa bu'uuraa ti; qarshii maxxansuu, raayyaa ittisa biyyaa fi qunnamtiin alaa aangoo mootummaa federaalaati."
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Gochoota armaan gadii keessaa kan Itoophiyaa keessatti kabajamuu mirgoota namummaaf danqaa ta'uu kan hindandeenye isa kami?",
+      "filannoowwan": {
+        "A": "Huuba qoonqoo muruu",
+        "B": "Kittaanaa ijoollee dhiiraa",
+        "C": "Ilkaan dhalootaa buqqisuu",
+        "D": "Kittaanaa ijoollee dubaraa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Kittaannaa ijoollee dhiiraa (kan aadaa fi fayyaa waliin walqabatee gaggeeffamu) miidhaa mirgoota namoomaa fidu keessatti hinramadamu; kanneen hafan gochaawwan miidhaa geessisanii fi seeraan dhoorkamaniidha."
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "Walitti bu'insa ilaalchisee yaadni adda ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Fedhiifi ilaalcha dhuunfaa galmaan ga'uuſ uumamuu danda'a",
+        "B": "Ilaalchaafi fedhii walfaalleessu qabaachuu irraa madda",
+        "C": "Yeroo tokko tokko carraa gaarii uumuu danda'a",
+        "D": "Miidhaa malee faayidaa homaatuu hinqabu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Walitti bu'insi yeroo tokko rakkoo fi jijjiirama yaadaa fiduuf carraa uumuu danda'a malee faayidaa homaatuu hinqabu jechuun dogoggora."
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "Kanneen armaan gadii keessaa sababa walitti bu'iinsaa ta'uu kan hindandeenye isa kami?",
+      "filannoowwan": {
+        "A": "Amantii ofii kabajuu",
+        "B": "Walitti bu'iinsa fedhii",
+        "C": "Walitti bu'iinsa garee",
+        "D": "Walhubannoo dhabuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Amantii ofii kabajuun sababa walitti bu'iinsaa miti; waldhabdeen fedhii, garee fi walhubannoo dhabuu irraa uumama."
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "Kanneen armaan gadii keessaa jaarmiyaa xabboo ummata Guraagee biratti walitti bu insa hiikuun beekamu isa kami?",
+      "filannoowwan": {
+        "A": "Guuriifi shiirii",
+        "B": "Yajookaa",
+        "C": "Shimiglinnaa",
+        "D": "Jaarsummaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Yajookaa sirna seeraa fi araaraa xabboo ummata Guraagee keessatti walitti bu'iinsa hiikuuf fayyadamuudha."
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "Adeemsa qaamni sadaffaan osoo keessa hinseenne kallattiin qaamni waldhabe lamaan mari'achuun walitti bu'iinsa isaanii karaa nagaa ta'een hiikatan maal jedhama?",
+      "filannoowwan": {
+        "A": "Mana murtii",
+        "B": "Manguddummaa",
+        "C": "Ilaaf Ilaamee",
+        "D": "Jaarsummaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Ilaaf Ilaamee (negotiation/direct dialogue) qaamoleen waldhaban qaama sadaffaa malee ofuma isaaniitiin mari'atanii furmaata itti kennuudha."
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "Barbaachisumma ijaarsa nageenyaa ilaalchisee yaadni dogoggora ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Jiruuf jireenya hawaasa keessatti nageenyaafi tasgabbii uumuu",
+        "B": "Walitti bu'iinsi yoo uumamee akka hinbabaldhanne ittisuu",
+        "C": "Lubbuu baduufi qabeenya manca'u baraaruu",
+        "D": "Baasii walitti bu'insaaf ooluu dabaluu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Ijaarsi nageenyaa baasii walitti bu'insaaf oolu ni xiqqeessa malee hindabalu."
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "Jaarmiyaa xabboo ummatni Amaaraa walitti bu'iinsi karaa manguddummaafi araaraan ittiin hiikkatan maal jedhama?",
+      "filannoowwan": {
+        "A": "Shimgilinnaa",
+        "B": "Jaarsummaa",
+        "C": "Maadaa",
+        "D": "Shiirii"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Shimgilinnaan sirna araaraa fi manguddummaa aadaa ummata Amaaraa keessatti walitti bu'iinsa hiikuuf tajaajiluudha."
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "Adeemsa rakkoo hiikuu keessatti gochi dogoggora ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Murtoo kennuu",
+        "B": "Odeeffannoo funaanuu",
+        "C": "Beekumsa haaraa uumuu",
+        "D": "Ilaalcha dhuunfaarraa murteessuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Rakkoo sirnaan hiikuuf ragaa fi xiinxala irratti hundaa'uu qaba malee ilaalcha dhuunfaa qofaan murteessuun dogoggora."
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "Adeemsa rakkoo muudate tokko karaa bilchina qabuun hiikuu keessatti jalqaba ta'uu kan qabu isa kami?",
+      "filannoowwan": {
+        "A": "Rakkoo adda baasuu",
+        "B": "Sababoota rakkoo adda baasuu",
+        "C": "Yaadota furmaataa dhíyeessuu",
+        "D": "Yaadota furmaataa keessaa filachuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Tarkaanfiin jalqabaa rakkoo maaltu akka ta'e sirriitti adda baasuu fi hubachuudha."
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "Faayidaa rakkoo hiikuun qabu ilaalchisee adda kan ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Murtoo madaalawaa kennuu",
+        "B": "Murtoo bilchina qabuu dabarsuu",
+        "C": "Murtoo miira irratti hundaa'e kennu",
+        "D": "Murtoo ragaa irratti hundaa'e kennuu"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Murtoo miira irratti hundaa'e kennuun faayidaa rakkoo hiikuu utuu hintaane hanqina murtooti."
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "Akka barataa tokkootti gadfageenyaan yaaduu kee fooyyeeffachuuf mala akkamiitti fayyadamuu qabda?",
+      "filannoowwan": {
+        "A": "Furmaata xinnoo dhiyeessuu",
+        "B": "Sirrummaa odeeffannoo qorachuu",
+        "C": "Battalatti furmaata argachuuf ariifachuu",
+        "D": "Ilaalchota barataman qofa giddugaleeffachuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Yaada gadfageenya qabu (critical thinking) horachuuf ragaa fi odeeffannoo dhufe qorachuu fi madaaluun barbaachisaadha."
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "Kannen armaan gadii keessaa maloota gadfageenyaan yaaduun rakkoo hiikuu keessaatti kan hinramadamne isa kami?",
+      "filannoowwan": {
+        "A": "Ragaalee sirnaan qindeessuu",
+        "B": "Ragaalee sirnaan fayyadamuu",
+        "C": "Ragaa qofarratti hundaa'uu murtoo kennuu",
+        "D": "Ragaa muraasa irratti hundaa'udhaan murtoo kennuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Ragaa xiqqaa fi muraasa qofarratti hundaa'uun murtoo kennuun guutuummaa dhabuu waan ta'eef gadfageenyaan yaaduu keessatti hinjajjabeeffamu."
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "Kanneen armaan gadii keessaa faayidaa gadfageenyaan yaaduu kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Mataa ofii waliin falmii akka hingoone nama taasisa",
+        "B": "Murtoo sirrii hintaane akka hinmormine nama taasisa",
+        "C": "Ilaalchaafi yaada mataa ofii qofa akka qabaannu nutaasisa",
+        "D": "Sababaan deeggaramanii murtoo kennuu nama dandeessisa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gadfageenyaan yaaduun sababaa fi ragaa irratti hundaa'uun murtoo sirrii fi bilchina qabu kennuuf nama gargaara."
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "Akka heera Mootummaa Dimookiratawaa Rippaabiliikaa Itoophiyaatti qamni seera baasu isa kami?",
+      "filannoowwan": {
+        "A": "Mana Maree Bakka Bu'oota Ummataa",
+        "B": "Mana marii ministeerotaa",
+        "C": "Muummicha Minsteeraa",
+        "D": "Mana Marii Feederashinii"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Akka Heera MFDRItti qaamni seera baasu olaanaan Mana Maree Bakka Bu'oota Ummataati. (Waraqaa irraa qubee filannoo sirreeffame)."
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "Sirna Federaaliziimii ilaalchisee dhugaa kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Ol'aantummaa mootummaa feederaalaa kan agarsiisudha",
+        "B": "Mirga Sabaaf Sabalammootaa kabaachiisuf gahee ol'aanaa qaba",
+        "C": "Aangoon qaamolee mootummaa daangaa dhabuu isaanii agarsiisa",
+        "D": "Ol'aantummaa mootummaa naannoolee kan agarsiisudha"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sirni federaalaa saboonnii fi sablammoonni afaan, aadaa fi ofiin of bulchuu isaanii akka kabajatan carraa kenna."
+    }
+  ]
+}
