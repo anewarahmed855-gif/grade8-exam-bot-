@@ -1,0 +1,34 @@
+{"exam_metadata": {
+    "title": "2017 E.C. GRADE 8 ENGLISH LANGUAGE EXAMINATION",
+    "subject": "English Language",
+    "grade": "8",
+    "year": 2017,
+    "organization": "OEB (BBO)",
+    "total_questions": 60
+  },
+  "passages": [
+    {
+      "passage_id": "p1",
+      "title": "Reading Comprehension",
+      "content": "Full reading passage text goes here..."
+    }
+  ],
+  "questions": [
+    {
+      "question_number": 1,
+      "passage_id": "p1",
+      "question_text": "What is the main topic of the passage?",
+      "options": {
+        "A": "First option text",
+        "B": "Second option text",
+        "C": "Third option text",
+        "D": "Fourth option text"
+      },
+      "correct_answer": "B",
+      "explanation": "Detailed explanation shown to the student after choosing an answer.",
+      "formula_and_rules": "Optional rule or grammar principle.",
+      "shortcut": "Optional quick memory tip or shortcut.",
+      "visual_aid": null
+    }
+  ]
+}
