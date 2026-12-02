@@ -940,6 +940,7 @@
       "shortcut": null
     },
     {
+      "    {
       "number": 53,
       "passage": null,
       "table": null,
@@ -948,3 +949,140 @@
       "options": {
         "A": "Filannoo A",
         "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "A",
+      "explanation": "Ibsa deebii sirrii gaaffii 53ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 54,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 54 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "B",
+      "explanation": "Ibsa deebii sirrii gaaffii 54ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 55,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 55 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "C",
+      "explanation": "Ibsa deebii sirrii gaaffii 55ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 56,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 56 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "D",
+      "explanation": "Ibsa deebii sirrii gaaffii 56ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 57,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 57 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "A",
+      "explanation": "Ibsa deebii sirrii gaaffii 57ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 58,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 58 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "B",
+      "explanation": "Ibsa deebii sirrii gaaffii 58ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 59,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 59 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "C",
+      "explanation": "Ibsa deebii sirrii gaaffii 59ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    },
+    {
+      "number": 60,
+      "passage": null,
+      "table": null,
+      "graph_url": null,
+      "question": "Gaaffii 60 — Barnoota Hawaasaa (2017): Gaaffii qormaataa asitti barreessi.",
+      "options": {
+        "A": "Filannoo A",
+        "B": "Filannoo B",
+        "C": "Filannoo C",
+        "D": "Filannoo D"
+      },
+      "correct_answer": "D",
+      "explanation": "Ibsa deebii sirrii gaaffii 60ffaa asitti barreessi.",
+      "formula": null,
+      "rules": [],
+      "shortcut": null
+    }
+  ]
+}
