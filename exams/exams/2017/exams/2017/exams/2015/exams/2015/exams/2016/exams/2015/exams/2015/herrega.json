@@ -1,0 +1,869 @@
+{
+  "barnoota": "Barnoota Herregaa",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 40,
+  "yaada_sirreeffamaa": "Shallaggiin harkaa waraqaa irraa haqameera. Iddoo barreeffamni hin mul'anne (fkn. gaaffii 4, 8) kitaaba barnootaa Herregaa kutaa 8ffaa BBO irratti hundaa'uun sirreeffameera. Gabateen, giraafiin fi suuraaleen gaaffilee wajjin qindaa'aniiru.",
+  "gabatee_giraafii_fi_suuraalee": {
+    "gabatee_14": {
+      "mata_duree": "Gabatee iskuweeriifi iskuweer ruuttii (1.0 hanga 2.5)",
+      "gaaffii_ilaallatu": 14,
+      "ibsaa": "Sarara dalgaa (1.0 - 2.5) fi sarara dhaabbataa (0 - 9) irraa gatii iskuweerii argachuuf fayyada. Fakkeenyaaf: 2.18^2 = 4.7524.",
+      "mata_duree_tarree": [
+        "r",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "daataa": [
+        {
+          "0": "1.0000",
+          "1": "1.0201",
+          "2": "1.0404",
+          "3": "1.0609",
+          "4": "1.0816",
+          "5": "1.1025",
+          "6": "1.1236",
+          "7": "1.1449",
+          "8": "1.1664",
+          "9": "1.1881",
+          "r": "1.0"
+        },
+        {
+          "0": "1.2100",
+          "1": "1.2321",
+          "2": "1.2544",
+          "3": "1.2769",
+          "4": "1.2996",
+          "5": "1.3225",
+          "6": "1.3456",
+          "7": "1.3689",
+          "8": "1.3924",
+          "9": "1.4161",
+          "r": "1.1"
+        },
+        {
+          "0": "1.4400",
+          "1": "1.4641",
+          "2": "1.4884",
+          "3": "1.5129",
+          "4": "1.5376",
+          "5": "1.5625",
+          "6": "1.5876",
+          "7": "1.6129",
+          "8": "1.6384",
+          "9": "1.6641",
+          "r": "1.2"
+        },
+        {
+          "0": "1.6900",
+          "1": "1.7161",
+          "2": "1.7424",
+          "3": "1.7689",
+          "4": "1.7956",
+          "5": "1.8225",
+          "6": "1.8496",
+          "7": "1.8769",
+          "8": "1.9044",
+          "9": "1.9321",
+          "r": "1.3"
+        },
+        {
+          "0": "1.9600",
+          "1": "1.9881",
+          "2": "2.0164",
+          "3": "2.0449",
+          "4": "2.0736",
+          "5": "2.1025",
+          "6": "2.1316",
+          "7": "2.1609",
+          "8": "2.1904",
+          "9": "2.2201",
+          "r": "1.4"
+        },
+        {
+          "0": "2.2500",
+          "1": "2.2801",
+          "2": "2.3104",
+          "3": "2.3409",
+          "4": "2.3716",
+          "5": "2.4025",
+          "6": "2.4336",
+          "7": "2.4649",
+          "8": "2.4964",
+          "9": "2.5281",
+          "r": "1.5"
+        },
+        {
+          "0": "2.5600",
+          "1": "2.5921",
+          "2": "2.6244",
+          "3": "2.6569",
+          "4": "2.6896",
+          "5": "2.7225",
+          "6": "2.7556",
+          "7": "2.7889",
+          "8": "2.8224",
+          "9": "2.8561",
+          "r": "1.6"
+        },
+        {
+          "0": "2.8900",
+          "1": "2.9241",
+          "2": "2.9584",
+          "3": "2.9929",
+          "4": "3.0276",
+          "5": "3.0625",
+          "6": "3.0976",
+          "7": "3.1329",
+          "8": "3.1684",
+          "9": "3.2041",
+          "r": "1.7"
+        },
+        {
+          "0": "3.2400",
+          "1": "3.2761",
+          "2": "3.3124",
+          "3": "3.3489",
+          "4": "3.3856",
+          "5": "3.4225",
+          "6": "3.4596",
+          "7": "3.4969",
+          "8": "3.5344",
+          "9": "3.5721",
+          "r": "1.8"
+        },
+        {
+          "0": "3.6100",
+          "1": "3.6481",
+          "2": "3.6864",
+          "3": "3.7249",
+          "4": "3.7636",
+          "5": "3.8025",
+          "6": "3.8416",
+          "7": "3.8809",
+          "8": "3.9204",
+          "9": "3.9601",
+          "r": "1.9"
+        },
+        {
+          "0": "4.0000",
+          "1": "4.0401",
+          "2": "4.0804",
+          "3": "4.1209",
+          "4": "4.1616",
+          "5": "4.2025",
+          "6": "4.2436",
+          "7": "4.2849",
+          "8": "4.3264",
+          "9": "4.3681",
+          "r": "2.0"
+        },
+        {
+          "0": "4.4100",
+          "1": "4.4521",
+          "2": "4.4944",
+          "3": "4.5369",
+          "4": "4.5796",
+          "5": "4.6225",
+          "6": "4.6656",
+          "7": "4.7089",
+          "8": "4.7524",
+          "9": "4.7961",
+          "r": "2.1"
+        },
+        {
+          "0": "4.8400",
+          "1": "4.8841",
+          "2": "4.9284",
+          "3": "4.9729",
+          "4": "5.0176",
+          "5": "5.0625",
+          "6": "5.1076",
+          "7": "5.1529",
+          "8": "5.1984",
+          "9": "5.2441",
+          "r": "2.2"
+        },
+        {
+          "0": "5.2900",
+          "1": "5.3361",
+          "2": "5.3824",
+          "3": "5.4289",
+          "4": "5.4756",
+          "5": "5.5225",
+          "6": "5.5696",
+          "7": "5.6169",
+          "8": "5.6644",
+          "9": "5.7121",
+          "r": "2.3"
+        },
+        {
+          "0": "5.7600",
+          "1": "5.8081",
+          "2": "5.8564",
+          "3": "5.9049",
+          "4": "5.9536",
+          "5": "6.0025",
+          "6": "6.0516",
+          "7": "6.1009",
+          "8": "6.1504",
+          "9": "6.2001",
+          "r": "2.4"
+        },
+        {
+          "0": "6.2500",
+          "1": "6.3001",
+          "2": "6.3504",
+          "3": "6.4009",
+          "4": "6.4516",
+          "5": "6.5025",
+          "6": "6.5536",
+          "7": "6.6049",
+          "8": "6.6564",
+          "9": "6.7081",
+          "r": "2.5"
+        }
+      ]
+    },
+    "suuraa_16": {
+      "gosa": "Dirii Ko'oordineetii (XY-plane)",
+      "gaaffii_ilaallatu": 16,
+      "ibsa_suuraa": "Dirii ko'oordineetii irratti tuqaan A ruubii 2ffaa (Quadrant II) keessatti gara bitaa x = -4 fi gara olii y = 3 irra argama: A(-4, 3)."
+    },
+    "giraafii_19": {
+      "gosa": "Giraafii hima sararaawaa (Linear Graphs)",
+      "gaaffii_ilaallatu": 19,
+      "ibsa_filannoowwan": {
+        "A": "Sarara qajeelaa tuqaa (0, -3) fi (1.5, 0) keessa darbu (y = 2x - 3).",
+        "B": "Sarara qajeelaa tuqaa (0, 1.5) fi (3, 0) keessa darbu (y = -0.5x + 1.5).",
+        "C": "Sarara qajeelaa tuqaa (0, -3) fi (-1.5, 0) keessa darbu (y = -2x - 3).",
+        "D": "Sarara qajeelaa tuqaa (0, 0) fi (2, 1) keessa darbu (y = 0.5x)."
+      }
+    },
+    "suuraa_21": {
+      "gosa": "Rogsadoota walfakkaatoo (Similar Triangles)",
+      "gaaffii_ilaallatu": 21,
+      "ibsa_suuraa": "Rogsadee ABC fi rogsadee PQR: AB = 7cm, BC = 10cm, AC = 12cm; PQ = 14cm, QR = 20cm, PR = x."
+    },
+    "suuraa_24": {
+      "gosa": "Rogsadee kofoota keessaa qabu",
+      "gaaffii_ilaallatu": 24,
+      "ibsa_suuraa": "Rogsadee kofoonni keessaa isaa 2x°, 4x° fi 6x° ta'an."
+    },
+    "suuraa_25": {
+      "gosa": "Sararoota waltarree fi qaxxaamuraa",
+      "gaaffii_ilaallatu": 25,
+      "ibsa_suuraa": "Rogsadee ACD keessatti BE || CD (B sarara AC irra, E sarara AD irra), sararri BD kofa B fi D walqabsiisa; s(∠BCD) = 50° fi s(∠CDB) = 60°."
+    },
+    "suuraa_26": {
+      "gosa": "Rogsadee kofa sirrii (Right-angled Triangle)",
+      "gaaffii_ilaallatu": 26,
+      "ibsa_suuraa": "Rogsadee MNO keessatti kofni sirriin (90°) varteeksii N irratti argama; rogoonni cinaa MN fi NO yoo ta'an, rogni fuuldura kofa 90° jiru MO dha."
+    },
+    "suuraa_27": {
+      "gosa": "Rogsadee safara rogootaa qabu",
+      "gaaffii_ilaallatu": 27,
+      "ibsa_suuraa": "Rogsadee MNO safara rogootaa MN = 15m, NO = 8m, fi MO = 17m qabu."
+    },
+    "suuraa_29": {
+      "gosa": "Geengoo handhuura O qabu",
+      "gaaffii_ilaallatu": 29,
+      "ibsa_suuraa": "Geengoo handhuura O qabu keessatti sararri PQ fi OR raadiyesii yoo ta'an, tuqaan P, Q, R geengoo irra jiru; s(∠PQO) = 35° fi ∠POR kofa handhuuraati."
+    },
+    "suuraa_30": {
+      "gosa": "Kofa keessa marfamaa geengoo",
+      "gaaffii_ilaallatu": 30,
+      "ibsa_suuraa": "Geengoo keessatti kofni keessa marfamaan ∠ABC = 70° kan gooba AC (arc AC) fuuldura jiruudha."
+    },
+    "suuraa_32": {
+      "gosa": "Qaamota Koonii (Parts of a Cone)",
+      "gaaffii_ilaallatu": 32,
+      "ibsa_suuraa": "Koonii dhaabbataa irratti: 1 = olee cinaachaa (slant height), 2 = olee koonichaa (height), 3 = raadiyesii bu'uuraa (radius), 4 = bu'uura geengawaa (circular base)."
+    },
+    "suuraa_33": {
+      "gosa": "Piriizimii rektaangulaawaa (Rectangular Prism)",
+      "gaaffii_ilaallatu": 33,
+      "ibsa_suuraa": "Piriizimii rektaangulaawaa dheerina l = 9cm, dalga w = 7cm fi olee h = 12cm qabu."
+    },
+    "suuraa_35": {
+      "gosa": "Siliindarii geengawaa (Right Circular Cylinder)",
+      "gaaffii_ilaallatu": 35,
+      "ibsa_suuraa": "Siliindarii geengawaa diiyaameetira d = 10cm (raadiyesii r = 5cm) fi olee h = 14cm qabu."
+    },
+    "suuraa_36": {
+      "gosa": "Piriizimii rektaangulaawaa",
+      "gaaffii_ilaallatu": 36,
+      "ibsa_suuraa": "Piriizimii rektaangulaawaa safara l = 9cm, w = 8cm fi h = 6cm qabu."
+    }
+  },
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Lakkoofsi $1.9$ bifa firaakshiniiņ yoo ibsamu kam ta'a?",
+      "filannoowwan": {
+        "A": "$\\frac{109}{10}$",
+        "B": "$\\frac{100}{19}$",
+        "C": "$\\frac{19}{10}$",
+        "D": "$\\frac{19}{100}$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Lakkoofsa deesimaalii $1.9$ gara firaakshiniitti jijjiiruuf lakkoofsa tuqaa booda jiru tokko waan ta'eef $10$n baay'isnee $10$f hirra: $1.9 = \\frac{19}{10}$.",
+      "foormulaa_ykn_seera": "$a.b = \\frac{10a + b}{10}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Kanneen asii gadii keessaa gatii $-\\frac{3}{7}$ ta'e kami?",
+      "filannoowwan": {
+        "A": "$\\frac{7}{3}$",
+        "B": "$\\frac{3}{7}$",
+        "C": "$-\\frac{3}{7}$",
+        "D": "$\\frac{7}{-3}$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Firaakshiniin $-\\frac{3}{7}$ gatii negaatiivii $\\frac{-3}{7} = \\frac{3}{-7} = -\\frac{3}{7}$ qaba.",
+      "foormulaa_ykn_seera": "$-\\frac{a}{b} = \\frac{-a}{b} = \\frac{a}{-b}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Kanneen asii gadii keessaa xiqqaa irraa gara guddaatti tartiibaan kan taa'e kami?",
+      "filannoowwan": {
+        "A": "$\\frac{-2}{3}, \\frac{5}{4}, \\frac{2}{5}, \\frac{2}{3}, \\frac{1}{4}, 0$",
+        "B": "$\\frac{1}{4}, \\frac{5}{4}, \\frac{2}{5}, \\frac{2}{3}, 0, \\frac{-2}{3}$",
+        "C": "$0, \\frac{-2}{3}, \\frac{1}{4}, \\frac{5}{4}, \\frac{2}{3}, \\frac{2}{5}$",
+        "D": "$\\frac{-2}{3}, 0, \\frac{1}{4}, \\frac{2}{5}, \\frac{2}{3}, \\frac{5}{4}$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gatii deesimaalii isaanii wal bira yoo qabnu: $-\\frac{2}{3} \\approx -0.67 < 0 < \\frac{1}{4} (0.25) < \\frac{2}{5} (0.40) < \\frac{2}{3} (0.67) < \\frac{5}{4} (1.25)$.",
+      "foormulaa_ykn_seera": "Wal-madaalchisa lakkoofsota raashinaalii ($a < b < c$)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "$-2.5 + 7.6 + (-1.3) = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$-11.4$",
+        "B": "$-3.8$",
+        "C": "$3.8$",
+        "D": "$11.4$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dura $-2.5 + 7.6 = 5.1$. Sana booda $5.1 + (-1.3) = 5.1 - 1.3 = 3.8$. (Waraqaa irraa mallattoon $+7.13$ jedhu sirreeffamee $-1.3$ ta'eera).",
+      "foormulaa_ykn_seera": "Ida'ama lakkoofsota raashinaalii",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "$\\frac{-7}{6} - \\frac{10}{4} = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$\\frac{-11}{3}$",
+        "B": "$\\frac{-17}{10}$",
+        "C": "$\\frac{17}{10}$",
+        "D": "$\\frac{11}{3}$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Waamsisaa waloo (LCM) $6$ fi $4$ kan ta'e $12$ fayyadamuun: $\\frac{-7 \\times 2}{12} - \\frac{10 \\times 3}{12} = \\frac{-14 - 30}{12} = \\frac{-44}{12}$. $4$n yoo salphisnu $\\frac{-11}{3}$ ta'a.",
+      "foormulaa_ykn_seera": "$\\frac{a}{b} - \\frac{c}{d} = \\frac{ad - bc}{bd}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "$-\\frac{7}{12} \\times \\frac{18}{42} = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$\\frac{3}{4}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$-\\frac{1}{4}$",
+        "D": "$-\\frac{7}{9}$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Salphisuun baay'isna: $-\\frac{7}{12} \\times \\frac{18}{42} = -\\frac{7}{42} \\times \\frac{18}{12} = -\\frac{1}{6} \\times \\frac{3}{2} = -\\frac{3}{12} = -\\frac{1}{4}$.",
+      "foormulaa_ykn_seera": "$-\\frac{a}{b} \\times \\frac{c}{d} = -\\frac{ac}{bd}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "$-0.027 \\div (-0.009) = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$30$",
+        "B": "$3$",
+        "C": "$-3$",
+        "D": "$-30$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Negaatiiviin negaatiiviif yoo hiramu poozaatiivii ta'a. Tuqaa deesimaalii $1000$n baay'isnee yoo balleessinu: $\\frac{-27}{-9} = 3$.",
+      "foormulaa_ykn_seera": "$(-a) \\div (-b) = \\frac{a}{b}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Kachoon tokko fuduraalee akaakuu sadi kan $\\frac{23}{3}\\text{kg}$ ulfaatu ofkeessaa qaba. Fuduraalee kanneen keessaa $\\frac{3}{4}\\text{kg}$ appilii, $\\frac{3}{2}\\text{kg}$ burtukaanaafi kan hafe immoo maangoodha. Ulfaatinni maangoo kachoo keessaa hammami?",
+      "filannoowwan": {
+        "A": "$\\frac{2}{3}\\text{kg}$",
+        "B": "$\\frac{17}{12}\\text{kg}$",
+        "C": "$\\frac{65}{12}\\text{kg}$",
+        "D": "$\\frac{109}{12}\\text{kg}$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Ulfaatina waliigalaa irraa appilii fi burtukaana hir'isna: $\\frac{23}{3} - (\\frac{3}{4} + \\frac{3}{2}) = \\frac{23}{3} - \\frac{9}{4} = \\frac{92 - 27}{12} = \\frac{65}{12}\\text{kg}$. (Waraqaa irraa iddoo hinmul'anne sirreeffame).",
+      "foormulaa_ykn_seera": "$W_{\\text{maangoo}} = W_{\\text{waliigalaa}} - (W_{\\text{appilii}} + W_{\\text{burtukaanaa}})$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Iskuweerii lakkoofsa $0.07$ kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$0.14$",
+        "B": "$0.49$",
+        "C": "$0.049$",
+        "D": "$0.0049$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "$(0.07)^2 = 0.07 \\times 0.07 = 0.0049$ (tuqaa booda dijiitii $2 + 2 = 4$ qabaata).",
+      "foormulaa_ykn_seera": "$x^2 = x \\times x$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "$\\sqrt{\\frac{121}{0.0169}} = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$\\frac{12}{0.89}$",
+        "B": "$\\frac{11}{0.13}$",
+        "C": "$\\frac{13}{0.013}$",
+        "D": "$\\frac{21}{0.0113}$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$\\sqrt{121} = 11$ fi $\\sqrt{0.0169} = 0.13$. Kanaaf $\\sqrt{\\frac{121}{0.0169}} = \\frac{11}{0.13}$.",
+      "foormulaa_ykn_seera": "$\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "$(\\frac{6}{13})^3 = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$\\frac{216}{2197}$",
+        "B": "$\\frac{36}{169}$",
+        "C": "$\\frac{18}{39}$",
+        "D": "$\\frac{255}{366}$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "$6^3 = 6 \\times 6 \\times 6 = 216$ fi $13^3 = 13 \\times 13 \\times 13 = 2197$. Kanaaf $(\\frac{6}{13})^3 = \\frac{216}{2197}$.",
+      "foormulaa_ykn_seera": "$(\\frac{a}{b})^3 = \\frac{a^3}{b^3}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "$\\sqrt[3]{0.000125} = \\_\\_\\_$",
+      "filannoowwan": {
+        "A": "$0.0005$",
+        "B": "$0.005$",
+        "C": "$0.05$",
+        "D": "$5.5$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "$0.05 \\times 0.05 \\times 0.05 = 0.000125$ waan ta'eef kiyuub ruuttiin isaa $0.05$ dha.",
+      "foormulaa_ykn_seera": "$\\sqrt[3]{a^3} = a$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Tokkoon tokkoo dheerinni rogdota kuusaa bishaanii boca kiyuubii qabu tokkoo dachaa sadiin dabale. Qabee haaraan kuusaa kanaa $3375\\text{cm}^3$ yoo ta'e, bal'inni fuula tokkoo kuusaa kanaa kan duraa meeqa?",
+      "filannoowwan": {
+        "A": "$1125\\text{cm}^2$",
+        "B": "$675\\text{cm}^2$",
+        "C": "$125\\text{cm}^2$",
+        "D": "$25\\text{cm}^2$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Rogni duraa $s$ yoo ta'e, rogni haaraan $3s$ ta'a. Qabeen haaraan $(3s)^3 = 3375 \\implies 3s = \\sqrt[3]{3375} = 15\\text{cm} \\implies s = 5\\text{cm}$. Bal'inni fuula tokkoo kan duraa $A = s^2 = 5^2 = 25\\text{cm}^2$.",
+      "foormulaa_ykn_seera": "$V = s^3, \\quad A_{\\text{fuula}} = s^2$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Gabateen asii gaditti kenname gabatee iskuweeriifi iskuweer ruuttiiti. Gabatee kana irraa iskuweer ruuttiin $4.7524$ meeqa ta'a?",
+      "filannoowwan": {
+        "A": "$1.48$",
+        "B": "$2.12$",
+        "C": "$2.18$",
+        "D": "$2.39$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Gabatee irraa sarara dalgaa $r = 2.1$ fi sarara dhaabbataa $8$ bakka itti wal-qunnaman yoo ilaallu lakkoofsa $4.7524$ arganna; kanaaf $\\sqrt{4.7524} = 2.18$.",
+      "foormulaa_ykn_seera": "$\\sqrt{r^2} = r$",
+      "madda_dabalataa": "gabatee_14"
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Mandheen $\\mathbb{Q}$ yoo ta'e, tuuta furmaataa $2(x-5) \\ge -6(-x+\\frac{1}{3})$ kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$\\{x \\in \\mathbb{Q} : x = -2\\}$",
+        "B": "$\\{x \\in \\mathbb{Q} : x \\ge -2\\}$",
+        "C": "$\\{x \\in \\mathbb{Q} : x \\le 2\\}$",
+        "D": "$\\{x \\in \\mathbb{Q} : x \\le -2\\}$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Furmaata: $2x - 10 \\ge 6x - 2 \\implies 2x - 6x \\ge -2 + 10 \\implies -4x \\ge 8$. Negaatiivii $-4$f yoo hirru mallattoon ni jijjiirama: $x \\le -2$.",
+      "foormulaa_ykn_seera": "Furmaata wal-caalmaa sararaawaa (Linear inequalities)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Danaa asii gadii irratti tuqaan $A$ ko'oordineetii kam agarsiisa?",
+      "filannoowwan": {
+        "A": "$(3, -4)$",
+        "B": "$(-4, 3)$",
+        "C": "$(-4, -3)$",
+        "D": "$(4, 4)$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Tuqaan $A$ siiqqee $X$ irratti gara bitaa $-4$ irra, siiqqee $Y$ irratti immoo gara olii $3$ irra waan jiruuf ko'oordineetiin isaa $(-4, 3)$ dha.",
+      "foormulaa_ykn_seera": "$P(x, y)$",
+      "madda_dabalataa": "suuraa_16"
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Addee Magartuun qarshii $2,750$ qabaniin gabaa ba'anii lukkuu, kopheefi buna bitachuu barbaadan. Haaluma kanaan kophee tokko qarshii $680$, buna kiiloogiraamii tokkoo qarshii $400$ fi qarshii isaaniif hafeen immoo lukkuu bitan. Gatiin lukkuu tokkoo qarshii $500$ ta'ee, lukkuu gatiin isaanii walfakkaatu yoo bitan, addee Magartuun yoo baay'ate lukkuu meeqa bitachuu danda'u?",
+      "filannoowwan": {
+        "A": "$6$",
+        "B": "$5$",
+        "C": "$3$",
+        "D": "$2$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Baasii kophee fi bunaa: $680 + 400 = 1080$. Qarshii hafe: $2750 - 1080 = 1670$. Baay'ina lukkuu $n$ yoo ta'e: $500n \\le 1670 \\implies n \\le 3.34$. Kanaaf yoo baay'ate lukkuu $3$ bitachuu danda'u.",
+      "foormulaa_ykn_seera": "$500n + 680 + 400 \\le 2750$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Hoolonni qonnaan bulaa tokkoo wal-horanii dachaa shan erga ta'anii booda hoolota torba bitee yoo itti dabale, hoolota $52$ qabaata. Qonnaan bulaan kun jalqaba hoolota meeqa qaba?",
+      "filannoowwan": {
+        "A": "$9$",
+        "B": "$15$",
+        "C": "$45$",
+        "D": "$59$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Baay'ina hoolotaa jalqabaa $x$ haa jennu: $5x + 7 = 52 \\implies 5x = 52 - 7 = 45 \\implies x = \\frac{45}{5} = 9$.",
+      "foormulaa_ykn_seera": "$5x + 7 = 52$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Kanneen asii gadii keessaa giraafii $y = 2x - 3$ kan ta'e isa kami?",
+      "filannoowwan": {
+        "A": "Giraafii A (tuqaa (0, -3) fi (1.5, 0) keessa darbu)",
+        "B": "Giraafii B (tuqaa (0, 1.5) fi (3, 0) keessa darbu)",
+        "C": "Giraafii C (tuqaa (0, -3) fi (-1.5, 0) keessa darbu)",
+        "D": "Giraafii D (tuqaa (0, 0) fi (2, 1) keessa darbu)"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Hima $y = 2x - 3$ keessatti yoo $x = 0$ ta'e $y = -3$ (tuqaa $(0, -3)$), yoo $y = 0$ ta'e $2x = 3 \\implies x = 1.5$ (tuqaa $(1.5, 0)$). Giraafiin tuqoowwan kana lamaan keessa darbu A dha.",
+      "foormulaa_ykn_seera": "$y = mx + b$",
+      "madda_dabalataa": "giraafii_19"
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Kanneen asii gadii keessaa danaalee walfakkaatoo kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Paralelloogiraamota lama kamiyyuu",
+        "B": "Rog-sadoota lama kamiyyuu",
+        "C": "Rektaangiloota lama kamiyyuu",
+        "D": "Iskuweerota lama kamiyyuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Iskuweeronni lama kamiyyuu kofoonni keessaa isaanii hundi $90^{\\circ}$ fi reeshiyoon rogoota isaanii walqixa waan ta'aniif yeroo hunda walfakkaatoo (similar) dha.",
+      "foormulaa_ykn_seera": "Ulaagaa walfakkaatina danaalee (Similarity)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Danaa asii gadii keessatti $\\triangle ABC \\sim \\triangle PQR$ yoo ta'e, dheerinni $\\overline{PR}$ kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$20\\text{cm}$",
+        "B": "$24\\text{cm}$",
+        "C": "$28\\text{cm}$",
+        "D": "$30\\text{cm}$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$\\triangle ABC \\sim \\triangle PQR$ waan ta'eef: $\\frac{AB}{PQ} = \\frac{AC}{PR} \\implies \\frac{7}{14} = \\frac{12}{x} \\implies \\frac{1}{2} = \\frac{12}{x} \\implies x = 24\\text{cm}$.",
+      "foormulaa_ykn_seera": "$\\frac{AB}{PQ} = \\frac{BC}{QR} = \\frac{AC}{PR}$",
+      "madda_dabalataa": "suuraa_21"
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Mee $\\triangle DEF \\sim \\triangle GHJ$ haa ta'u. Yoo $\\frac{DE}{GH} = \\frac{EF}{HJ} = \\frac{DF}{GJ} = k$, naannawni $\\triangle DEF$, $P_1$ fi naannawni $\\triangle GHJ$, $P_2$ ta'e, hariiroo naannawa rog-sadoota lamaanii ilaalchisee sirrii kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$\\frac{P_1}{P_2} = k^2$",
+        "B": "$\\frac{1}{2}P_1 < P_2$",
+        "C": "$P_1 = 2P_2$",
+        "D": "$\\frac{P_1}{P_2} = k$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Reeshiyoon naannawa danaalee walfakkaatoo lamaanii reeshiyoo rogoota walgitanii ($k$) waliin walqixa.",
+      "foormulaa_ykn_seera": "$\\frac{P_1}{P_2} = k$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Mee $\\triangle STR \\sim \\triangle XYZ$ fi $\\frac{ST}{XY} = \\frac{TR}{YZ} = \\frac{SR}{XZ} = w$ haa jennu. Yoo bal'inni $\\triangle STR$, $A_1$ fi bal'inni $\\triangle XYZ$, $A_2$ ta'e, hariiroo bal'ina rog-sadoota lamaanii ilaalchisee sirrii kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$(\\frac{A_1}{A_2})^2 = 2w$",
+        "B": "$A_2 > A_1$",
+        "C": "$\\frac{A_1}{A_2} = w^2$",
+        "D": "$2A_1 = A_2$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Reeshiyoon bal'ina danaalee walfakkaatoo lamaanii iskuweerii reeshiyoo rogoota walgitanii ($w^2$) waliin walqixa.",
+      "foormulaa_ykn_seera": "$\\frac{A_1}{A_2} = w^2$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Safarri kofoota keessaa rogsadee asii gadii $2x^{\\circ}$, $4x^{\\circ}$ fi $6x^{\\circ}$ dha. Safarri kofa keessaa rogsadee kanaa inni guddaan meeqa ta'a?",
+      "filannoowwan": {
+        "A": "$90^{\\circ}$",
+        "B": "$75^{\\circ}$",
+        "C": "$60^{\\circ}$",
+        "D": "$30^{\\circ}$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Ida'amni kofoota keessaa rogsadee $180^{\\circ}$ dha: $2x + 4x + 6x = 180^{\\circ} \\implies 12x = 180^{\\circ} \\implies x = 15^{\\circ}$. Kofni inni guddaan $6x = 6(15^{\\circ}) = 90^{\\circ}$.",
+      "foormulaa_ykn_seera": "$\\alpha + \\beta + \\gamma = 180^{\\circ}$",
+      "madda_dabalataa": "suuraa_24"
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Danaa asii gadii irratti $BE \\parallel CD$, $s(\\angle BCD) = 50^{\\circ}$ fi $s(\\angle CDB) = 60^{\\circ}$ dha. $s(\\angle EBD)$ meeqa ta'a?",
+      "filannoowwan": {
+        "A": "$50^{\\circ}$",
+        "B": "$60^{\\circ}$",
+        "C": "$70^{\\circ}$",
+        "D": "$110^{\\circ}$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$BE \\parallel CD$ waan ta'eef, $\\angle EBD$ fi $\\angle CDB$ kofoota keessaa wal-jijjiirraa (alternate interior angles) sarara qaxxaamuraa $BD$ irratti uumamaniidha; kanaaf walqixa: $s(\\angle EBD) = s(\\angle CDB) = 60^{\\circ}$.",
+      "foormulaa_ykn_seera": "Kofoota keessaa wal-jijjiirraa (Alternate interior angles)",
+      "madda_dabalataa": "suuraa_25"
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "$\\triangle MNO$ asii gadii rogsadee kofa sirriidha. Rogoota $\\triangle MNO$ asii olitti kenname ilaalchisee sirrii kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$\\overline{MN}$ haayipootinasiidha.",
+        "B": "$\\overline{MO}$ haayipootinasiidha.",
+        "C": "$\\overline{MO}$ oleedha.",
+        "D": "$\\overline{NO}$ sarbiidha."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Rogsadee kofa sirrii $\\triangle MNO$ keessatti kofni sirriin ($90^{\\circ}$) $N$ irratti argama; rogni dheeraan fuuldura kofa $90^{\\circ}$ jiru $\\overline{MO}$ haayipootinasii (hypotenuse) jedhama.",
+      "foormulaa_ykn_seera": "Ti'ooramii Paayitaagoorasii (Hypotenuse)",
+      "madda_dabalataa": "suuraa_26"
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Lafti kuduraa dhaabuuf qophaa'e tokko bocaafi safara akka $\\triangle MNO$ asii gaditti kenname ($15\\text{m}, 8\\text{m}, 17\\text{m}$) qaba. Safara rogoota lafa kanaa irratti foormulaa $a^2 + b^2 = c^2$ fayyadamnee dhugaa argannuun akaakuun rogsadee $MNO$ maal ta'uu danda'a?",
+      "filannoowwan": {
+        "A": "Rogsadee ayisoosilasii",
+        "B": "Rogsadee ikulaateraalii",
+        "C": "Rogsadee obtiyuusii",
+        "D": "Rogsadee kofa sirrii"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "$a^2 + b^2 = 8^2 + 15^2 = 64 + 225 = 289$, fi $c^2 = 17^2 = 289$. $a^2 + b^2 = c^2$ dhugaa waan ta'eef rogsadichi rogsadee kofa sirrii (right-angled triangle) dha.",
+      "foormulaa_ykn_seera": "$a^2 + b^2 = c^2$",
+      "madda_dabalataa": "suuraa_27"
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Sararri qajeelaan tokkoofi geengoon tokko tuqaa lama irratti yoo walkiphan, sararri kun maal jedhama?",
+      "filannoowwan": {
+        "A": "Sarara sekaantii",
+        "B": "Sarara geengoo",
+        "C": "Sarara taanjentii",
+        "D": "Sarara koordii"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Sararri qajeelaan geengoo tuqaa lama irratti qaxxaamuree darbu sarara sekaantii (secant line) jedhama; tuqaa tokko irratti kan tuqu immoo taanjentii jedhama.",
+      "foormulaa_ykn_seera": "Hiika sarara sekaantii (Secant line)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Geengoo asii gadii irratti $O$ handhuura. $s(\\angle PQO) = 35^{\\circ}$ yoo ta'e, $s(\\angle POR)$ kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$90^{\\circ}$",
+        "B": "$70^{\\circ}$",
+        "C": "$45^{\\circ}$",
+        "D": "$35^{\\circ}$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$\\angle PQO$ kofa keessa marfamaa gooba $PR$ fuuldura jiru yoo ta'u, $\\angle POR$ immoo kofa handhuuraa gooba $PR$ fuuldura jiruudha. Kofni handhuuraa dachaa kofa keessa marfamaati: $s(\\angle POR) = 2 \\times 35^{\\circ} = 70^{\\circ}$.",
+      "foormulaa_ykn_seera": "$\\text{Kofa handhuuraa} = 2 \\times \\text{Kofa keessa marfamaa}$",
+      "madda_dabalataa": "suuraa_29"
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Danaa asii gadii irratti $\\angle ABC$ kofa keessa marfamaadha. $s(\\angle ABC) = 70^{\\circ}$ yoo ta'e, $s(\\overparen{AC})$ meeqa?",
+      "filannoowwan": {
+        "A": "$70^{\\circ}$",
+        "B": "$140^{\\circ}$",
+        "C": "$220^{\\circ}$",
+        "D": "$290^{\\circ}$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Safarri gooba (arc) kofa keessa marfamaan hammatamee dachaa kofa keessa marfamaati: $s(\\overparen{AC}) = 2 \\times s(\\angle ABC) = 2 \\times 70^{\\circ} = 140^{\\circ}$.",
+      "foormulaa_ykn_seera": "$s(\\overparen{AC}) = 2 \\cdot s(\\angle ABC)$",
+      "madda_dabalataa": "suuraa_30"
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Hoolaan tokko haada (foo'aa) dheerinni isaa $4\\text{m}$ ta'een iddoo marga dheedutti hidhame. Bal'inni guddaan hoolaan kun dheeduu danda'u hammami? ($\\pi = 3.14$ fayyadami)",
+      "filannoowwan": {
+        "A": "$100.48\\text{m}^2$",
+        "B": "$50.24\\text{m}^2$",
+        "C": "$25.12\\text{m}^2$",
+        "D": "$12.56\\text{m}^2$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Naannoon hoolaan dheeduu danda'u geengoo raadiyesii $r = 4\\text{m}$ qabu uuma: $A = \\pi r^2 = 3.14 \\times 4^2 = 3.14 \\times 16 = 50.24\\text{m}^2$.",
+      "foormulaa_ykn_seera": "$A = \\pi r^2$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Koonii asii gadii irratti hundaa'uun gaaffii isaa gadii deebisi. Kanneen armaan gadii keessaa qaamota koonichaa ilaalchisee sirrii kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Lakkoofsi 3 kan mul'isu varteeksii koonichaati.",
+        "B": "Lakkoofsi 4 kan mul'isu dirra cinaachaati.",
+        "C": "Lakkoofsi 1 kan mul'isu olee cinaachaati.",
+        "D": "Lakkoofsi 2 kan mul'isu olee koonichaati."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Danaa koonii irratti lakkoofsi $1$ sarara cinaachaa varteeksii fi naannoo bu'uuraa walqabsiisu waan ta'eef olee cinaachaa (slant height) agarsiisa.",
+      "foormulaa_ykn_seera": "Qaamota Koonii (Slant height $l$)",
+      "madda_dabalataa": "suuraa_32"
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Bal'ina dirraa piriizimii asii gadii ($l=9\\text{cm}, w=7\\text{cm}, h=12\\text{cm}$) kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$56\\text{cm}^2$",
+        "B": "$510\\text{cm}^2$",
+        "C": "$756\\text{cm}^2$",
+        "D": "$1512\\text{cm}^2$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Bal'ina dirra waliigalaa (Total Surface Area): $A_T = 2(lw + lh + wh) = 2(9\\times 7 + 9\\times 12 + 7\\times 12) = 2(63 + 108 + 84) = 2(255) = 510\\text{cm}^2$.",
+      "foormulaa_ykn_seera": "$A_T = 2(lw + lh + wh)$",
+      "madda_dabalataa": "suuraa_33"
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Carraan ta'umsaa, ta'iilee shakkii hinqabnee hammami?",
+      "filannoowwan": {
+        "A": "$3$",
+        "B": "$2$",
+        "C": "$1$",
+        "D": "$0$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Carraan ta'umsaa (probability) ta'ii mirkanaa'aa / shakkii hinqabnee (certain event) yeroo hunda $1$ ($100\\%$) dha.",
+      "foormulaa_ykn_seera": "$P(\\text{Certain Event}) = 1$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Danaan asii gaditti kenname siliindarii geengawaadha ($d=10\\text{cm}, h=14\\text{cm}$). Bal'ina dirra siliindarii kanaa kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$190\\pi\\text{cm}^2$",
+        "B": "$140\\pi\\text{cm}^2$",
+        "C": "$70\\pi\\text{cm}^2$",
+        "D": "$24\\pi\\text{cm}^2$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Diiyaameetiriin $d = 10\\text{cm} \\implies r = 5\\text{cm}$, olee $h = 14\\text{cm}$. Bal'ina dirra waliigalaa: $A_T = 2\\pi r^2 + 2\\pi rh = 2\\pi(5)^2 + 2\\pi(5)(14) = 50\\pi + 140\\pi = 190\\pi\\text{cm}^2$.",
+      "foormulaa_ykn_seera": "$A_T = 2\\pi r(r + h)$",
+      "madda_dabalataa": "suuraa_35"
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Qabee piriizimii rektaangulaawaa asii gaditti kennamee ($l=9\\text{cm}, w=8\\text{cm}, h=6\\text{cm}$) kan ta'e kami?",
+      "filannoowwan": {
+        "A": "$23\\text{cm}^3$",
+        "B": "$216\\text{cm}^3$",
+        "C": "$432\\text{cm}^3$",
+        "D": "$529\\text{cm}^3$"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "$V = l \\times w \\times h = 9\\text{cm} \\times 8\\text{cm} \\times 6\\text{cm} = 432\\text{cm}^3$.",
+      "foormulaa_ykn_seera": "$V = l \\times w \\times h$",
+      "madda_dabalataa": "suuraa_36"
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Boolli bishaanii kan bifa siliindarii geengawaa qabu tokko olee $9\\text{m}$ fi raadiyesii $4\\text{m}$ qaba. Boolli kun bishaan $\\text{m}^3$ hammamii qabachuu danda'a?",
+      "filannoowwan": {
+        "A": "$324\\pi\\text{m}^3$",
+        "B": "$144\\pi\\text{m}^3$",
+        "C": "$72\\pi\\text{m}^3$",
+        "D": "$36\\pi\\text{m}^3$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$V = \\pi r^2 h = \\pi (4)^2 (9) = \\pi \\times 16 \\times 9 = 144\\pi\\text{m}^3$.",
+      "foormulaa_ykn_seera": "$V = \\pi r^2 h$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Daayiin tokkoofi dinaarri tokko al-tokkotti yoo ol-darbataman carraan ta'umsaa daayiin lakkoofsa kophxiifi dinaarri fakkiin leencaa ol-garagaluu hammami?",
+      "filannoowwan": {
+        "A": "$\\frac{1}{4}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{2}{3}$"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Daayii irratti lakkoofsi kophxii $\\{1, 3, 5\\}$ waan ta'eef $P(\\text{kophxii}) = \\frac{3}{6} = \\frac{1}{2}$. Dinaara irratti $P(\\text{leencaa}) = \\frac{1}{2}$. Ta'iiwwan wal-hinqabanne waan ta'aniif: $P = \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$.",
+      "foormulaa_ykn_seera": "$P(A \\cap B) = P(A) \\times P(B)$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Gumii koorniyaa mana barumsa tokkoo miseensota $75$ qabu keessaa barattoonni dhiiraa $30$ dha. Dura bu'aa gumii kanaa filatamuuf miseensonni hundinuu carraa walqixaa yoo qabaatan, carraan dura buutuun shamarran keessaa filatamuu hammami?",
+      "filannoowwan": {
+        "A": "$\\frac{2}{5}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{5}{9}$",
+        "D": "$\\frac{3}{5}$"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Baay'ina shamarranii $= 75 - 30 = 45$. Carraan filatamuu shamarranii: $P(\\text{shamarran}) = \\frac{45}{75} = \\frac{3}{5}$.",
+      "foormulaa_ykn_seera": "$P(E) = \\frac{n(E)}{n(S)}$",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Magaalaa tokko keessatti sakatta'iinsa fayyaa namoota $1160$ irratti taasifameen namoota $29$ irratti vaayirasiin dhibee tiruu yoo mul'ate, carraan ta'uumsaa namni tokko miidhamaa dhibee kanaa ta'uu hammami?",
+      "filannoowwan": {
+        "A": "$0.02$",
+        "B": "$0.025$",
+        "C": "$2.05$",
+        "D": "$2.5$"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "$P(\\text{miidhamaa}) = \\frac{29}{1160} = \\frac{1}{40} = 0.025$.",
+      "foormulaa_ykn_seera": "$P(E) = \\frac{n(E)}{n(S)}$",
+      "madda_dabalataa": null
+    }
+  ]
+    }
