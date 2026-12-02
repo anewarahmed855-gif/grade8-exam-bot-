@@ -1,0 +1,488 @@
+{
+  "subject": "Saayinsii Waliigalaa",
+  "grade": 8,
+  "year": 2016,
+  "total_questions": 60,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Kanneen armaan gadii keessaa safartuwwan mala aadaatiin qaamolee fiizikaalaa safartamoo safaruuf gargaaran isaan kamidha?",
+      "options": { "A": "Madaala hangaa, ulee meetiraa, biikarii", "B": "Taakkuu, xaasaa, dhunduma, tarkaanfii", "C": "Siliindarii safaraa, sararatuu, teermoomeetira", "D": "Ulee meetiraa, kubbaayyaa, faana" },
+      "answer": "B",
+      "explanation": "Taakkuu, xaasaa, dhunduma fi tarkaanfiin safartuwwan aadaa (non-standard/traditional units) dheerina safaruuf oolaniidha.",
+      "rules_and_formulas": ["Safartuu aadaa = Taakkuu, xaasaa, dhunduma, tarkaanfii."]
+    },
+    {
+      "number": 2,
+      "question": "Maloota qorannoo saayinsawaa keessaa malli dhugummaa mala dhahiinsa tokkoo mirkaneessuuf raawwatamu isa kami?",
+      "options": { "A": "Yaada xumuraa kennuu", "B": "Daawwannaa", "C": "Yaalii gaggeessuu", "D": "Ragaa qaacceessuu" },
+      "answer": "C",
+      "explanation": "Yaalii (experiment) gaggeessuun haala to'atame keessatti tilmaama/mala dhahiinsa (hypothesis) qorachuun dhugummaa isaa mirkaneessa.",
+      "rules_and_formulas": ["Yaalii (Experiment) = Tilmaama/mala dhahiinsa qorachuuf/mirkaneessuuf oola."]
+    },
+    {
+      "number": 3,
+      "question": "Yuunitoota armaan gaditti kennaman keessaa yuunitoota safartamoo diriirfamoo kanneen ta'an isaan kamidha?",
+      "options": { "A": "m^3, s, kg/m^3", "B": "m^2, N, kg/m^3", "C": "s, m, A", "D": "m^3, s, A" },
+      "answer": "B",
+      "explanation": "Bal'inni (m^2), humna (N = kg·m/s^2) fi rukkini (kg/m^3) yuunitoota safartamoo diriirfamoo (derived units) ti. Meetira (m), sekondii (s) fi ampiyeer (A) bu'uuraadha.",
+      "rules_and_formulas": ["Bu'uuraa SI: m, kg, s, A, K, mol, cd.", "Diriirfamaa: m^2, m^3, N, kg/m^3."]
+    },
+    {
+      "number": 4,
+      "question": "10,000,000 m gara kiiloo meetiraatti yoo jijjiiramu isa kam ta'a?",
+      "options": { "A": "1 x 10^2 km", "B": "1 x 10^3 km", "C": "1 x 10^4 km", "D": "1 x 10^7 km" },
+      "answer": "C",
+      "explanation": "1 km = 1,000 m = 10^3 m. Kanaaf 10,000,000 m / 1,000 = 10,000 km = 1 x 10^4 km.",
+      "rules_and_formulas": ["km = m / 1,000", "10^7 / 10^3 = 10^4 km."]
+    },
+    {
+      "number": 5,
+      "question": "Siliindarii safaraa bishaan 50.00 cm^3 of keessaa qabu tokko keessa dhagaa xiqqaan yommuu buufamu qabeen bishaanichaa gara 75.00 cm^3 tti yoo kan dabalu ta'e qabeen dhagaa kanaa hammam ta'a?",
+      "options": { "A": "20.00 cm^3", "B": "25.00 cm^3", "C": "50.00 cm^3", "D": "75.00 cm^3" },
+      "answer": "B",
+      "explanation": "Qabeen dhagaa walcaalmaa bishaanii (volume displacement) irraa argama: 75.00 cm^3 - 50.00 cm^3 = 25.00 cm^3.",
+      "rules_and_formulas": ["V_dhagaa = V_dhuma - V_jalqaba"]
+    },
+    {
+      "number": 6,
+      "question": "Kanneen armaan gadii keessaa qaamolee safartamoo fiizikaalaa diriirfamoo ilaalchisee sirrii kan ta'e kami?",
+      "options": { "A": "Qaamolee fiizikaalaa bu'uuraa irraa shallaggiin kan argamaniidha", "B": "Qaamolee fiizikaalaa kallattiin safaramuu danda'aniidha", "C": "Yuunitoota bu'uuraa ofii isaanii kan qabaniidha", "D": "Qaamolee fiizikaalaa yuunitii malee ibsamaniidha" },
+      "answer": "A",
+      "explanation": "Qaamoleen diriirfamoo (derived quantities) walitti dhufeenya/shallaggii qaamolee bu'uuraa (akka dheerina, hanga, yeroo) irraa argamu.",
+      "rules_and_formulas": ["Derived quantity = Combination/calculation of fundamental quantities."]
+    },
+    {
+      "number": 7,
+      "question": "Kanneen armaan gadii keessaa chaarjii sadhatawaa pirootoonii kan ta'e kami?",
+      "options": { "A": "-1.602 x 10^-19 C", "B": "+1.602 x 10^-19 C", "C": "-1", "D": "0" },
+      "answer": "B",
+      "explanation": "Chaargiin pirootoonii poozatiivii ta'ee +1.602 x 10^-19 Coulombs (C) dha (chaargii sadhatawaa/elementary charge).",
+      "rules_and_formulas": ["e = 1.602 x 10^-19 C", "Pirootoonii = +1.602 x 10^-19 C; Elektiroonii = -1.602 x 10^-19 C."]
+    },
+    {
+      "number": 8,
+      "question": "Kutaalee qaama atoomii keessaa niwukilasii ilaalchisee sirrii kan ta'e kami? Niwukilasiin...",
+      "options": { "A": "qaama atoomii bakka bal'aa qabatee argamuudha", "B": "qaama atoomii hanga baay'ee xiqqaa qabuudha", "C": "qaama atoomii bakka hangi atoomii itti kuufamee argamuudha", "D": "qaama atoomii suudoo chaarjii negaativii of keessaa qabuudha" },
+      "answer": "C",
+      "explanation": "Niwukilasiin giddugala atoomii xiqqaadha; pirootoonotaa fi niwutiroonota of keessaa waan qabuuf hangi atoomii walakkaa caalu achitti kuufama.",
+      "rules_and_formulas": ["Hangi atoomii = Hanga pirootoonotaa + Hanga niwutiroonotaa (niwukilasii keessatti)."]
+    },
+    {
+      "number": 9,
+      "question": "Lakkoofsa atoomawaa ilaalchisee sirrii kan ta'e kamidha? Lakkoofsi atoomawaa...",
+      "options": { "A": "lakkoofsa pirootoonota niwukilasii atoomii keessatti argamaniiti", "B": "lakkoofsa niwutiroonota niwukilasii atoomii keessatti argamaniiti", "C": "ida'ama lakkoofsa pirootoonotaafi niwutiroonota atoomiiti", "D": "ida'ama lakkoofsa elektiroonotaafi pirootoonota atoomiiti" },
+      "answer": "A",
+      "explanation": "Lakkoofsi atoomawaa (Atomic number, Z) lakkoofsa pirootoonota niwukilasii keessa jiraniiti (atoomii geengoo/neutral keessatti Z = p = e).",
+      "rules_and_formulas": ["Z = Lakkoofsa pirootoonotaa (p)", "Mass number (A) = p + n"]
+    },
+    {
+      "number": 10,
+      "question": "Atoomiin lakkoofsa atoomawaa 17 fi lakkoofsa hangaa 35 qabu lakkoofsi elektiroonotaa, pirootoonotaafi niwutiroonota isaa walduraa duubaan isa kam ta'a?",
+      "options": { "A": "17, 18 fi 18", "B": "17, 17 fi 17", "C": "17, 17 fi 18", "D": "18, 17 fi 18" },
+      "answer": "C",
+      "explanation": "Pirootoonii = 17, Elektiroonii (atoomii dhaabbataa) = 17, Niwutiroonii = 35 - 17 = 18. Kanaaf 17, 17 fi 18.",
+      "rules_and_formulas": ["p = Z = 17", "e = 17", "n = A - Z = 35 - 17 = 18"]
+    },
+    {
+      "number": 11,
+      "question": "Danaawwan armaan gadii keessaa danaan modeelii atoomii haayidiroojiinii (H) bakka bu'u isa kamidha?",
+      "options": { "A": "Pirootonii 1 fi elektiroonii 1 (niwutiroonii malee)", "B": "Pirootonii 2 fi elektiroonii 2", "C": "Pirootonii 6 fi elektiroonii 6", "D": "Pirootonii 1 fi niwutiroonii 1" },
+      "answer": "A",
+      "explanation": "Atominii haayidiroojiinii (1H) lakkoofsa atoomawaa 1 qaba; niwukilasii keessa pirootonii 1 fi naannoo isaatti elektiroonii 1 qaba.",
+      "rules_and_formulas": ["Haayidiroojiinii (H): Z = 1 -> p = 1, e = 1, n = 0."]
+    },
+    {
+      "number": 12,
+      "question": "Kompaawundoonni wantoota lubbu qabeeyyii irraa maddaniifi kaarboonii of keessaa qaban maal jedhamu?",
+      "options": { "A": "Orgaanikii", "B": "Inorkaanikii", "C": "Ashaboolee", "D": "Beezota" },
+      "answer": "A",
+      "explanation": "Kompaawundoonni kaarboonii (baay'inaan haayidiroojiinii wajjin) of keessaa qabanii fi lubbu qabeeyyii wajjin walqabatan kompaawundoota orgaanikii jedhamu.",
+      "rules_and_formulas": ["Kompaawundii kaarboonii orgaanikii = C + H (akkasumas O, N, kkf)."]
+    },
+    {
+      "number": 13,
+      "question": "Foormulaan keemikaalaa alkiinii kaarboonii shan qabu isa kamidha?",
+      "options": { "A": "C5H12", "B": "C5H8", "C": "C3H6", "D": "C5H10" },
+      "answer": "D",
+      "explanation": "Foormulaan waliigalaa alkiinii CnH2n dha. Kaarboonii n = 5 yoo ta'e, haayidiroojiiniin 2(5) = 10 ta'a -> C5H10 (Pentiinii).",
+      "rules_and_formulas": ["Alkiinii: CnH2n", "n = 5 -> C5H10."]
+    },
+    {
+      "number": 14,
+      "question": "Moggaasni maqaa sirrii 'HNO2' isa kamidha?",
+      "options": { "A": "Naayitiras asiidii", "B": "Naayitiriik asiidii", "C": "Naayitiraayit asiidii", "D": "Naayitireet asiidii" },
+      "answer": "A",
+      "explanation": "HNO2 naayitiras asiidii (Nitrous acid) jedhama; HNO3 ammoo naayitiriik asiidii (Nitric acid) jedhama.",
+      "rules_and_formulas": ["HNO2 = Naayitiras asiidii", "HNO3 = Naayitiriik asiidii."]
+    },
+    {
+      "number": 15,
+      "question": "Hiika walnyaatiinsa hinbaabsawaa kan ta'e kami? Walnyaatiinsa...",
+      "options": { "A": "sibiilotaafi sibiilaloota gidduutti gaggeeffamuudha", "B": "sibiilotaafi oksijiinii gidduutti gaggeeffamuudha", "C": "asiidiifi beezii gidduutti gaggeeffamuudha", "D": "asiidiifi kaarboneetota gidduutti gaggeeffamuudha" },
+      "answer": "C",
+      "explanation": "Walnyaatiinsi hinbaabsawaa (Neutralization reaction) asiidii fi beezii walitti dhufuun ashaboo fi bishaan uumuudha.",
+      "rules_and_formulas": ["Asiidii + Beezii -> Ashaboo + Bishaan."]
+    },
+    {
+      "number": 16,
+      "question": "Kanneen armaan gadii keessaa yommuu asiidotaatti fayyadamnu godhamuu kan hin qabne kami?",
+      "options": { "A": "Golgituu ijaatti fayyadamuu", "B": "Kootii laaboraatoorii uffachuu", "C": "Gilaavii harkaa kaawwachuu", "D": "Bishaan asiidiitti naquu" },
+      "answer": "D",
+      "explanation": "Asiida bulchuu yeroo barbaannu bishaan asiidiitti naquu hin qabnu (faca'uu/boba'uu danda'a); yeroo hunda asiida suuta bishaanitti dabaluu qabna.",
+      "rules_and_formulas": ["Seera of eeggannoo: Asiida gara bishaanitti naqi (Add acid to water, not water to acid)."]
+    },
+    {
+      "number": 17,
+      "question": "Kanneen armaan gadii keessaa oksaayidii bu'uuraa/beezawaa kan ta'e kami?",
+      "options": { "A": "SO3", "B": "P2O5", "C": "Na2O", "D": "N2O5" },
+      "answer": "C",
+      "explanation": "Na2O oksaayidii sibiilaa (soodiyem oksaayidii) waan ta'eef oksaayidii beezawaa/bu'uuraati; SO3, P2O5, N2O5 oksaayidota sibiilalootaa (asiidawaa) ti.",
+      "rules_and_formulas": ["Oksaayidii sibiilaa = Beezawaa; Oksaayidii sibiilallee = Asiidawaa."]
+    },
+    {
+      "number": 18,
+      "question": "Bulbula maaginiziyem oksaayidii riibanii maagniziyemii qilleensa keessatti gubate irraa uumame keessa waraqaan liitimasii diimaan yoommuu cuubamu halluun liitimasichaa gara cuquliisaatti jijjiirama. Kun maal agarsiisa?",
+      "options": { "A": "oksaayidii beezawaa ta'uu isaatii agarsiisa", "B": "oksaayidii asiidawaa ta'uu isaatii agarsiisa", "C": "oksaayidii giddumaaleessaa ta'uu isaatii agarsiisa", "D": "oksaayidii sibiilalawaa ta'uu isaatii agarsiisa" },
+      "answer": "A",
+      "explanation": "Waraqaan liitimasii diimaan gara cuquliisaatti jijjiiramuun bulbulichi beezawaa ta'uu agarsiisa (MgO + H2O -> Mg(OH)2).",
+      "rules_and_formulas": ["Beezii -> Liitimasii diimaa gara cuquliisaa jijjiira."]
+    },
+    {
+      "number": 19,
+      "question": "Bulbuloota adda addaa lama, NH3 fi HCl ujumoolee yaalii adda addaa keessa jiranitti cophni finoolfitaaliinii muuraasni osoo dabalarree jijjiiramni halluu agarsiisicha bulbuloota NH3 fi HCl keessatti mul'atu walduraa duubaan isa kami ta'a?",
+      "options": { "A": "Piinkiifi diimaa", "B": "Cuquliisaafi diimaa", "C": "Diimaafi cuquliisa", "D": "Piinkiifi halluu dhabee" },
+      "answer": "D",
+      "explanation": "Finoolfitaaliiniin (Phenolphthalein) bulbuloota beezawaa (akka NH3) keessatti piinkii/diimaa-piinkii ta'a; asiidii (akka HCl) keessatti halluu hin qabu (halluu dhabee/colorless).",
+      "rules_and_formulas": ["Finoolfitaaliinii + Beezii -> Piinkii; Finoolfitaaliinii + Asiidii -> Halluu hin qabu."]
+    },
+    {
+      "number": 20,
+      "question": "Kanneen armaan gadii keessaa dalagaa sirna integumentarii namaa kan hin taane kami?",
+      "options": { "A": "Teempreechara qaamaa too'achuu", "B": "Garee vaayitaaminoota 'B' oomishuu", "C": "Qaama miiraa ta'uun tajaajiluu", "D": "Qaama irraa balaa ittisuu" },
+      "answer": "B",
+      "explanation": "Gogaan (sirni integumentarii) ifa aduu irraa Vaayitaamin D oomisha, teempreechara to'ata, miira dhaga'a fi qaama eega; Vaayitaamin B oomishuun dalagaa isaa miti.",
+      "rules_and_formulas": ["Gogaa -> Vaayitaamin D, eegumsa, teempreechara, qaama miiraa."]
+    },
+    {
+      "number": 21,
+      "question": "Kanneen armaan gadii keessaa caama sirna integumentarii namaa kan ta'e kami?",
+      "options": { "A": "Tiruu", "B": "Rajiijii", "C": "Xannacha zayitaa", "D": "Afuuffee qilleensaa" },
+      "answer": "C",
+      "explanation": "Xannachi zayitaa (sebaceous gland) fi xannachi dafqaa qaamolee sirna integumentarii (gogaa) ti.",
+      "rules_and_formulas": ["Sirna integumentarii = Gogaa, rifeensa, qeensa, xannacha dafqaa fi zayitaa."]
+    },
+    {
+      "number": 22,
+      "question": "Kanneen armaan gadii keessaa dalagaa sirna lafee guutuu namaa kan ta'e kami?",
+      "options": { "A": "Teempreechara qaamaa to'achuu", "B": "Oksijiinii qaamotaaf dhiheessuu", "C": "Dhahannaa onnee gargaaruu", "D": "Seelota dhiigaa oomishuu" },
+      "answer": "D",
+      "explanation": "Dhiichisni lafee (bone marrow) seelota dhiigaa diimaa, adii fi pilaatileetota oomisha; lafeen qaamaaf deeggarsaafi eegumsas kenna.",
+      "rules_and_formulas": ["Sirna lafee -> Deeggarsa, eegumsa, oomisha seelota dhiigaa, kuusa albuuda calcium/phosphorus."]
+    },
+    {
+      "number": 23,
+      "question": "Gosoota ilkaan namaa armaan gadii keessaa fiixee qaramaa kan qabu ta'ee nyaata tarsaasuufi uruuf kan oolu kami?",
+      "options": { "A": "A'oo", "B": "Ilkaan duree", "C": "Qarriffaa", "D": "Daadee" },
+      "answer": "C",
+      "explanation": "Qarriffaan (Canines) fiixee qaramaa qaba; nyaata (keessattuu foon/wantoota ciccitaa) uruufi tarsaasuuf gargaara.",
+      "rules_and_formulas": ["Ilkaan duree (Incisors) = Muruu; Qarriffaa (Canines) = Uruu/tarsaasuu; A'oo/Daadee = Daakuu."]
+    },
+    {
+      "number": 24,
+      "question": "Caasaalee armaan gadii keessaa caasaa sirna hargansuu namaa kan ta'e kami?",
+      "options": { "A": "Saanduqa sagalee", "B": "Isoofagasii", "C": "Buubbuu", "D": "Rajiijii" },
+      "answer": "A",
+      "explanation": "Saanduqi sagalee (larynx), funyaan, faarinksii, tiraakiyaa fi somba caasaalee sirna hargansuuti. Isoofagasiin sirna bullaa'insaati.",
+      "rules_and_formulas": ["Sirna hargansuu = Funyaan, saanduqa sagalee (larynx), tiraakiyaa, somba."]
+    },
+    {
+      "number": 25,
+      "question": "Sirnoota namaa armaan gadii keessaa qilleensi qulqulluun somba akka gahu kan taasisuufi oksijiinii qaamotaaf kan dhiheessu kami?",
+      "options": { "A": "Sirna marsaa dhiigaa", "B": "Sirna maashaa", "C": "Sirna hargansuu", "D": "Sirna bullaa'insaa" },
+      "answer": "C",
+      "explanation": "Sirni hargansuu (respiratory system) qilleensa somba keessa galchee waljijjiirraa gaasotaa (O2 fi CO2) gaggeessa.",
+      "rules_and_formulas": ["Sirna hargansuu = Qilleensa somba geessuu fi waljijjiirraa gaasotaa."]
+    },
+    {
+      "number": 26,
+      "question": "Filannoowwan armaan gadii keessaa caasaalee sirna marsaa dhiigaa namaa kan of keessatti hammate kami?",
+      "options": { "A": "Onnee, tiruu, ujummoolee dhiigaa", "B": "Onnee, dhiiga, ujummoolee dhiigaa", "C": "Onnee, dhiiga, ujummoolee fincaanii", "D": "Onnee, kalee, ujummoolee dhiigaa" },
+      "answer": "B",
+      "explanation": "Sirni marsaa dhiigaa (circulatory system) onnee, dhiiga fi ujummoolee dhiigaa (arterii, veenii, kaappilaarii) of keessaa qaba.",
+      "rules_and_formulas": ["Marsaa dhiigaa = Onnee + Dhiiga + Ujummoolee dhiigaa."]
+    },
+    {
+      "number": 27,
+      "question": "Kanneen armaan gadii keessaa qaamni namaa yoo madaa'e dhiiga kan ittisuu/walitti qabuuf kan oolu kami?",
+      "options": { "A": "Seelota dhiigaa diimaa", "B": "Seelota dhiigaa adii", "C": "Pilaazmaa dhiigaa", "D": "Pilaatileetota" },
+      "answer": "D",
+      "explanation": "Pilaatileetoonni (platelets/thrombocytes) yeroo madaa'u dhiiga qabee/ittoo (clotting) uumuun dhiiga ba'uu ittisu.",
+      "rules_and_formulas": ["Pilaatileetota = Dhiiga qabuu/ittisuu; RBC = Oksijiinii; WBC = Dhukkuba ittisu."]
+    },
+    {
+      "number": 28,
+      "question": "Caasaalee sirna wal-hormaata namaa armaan gadii keessaa caasaa wal-hormaata dhiiraa kan ta'e kami?",
+      "options": { "A": "Vaas-diifaransii", "B": "Ujummoo oovaarii", "C": "Gadaamessa", "D": "Buqushaa" },
+      "answer": "A",
+      "explanation": "Vaas-diifaransii (vas deferens) caasaa wal-hormaata dhiiraati; ujummoo oovaarii, gadaamessi fi buqushaan kan dhalaati.",
+      "rules_and_formulas": ["Dhiira = Teestisii, vaas-diifaransii; Dhalaa = Oovaarii, ujummoo oovaarii, gadaamessa."]
+    },
+    {
+      "number": 29,
+      "question": "Amaloota armaan gadii keessaa amalli saal-lammeessoo dubartii irratti mul'atu kami?",
+      "options": { "A": "Sagaleen furdachuu", "B": "Qomaafi gateettiin bal'achuu", "C": "Mo'oofi luqqeettuun bal'achuu", "D": "Maashaaleen guddachuu" },
+      "answer": "C",
+      "explanation": "Yeroo bilchinaa (puberty) dubartoota irratti mudhii/mo'oo fi luqqeettuun bal'achuu fi harma guddatuun amala saal-lammeessoo (secondary sexual characteristic) ti.",
+      "rules_and_formulas": ["Dubartii = Mo'oo/luqqeettuu bal'achuu; Dhiira = Sagalee furdachuu, gateettii bal'achuu."]
+    },
+    {
+      "number": 30,
+      "question": "Dhukkuboota sirna wal-hormaata namaa armaan gadii keessaa baakteeriyaa Heemoofilas dukreevii jedhamuun kan dhufu kami?",
+      "options": { "A": "Cophxoo", "B": "Shiifilii", "C": "Fanxoo", "D": "Kilaamiidiyaa" },
+      "answer": "C",
+      "explanation": "Fanxoo (Chancroid) dhukkuba wal-quunnamtii saalaatiin dabru kan baakteeriyaa Haemophilus ducreyi jedhamuun dhufuudha.",
+      "rules_and_formulas": ["Haemophilus ducreyi -> Fanxoo (Chancroid)."]
+    },
+    {
+      "number": 31,
+      "question": "Caasaalee armaan gadii keessaa bakki fartilaayizeeshiniin sirrii itti gaggeeffamu kami?",
+      "options": { "A": "Oovaarii", "B": "Gadaamessa", "C": "Ujummoo oovaarii", "D": "Buqushaa" },
+      "answer": "C",
+      "explanation": "Wal-qunamtiin ispeermii fi hanqaaquu (fertilization) iddoo baay'ee ujummoo oovaarii (fallopian tube/oviduct) keessatti gaggeeffama.",
+      "rules_and_formulas": ["Fartilaayizeeshinii = Ujummoo oovaarii keessatti."]
+    },
+    {
+      "number": 32,
+      "question": "Kan armaan gadii keessaa saaphuphee soorataa, funcaa soorataa adda taasisu kami? Saaphupheen soorataa...",
+      "options": { "A": "hariiroo soorataa walxaxaa ta'eedha", "B": "tartiiba hariiroo soorataa salphaa ta'eedha", "C": "hariiroo soorataa qabatamaan lafarratti hin argamneedha", "D": "adeemsa orgaanizimiin tokko gosa nyaataa tokko qofa sooratuudha" },
+      "answer": "A",
+      "explanation": "Saaphupheen soorataa (Food web) funcaawwan soorataa (food chains) hedduu walitti hidhamanii walxaxaa ta'aniidha.",
+      "rules_and_formulas": ["Funcaa soorataa = Tartiiba qajeelaa/salphaa; Saaphuphee soorataa = Walitti hidhamiinsa funcaawwanii walxaxaa."]
+    },
+    {
+      "number": 33,
+      "question": "Himoota armaan gadii keessaa ga'ee marsaan wantootaa qabu kan ibsu kami? Marsaan wantootaa...",
+      "options": { "A": "sirnakkoo keessatti anniisaan kallattii tokko qofaan akka yaa'u taasisa", "B": "anniisaan bifa gubama soorataafi hoo'aatiin akka baraaxa'uu taasisa", "C": "anniisaan gulantaa soorataa itti aanuutti yoo darbu akka dabalu taasisa", "D": "lubbu-qabeeyyiin itti fufiinsaan akka jiraatan taasisa" },
+      "answer": "D",
+      "explanation": "Marsaan wantootaa (akka bishaanii, kaarboonii, naaytroojiinii) wantoota barbaachisoo irra deebi'uun naannessuun lubbu-qabeeyyiin akka jiraatan taasisa.",
+      "rules_and_formulas": ["Wantoonni ni marsu; Anniisaan kallattii tokkoon yaa'ee ni hir'ata."]
+    },
+    {
+      "number": 34,
+      "question": "Gosoota biyyee armaan gadii keessaa bishaan of keessa dabarsuun gadaanaa kan ta'e kami?",
+      "options": { "A": "Biyyee suphee", "B": "Biyyee cirrachaa", "C": "Biyyee soondii", "D": "Biyyee Giraavilii" },
+      "answer": "A",
+      "explanation": "Biyyeen suphee (clay) suudoowwan baay'ee xixiqqoo fi walitti dhiyaatan waan qabuuf bishaan dabarsee dabarsuun isaa baay'ee gadaanaadha (bishaan qabata).",
+      "rules_and_formulas": ["Dabarsoo bishaanii: Cirracha/Giraavilii > Soondii > Suphee."]
+    },
+    {
+      "number": 35,
+      "question": "Kanneen armaan gadii keessaa tooftaa kunuunsa biyyee kan ta'e kami?",
+      "options": { "A": "Lafa qonnaa tokko irratti gosa midhaanii tokko irra deddeebiin facaasuu", "B": "Qarmii midhaanii lafa qonnaa irraa gubuu", "C": "Kallattii bubbeen bubbisuun mukkeen muruu", "D": "Lafa olka'aa dalga qotuu" },
+      "answer": "D",
+      "explanation": "Lafa gaaraa/olka'aa dalga qotuun (contour plowing) lolaa fi harama biyyee hir'isa.",
+      "rules_and_formulas": ["Kunuunsa biyyee = Dalga qotuu, daagaa, biqiltuu, midhaan waljijjiiruu."]
+    },
+    {
+      "number": 36,
+      "question": "Wal-nyaatinsa keemikaalaa seelotaa keessatti kan qooda fudhatuufi seelotaa ijaaruufi diiguun kan fayyadu kami?",
+      "options": { "A": "Albuudota", "B": "Bishaan", "C": "Dhiiga", "D": "Afuuffee" },
+      "answer": "B",
+      "explanation": "Bishaan wal-nyaatinsa keemikaalaa seelota keessatti gaggeeffamuuf (hydrolysis, metabolism, geejjiba) bu'uuraadha.",
+      "rules_and_formulas": ["Bishaan = Waliigaltee/wal-nyaatinsa keemikaalaa seelotaa fi geejjiba qaamaa."]
+    },
+    {
+      "number": 37,
+      "question": "Baqqaanni Ozoonii haphachuun xiyya ifa aduu humna guddaa dacheetti gadi dabarsuun dhiibbaa faalama kamiin dhufuu danda'a?",
+      "options": { "A": "Faalama bishaanii", "B": "Faalama biyyee", "C": "Faalama qilleensaa", "D": "Faalama soorataa" },
+      "answer": "C",
+      "explanation": "Faalamni qilleensaa (keessattuu CFCs) baqqana ozoonii atmoosfeerii keessaa miidhuun xiyya UV dacheetti dabarsa.",
+      "rules_and_formulas": ["Faalama qilleensaa (CFCs) -> Hir'achuu/miidhamuu baqqana ozoonii."]
+    },
+    {
+      "number": 38,
+      "question": "Kan armaan gadii keessaa dabaluu ho'insa addunyaatiif sababa ta'uu kan danda'u kami?",
+      "options": { "A": "Biqiltoonni magarisni heddummiinaan dhaabbachuu", "B": "Bokkaan hedduummaachuufi dhiqamni biyyee babal'achuu", "C": "Baay'inni uummataa dabaluufi babal'ina magaalotaa", "D": "Ifti aduu gaasota mana magariisaan xuuxamuu" },
+      "answer": "C",
+      "explanation": "Baay'inni ummataa fi babal'inni magaalaa gaaffii anniisaa, geejjibaa, warshaa fi manc'ina bosonaa dabaluun CO2 fi hoo'a addunyaa ol kaasa.",
+      "rules_and_formulas": ["Babal'ina magaalaa/oomisha/manc'ina bosonaa -> CO2 dabala -> Hoo'a addunyaa dabala."]
+    },
+    {
+      "number": 39,
+      "question": "Kan armaan gadii keessaa hamma CO2 gara atmoosfeeriitti gadi lakkifamu hir'isuuf kan oolu kami?",
+      "options": { "A": "Madda anniisaa akka soolaariifi bubbee fayyadamuu", "B": "Xuraawaa manaa gara lageeniitti gadi lakkiisuu", "C": "Boba'aafi dhagaa cilee gargaaramuu", "D": "Gubama bosonaa babal'isuu" },
+      "answer": "A",
+      "explanation": "Annisaa soolaarii fi bubbee fayyadamuun boba'aa foosiilii gubuu hir'isuun ba'ii CO2 gara atmoosfeeriitti gadi lakkifamu xiqqeessa.",
+      "rules_and_formulas": ["Soolaar/Bubbee -> CO2 xiqqaa; Boba'aa foosiilii/Dhagaa cilee -> CO2 guddaa."]
+    },
+    {
+      "number": 40,
+      "question": "Hawaasa baayoloojikaalaa mukkeen gurguddoon dhuunfatameefi orgaaniizimoota hedduu ta'an kan of keessatti hammatu isa kami?",
+      "options": { "A": "Nyaattota", "B": "Bineensota", "C": "Bosona", "D": "Baayoomaasii" },
+      "answer": "C",
+      "explanation": "Bosonni (forest) hawaasa lubbu-qabeeyyii mukkeen gurguddaan uwwifamee fi bineensota, ilbiisotaa fi biqiltoota baay'ee of keessatti qabudha.",
+      "rules_and_formulas": ["Bosona = Hawaasa baayoloojikaalaa mukkeen gurguddaan uwwifame."]
+    },
+    {
+      "number": 41,
+      "question": "Himoota armaan gadii keessaa faayidaa biqiltootaa kan hin ibsine kami?",
+      "options": { "A": "Bidoollee bineensota ta'uun tajaajila", "B": "Hamma CO2 atmoosfeerii keessa jiru dabala", "C": "Dhiqama biyyee hir'isuun gabbina biyyee eega", "D": "Meeshaalee manaa tolchuufi qorichummaaf oola" },
+      "answer": "B",
+      "explanation": "Biqiltoonni fotosinteesisii keessatti CO2 ni xuuxu malee hin dabalan; oksijiinii gadi lakkisu.",
+      "rules_and_formulas": ["Fotosinteesisii: CO2 + H2O + Iftaa -> Soorata + O2."]
+    },
+    {
+      "number": 42,
+      "question": "Gochaalee dhala namaa armaan gadii keessaa manca'ina bosonaa kan fidu kami?",
+      "options": { "A": "Mala jallisiitiin kuduraaleefi fuduraalee oomishuu", "B": "Anniisaa bubbeefi ji'ootermaalii fayyadamuu", "C": "Lafa qonnaa babal'isuuf bosona ciruufi gubuu", "D": "Biqiltoota heddumminaan dhaabuu" },
+      "answer": "C",
+      "explanation": "Lafa qonnaa ykn qubsumaa babal'isuuf bosona ciruu fi gubuun manca'ina bosonaa (deforestation) fida.",
+      "rules_and_formulas": ["Bosona ciruu/gubuu = Manc'ina bosonaa."]
+    },
+    {
+      "number": 43,
+      "question": "Tooftaalee kunuunsa heddummina lubbu-qabeeyyii armaan gadii keessaa fakkeenya kunuunsa iddoo jiraataniin alatti ta'e (ex-situ conservation) kami?",
+      "options": { "A": "Paarkii biyyaalessaa", "B": "Sanyii kuusuu", "C": "Bakka waaqeffannaa", "D": "Bosonaafi haroo" },
+      "answer": "B",
+      "explanation": "Sanyii kuusuu (seed bank / gene bank) ykn zuu keessatti eeguun kunuunsa iddoo uumamaa isaaniin alatti (ex-situ) taasifamudha; paarkii fi bosona kunuunsuun in-situ dha.",
+      "rules_and_formulas": ["In-situ = Bakka uumamaa (paarkii, bosona); Ex-situ = Bakka uumamaan alatti (baankii sanyii, zuu)."]
+    },
+    {
+      "number": 44,
+      "question": "Pilaanetoota sirna soolaarii keessatti argaman qofa kan of keessatti hammatu kami?",
+      "options": { "A": "Meerkurii, Veenusiifi Eeris", "B": "Lafa, Maarsiifi Haawmiyaa", "C": "Makmakee, Eerisiifi Neeptuunii", "D": "Saatarnii, Yuuraanusiifi Neeptuunii" },
+      "answer": "D",
+      "explanation": "Saatarnii, Yuuraanusii fi Neeptuunii pilaanetoota sirna soolaarii keessa jiraniidha (Eeris, Haawmiyaa, Makmakee dwarf planets ti).",
+      "rules_and_formulas": ["Pilaanetoota 8: Meerkurii, Veenusii, Lafa, Maarsii, Juuppitara, Saatarnii, Yuuraanusii, Neeptuunii."]
+    },
+    {
+      "number": 45,
+      "question": "Pilaaneetiin aduutti aantee argamtu kami?",
+      "options": { "A": "Meerkurii", "B": "Maarsii", "C": "Veenusii", "D": "Neeptuunii" },
+      "answer": "A",
+      "explanation": "Meerkuriin pilaaneetii aduutti hunda caalaa dhiyaattee (1ffaa) argamtuudha.",
+      "rules_and_formulas": ["Aduutti dhihoo irraa gara fagootti: Meerkurii, Veenusii, Lafa, Maarsii, Juuppitara, Saatarnii, Yuuraanusii, Neeptuunii."]
+    },
+    {
+      "number": 46,
+      "question": "Kanneen armaan gadii keessaa saatalaayitii uumamaa ta'ee kan lafa marsu isa kami?",
+      "options": { "A": "Urjii", "B": "Addeessa", "C": "Aduu", "D": "Saatalaayitii fakkii lafaa kaasu" },
+      "answer": "B",
+      "explanation": "Addeessi (Moon) saatalaayitii uumamaa (natural satellite) lafa marsuudha.",
+      "rules_and_formulas": ["Saatalaayitii uumamaa lafaa = Addeessa."]
+    },
+    {
+      "number": 47,
+      "question": "Sochii saatalaayitootaafi pilaaneetotaa ilaalchisee kan sirrii ta'e kami?",
+      "options": { "A": "Pilaaneetonniifi saatalaayitonni lafatti marsu", "B": "Pilaaneetonniifi saatalaayitonni aduutti marsu", "C": "Pilaaneetonni aduu yoo marsan saatalaayitonni lafatti marsu", "D": "Pilaaneetonni lafatti yoo marsan saatalaayitonni aduutti marsu" },
+      "answer": "C",
+      "explanation": "Pilaaneetonni aduu marsu; saatalaayitonni uumamaa (akka addeessaa) pilaaneetota (akka lafaa) marsu.",
+      "rules_and_formulas": ["Pilaaneetii -> Aduu marsa; Saatalaayitii -> Pilaaneetii marsa."]
+    },
+    {
+      "number": 48,
+      "question": "Pilaaneetota armaan gadii keessaa baay'ee guddaa kan ta'e kami?",
+      "options": { "A": "Juuppitara", "B": "Veenusii", "C": "Lafa", "D": "Saatarnii" },
+      "answer": "A",
+      "explanation": "Juuppitarri (Jupiter) pilaaneetota sirna soolaarii keessaa hangaa fi qabeen hunda caalaa guddaadha.",
+      "rules_and_formulas": ["Pilaaneetii hunda caalaa guddaa = Juuppitara."]
+    },
+    {
+      "number": 49,
+      "question": "Amaloota addaa lafti qabu keessaa kan sirrii hin taane kami?",
+      "options": { "A": "Lubbu qabeeyyiif mijachuu", "B": "Bishaan faalkaa tokkoon jiraachuu", "C": "Atmoosfeerii yabbuu qabaachuu", "D": "Addeessa uumamaa tokko qabaachuu" },
+      "answer": "B",
+      "explanation": "Lafa irratti bishaan faalkaa sadeenuu (jajjaboo/cabbii, dhangala'oo, gaasii/hurka) keessatti argama; faalkaa tokkoon qofa miti.",
+      "rules_and_formulas": ["Bishaan lafaa = Jajjaboo + Dhangala'oo + Gaasii."]
+    },
+    {
+      "number": 50,
+      "question": "Lafti jireenyaaf mijattuu kan ishee taasise keessaa kan sirrii hin taane kami?",
+      "options": { "A": "Qilleensa mijataa qabaachuu", "B": "Baay'inaan Oksijiinii qabaachuu", "C": "Baay'inaan Naayitiroojiinii qabaachuu", "D": "Bishaan dhangala'aa qabaachuu" },
+      "answer": "B",
+      "explanation": "Atmoosfeeriin lafaa baay'inaan Naayitiroojiinii (~78%) qaba; Oksijiiniin (~21%) lammaffaadha.",
+      "rules_and_formulas": ["Atmoosfeerii lafaa: Naayitiroojiinii ~78%, Oksijiinii ~21%."]
+    },
+    {
+      "number": 51,
+      "question": "Madda ifa uumamaa kan ta'e kami?",
+      "options": { "A": "ibidda", "B": "aduu", "C": "ampuulii", "D": "tirikaa" },
+      "answer": "B",
+      "explanation": "Aduun madda ifa uumamaa guddaadha; ampuuliin, tirikaan fi ibiddi namtolchee/uumamaa garuu aduun madda ifa uumamaa ijoodha.",
+      "rules_and_formulas": ["Madda ifa uumamaa = Aduu, urjiiwwan."]
+    },
+    {
+      "number": 52,
+      "question": "Xiyya ifa adii piriizimii keessa darbeef halluuwwan duuba piriizimiitti mul'atan kan tartiiba sirrii agarsiisu kami?",
+      "options": { "A": "Diimaa, Burtukaana, Keelloo, Magariisa, Cuquliisa, Indiigoo, Dhiilgee", "B": "Dhiilgee, Indiigoo, Cuquliisa, Magariisa, Keelloo, Burtukaana, Diimaa", "C": "Diimaa, Keelloo, Burtukaana, Magariisa, Cuquliisa, Indiigoo, Dhiilgee", "D": "Burtukaana, Diimaa, Keelloo, Magariisa, Cuquliisa, Dhiilgee, Indiigoo" },
+      "answer": "A",
+      "explanation": "Bittinnaa'inni ifa adii (dispersion) halluuwwan 7 tartiiba ROYGBIV (Diimaa, Burtukaana, Keelloo, Magariisa, Cuquliisa, Indiigoo, Dhiilgee) kenna.",
+      "rules_and_formulas": ["ROYGBIV = Red, Orange, Yellow, Green, Blue, Indigo, Violet."]
+    },
+    {
+      "number": 53,
+      "question": "Amala fakkaattii daawwitii diriiroo (plane mirror) kan hin taane kami?",
+      "options": { "A": "yaaddoo (virtual)", "B": "olqajeelaa (erect/upright)", "C": "dalga fuggifamaa (laterally inverted)", "D": "fageenyi wantoofi fakkaattii walcaala" },
+      "answer": "D",
+      "explanation": "Daawwitii diriiroo keessatti fageenyi wantaa gara daawwitiitti jiru fageenya fakkaattiin gara daawwitiitti jiru waliin walqixa (walcaala miti).",
+      "rules_and_formulas": ["Daawwitii diriiroo: Fageenya wantaa = Fageenya fakkaattii; Guddinni wantaa = Guddaa fakkaattii."]
+    },
+    {
+      "number": 54,
+      "question": "Saffisni sagalee jajjaboo, dhangala'oofi gaasti keessatti ittiin daddarbu xiqqaa irraa gara guddaatti kan agarsiisu isa kami?",
+      "options": { "A": "Jajjaboo -> dhangala'oo -> gaasii", "B": "Gaasii -> dhangala'oo -> jajjaboo", "C": "Dhangala'oo -> jajjaboo -> gaasii", "D": "Gaasii -> jajjaboo -> dhangala'oo" },
+      "answer": "B",
+      "explanation": "Sagaleen jajjaboo keessatti saffisaan daddarba, itti aanee dhangala'oo, xiqqaan ammoo gaasii keessatti.",
+      "rules_and_formulas": ["Saffisa sagalee: Jajjaboo > Dhangala'oo > Gaasii (Xiqqaa irraa gara guddaatti: Gaasii -> Dhangala'oo -> Jajjaboo)."]
+    },
+    {
+      "number": 55,
+      "question": "Sababa faalama sagalee kan hin taane isa kami?",
+      "options": { "A": "Sagalee ilbiisotaa", "B": "Sagalee konkolaataa", "C": "Sagalee maashinootaa", "D": "Sagalee mana dhugaatii" },
+      "answer": "A",
+      "explanation": "Sagaleen konkolaataa, maashinootaa fi bakka waraabbiin/jeequmsi jiru faalama sagalee fida; sagaleen ilbiisotaa uumamaati.",
+      "rules_and_formulas": ["Faalama sagalee = Sagalee ol'aanaa fi jeequmsa namaa/naannoo miidhu."]
+    },
+    {
+      "number": 56,
+      "question": "Sagaleen tokko madda isaa irraa ka'uun wanta gufuu itti ta'u erga rukutee deebi'uun dhaga'amu maal jedhama?",
+      "options": { "A": "Bittinnaa'uu sagalee", "B": "Calqabuu sagalee", "C": "Daddarbuu sagalee", "D": "Gohaa (Echo)" },
+      "answer": "D",
+      "explanation": "Calqabbii/deebi'uu dambalii sagalee (reflection of sound) irraa kan ka'e sagaleen deebi'ee dhaga'amu gohaa (echo) jedhama.",
+      "rules_and_formulas": ["Echo = Calqabbii sagalee (Reflection of sound)."]
+    },
+    {
+      "number": 57,
+      "question": "Akaakuun anniisaa qaama teempreechara ol-aanaa qabu irraa gara qaama teempreechara gad-aanaa qabutti daddarbu anniisaa maal jedhama?",
+      "options": { "A": "hoo'a (heat)", "B": "sagalee", "C": "ifaa", "D": "elektiriikii" },
+      "answer": "A",
+      "explanation": "Hoo'i (heat) anniisaa garaagarummaa teempreecharaatiin qaama ho'aa irraa gara qaama qabbanaa'aatti yaa'uudha.",
+      "rules_and_formulas": ["Hoo'i qaama teempreechara ol'aanaa -> qaama teempreechara gad-aanaa deema."]
+    },
+    {
+      "number": 58,
+      "question": "Kanneen armaan gadii keessaa tokko ittisoo hoo'aati (thermal insulator).",
+      "options": { "A": "Ayiranii", "B": "Koopparii", "C": "Muka", "D": "Sibiila" },
+      "answer": "C",
+      "explanation": "Mukaan hoo'a salphaatti hin dabarsu (insulator); ayiranii, koopparri fi sibiilonni dabarsituu hoo'aa (conductors) gaariidha.",
+      "rules_and_formulas": ["Dabarsituu hoo'aa = Sibiilota (Ayiranii, Koopparii); Ittisoo hoo'aa = Muka, pilaastika, uffata.]"
+    },
+    {
+      "number": 59,
+      "question": "Wantoonni daandii elektiriikii salphaa ijaaruuf gargaaran isaan kami?",
+      "options": { "A": "Ammeetira, bantuufi cuftuu, balbiifi baatirii", "B": "bantuufi cuftuu, balbii, baatiriifi shuboo elektiriikii", "C": "Vooltimeetira, shuboo elektiriikii, balbiifi ammeetira", "D": "Ammeetira, bantuufi cuftuu, balbiifi vooltimeetira" },
+      "answer": "B",
+      "explanation": "Daandii elektiriikii bu'uuraa (simple circuit) ijaaruuf madda humnaa (baatirii), dabarsee (shuboo/wire), cuftuu (switch) fi meeshaa itti fayyadamu (balbii) barbaachisa.",
+      "rules_and_formulas": ["Simple circuit = Baatirii + Shuboo + Cuftuu (switch) + Balbii."]
+    },
+    {
+      "number": 60,
+      "question": "Kallattii sarara humna maagneetii sirrii kan agarsiisu isa kami?",
+      "options": { "A": "Bantuu Kaabaa (N) irraa ka'ee gara Bantuu Kibbaa (S)tti alaan deema", "B": "Bantuu Kibbaa (S) irraa gara Bantuu Kaabaa (N)tti alaan deema", "C": "Walqaxxaamura", "D": "Walitti dhiyeenyaan bakka tokko dhaabbata" },
+      "answer": "A",
+      "explanation": "Alatti sararri dirree maagneetii Bantuu Kaabaa (North) irraa ka'ee gara Bantuu Kibbaa (South)tti deema; keessatti ammoo S irraa gara N tti deema; sararoonni wal hin qaxxaamuran.",
+      "rules_and_formulas": ["Alaan: N -> S; Keessaan: S -> N; Wal hin qaxxaamuran."]
+    }
+  ]
+}
