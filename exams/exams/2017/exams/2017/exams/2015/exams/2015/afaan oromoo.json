@@ -1,0 +1,729 @@
+{
+  "barnoota": "Afaan Oromoo",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 60,
+  "yaada_sirreeffamaa": "Barreeffamoonni harkaa (qubeewwan namootaan sararaman/filataman) haqamaniiru; iddoo barreeffamni hin mul'anne yookaan harkaan tuqame kitaabolee barnootaa kutaa 8ffaa BBO irratti hundaa'uun guutamee sirreeffameera.",
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Waliin dubbii keessatti bakka lakkoofsa 1 galuu kan qabu kami? ('Sa'aa ___ alaa manni, nagaadhaa?')",
+      "filannoowwan": {
+        "A": "margi",
+        "B": "fardi",
+        "C": "saawwi",
+        "D": "namni"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gaaffii nagaa gaafachuu yeroo ba'an 'Sa'aa namni alaa manni, nagaadhaa?' jedhanii gaafachuun aadaa/dubbii Afaan Oromooti."
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Waliin dubbii keessatti bakka lakkoofsa 2 galuu kan qabu kami? ('Lakkii homaa ___ hinqabu.')",
+      "filannoowwan": {
+        "A": "muka",
+        "B": "quba",
+        "C": "qarshii",
+        "D": "malkaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dubbii 'homaa quba hinqabu' jedhu keessatti 'quba' jechuun beekumsa yookaan hubannoo waa'ee sanaa qabaachuu agarsiisa."
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Waliin dubbii keessatti bakka lakkoofsa 3 galuu kan qabu kami? ('...rakkoo Ganna Ganna nu mudatu hanbisuuf qarshii ___ riqicha maal fakkaatu ijaarsisani.')",
+      "filannoowwan": {
+        "A": "walitti siksanii",
+        "B": "walitti ijaaranii",
+        "C": "walitti yaasanii",
+        "D": "walitti buusanii"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Hawaasni waan tokko (akka riqichaa) ijaaruuf maallaqa yoo walitti qabu 'qarshii walitti yaasanii' jedhama."
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Hiika jecha 'Gaachana' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Ulee",
+        "B": "Eboo",
+        "C": "Jinfuu",
+        "D": "Wantee"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Gaachanni meeshaa ittiin of ittisan yoo ta'u, hiika galumsaa/walitti dhufeenyaatiin 'wantee' (isa nama eegu/dhorku) wajjin walitti dhufa."
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "Hiika jecha 'Gufuu' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Dhangaa",
+        "B": "Daagaa",
+        "C": "Danqaa",
+        "D": "Daangaa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Gufuu jechuun waan hojii yookaan adeemsa tokko irratti nama qabu / rakkisuu waan ta'eef hiikni isaa 'danqaa' dha."
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Hiika jecha 'Mara' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Hunda",
+        "B": "Tuullaa",
+        "C": "Gurmuu",
+        "D": "Naannawa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'mara' jedhu Afaan Oromoo keessatti 'hunda' (all/every) jechuu agarsiisa."
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "Hiika jecha 'Saaxiluu' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Ifa baasuu",
+        "B": "Jalaa dhoksuu",
+        "C": "Irraa fageessuu",
+        "D": "Itti hammeessuu"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Saaxiluu jechuun waan dhokate yookaan iccitii ta'e mul'isuu yookaan 'ifa baasuu' dha."
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Hiika jecha 'Mancaasuu' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Hiraarsuu",
+        "B": "Balleessuu",
+        "C": "Caasessuu",
+        "D": "Gurmeessuu"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Mancaasuu jechuun qabeenya, yeroo yookaan waan tokko sirnaan qabachuu dhabuun 'balleessuu' / kisaaraa irraan ga'uudha."
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Fallaa jecha 'Gaarii' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Arjaa",
+        "B": "Hamaa",
+        "C": "Dheeraa",
+        "D": "Sodaataa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Fallaa 'gaarii' (good) kan ta'u 'hamaa' (bad) dha."
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "Fallaa jecha 'Sarbuu' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Haquu",
+        "B": "Mulquu",
+        "C": "Ajajuu",
+        "D": "Kabajuu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Sarbuun salphisuu yookaan xiqqeessuu yoo ta'u, fallaan isaa 'kabajuu' dha."
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Fallaa jecha 'Quucare' jedhuu filadhu.",
+      "filannoowwan": {
+        "A": "Quphane",
+        "B": "Dagaage",
+        "C": "Diriire",
+        "D": "Ijaare"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Quucaruun xiqqaachuu yookaan dadhabuu yoo ta'u, fallaan isaa 'dagaage' (guddate/babaldhate) dha."
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "Himoota keessatti hiika galumsaa jecha jala sararamee ('gahee') filadhu: 'Namni kamiyyuu gahee isarraa eegamu baha yoo ta'e, biyyi nifayyadamti.'",
+      "filannoowwan": {
+        "A": "gama",
+        "B": "shoora",
+        "C": "haala",
+        "D": "hamaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'gahee' jechuun dirqama yookaan 'shoora' (role) nama tokkoo agarsiisa."
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Hiika jecha jala sararamee ('dhahe') filadhu: 'Tolaan uleedhaan bofa dhahe.'",
+      "filannoowwan": {
+        "A": "ari'e",
+        "B": "caccabse",
+        "C": "rukute",
+        "D": "dhaane"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'dhahe' jechuun 'rukute' (hit/struck) jechuu agarsiisa."
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Hiika jecha jala sararamee ('dhudha'e') filadhu: 'Namichi sun biddeena haphii bitee si'uma tokko maree dhudha'e.'",
+      "filannoowwan": {
+        "A": "ririmse",
+        "B": "liqimse",
+        "C": "fannise",
+        "D": "ciccimse"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Nyaata utuu hin alanfatin yookaan saffisaan 'dhudha'uu' jechuun 'liqimse' (swallowed) jechuu dha."
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Hiika jecha jala sararamee ('kaase') filadhu: 'Jaalataan fakkii rogsadee waraqaarratti kaase.'",
+      "filannoowwan": {
+        "A": "tolche",
+        "B": "haqe",
+        "C": "dibe",
+        "D": "fannise"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Fakkii waraqaarratti 'kaasuu' jechuun 'dibe' (drew/painted) jechuu dha."
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Hiika jecha jala sararamee ('yoomessi') filadhu: 'Sheekkoon Taliileen natti himte, yoomessi isaa ifa miti.'",
+      "filannoowwan": {
+        "A": "haallifi amalli",
+        "B": "amalliifi yeroon",
+        "C": "yerooniifi bakki",
+        "D": "bakkiifi akkaataan"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Yoomessi (setting) seenaa yookaan sheekkoo tokkoo 'yeroo fi bakka' (time and place) gochi sun itti raawwatame ibsa."
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Hiika jedhama jala sararamee ('afaan duwwaa') filadhu: 'Ariifateet afaan duwwaa manaa ba'e.'",
+      "filannoowwan": {
+        "A": "osoo waan tokko hin nyaatin",
+        "B": "osoo hin gonfatin",
+        "C": "osoo hin aguuggatin",
+        "D": "osoo hin lulluuqqatin"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "'Afaan duwwaa' jechuun 'osoo waan tokko (ciree/nyaata) hin nyaatin' garaa duwwaa jechuu dha. (Waraqaa irraa qubee filannoo sirreeffame)."
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Hiika jedhama jala sararamee ('guyyaan itti dukkanaa'e') filadhu: 'Namichi yakka hojjate akka poolisiin isa barbaadu dhageenyaan guyyaan itti dukkanaa'e.'",
+      "filannoowwan": {
+        "A": "Qaroo dhabe.",
+        "B": "Bosonatti gale.",
+        "C": "Baay'ee dhiphate.",
+        "D": "Yaadaan gammade."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Namatti 'dukkanoof' / 'guyyaan itti dukkanaa'uu' jechuun sodaadhaan yookaan rakkinaan 'baay'ee dhiphate' jechuu dha."
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Dubbiin qolaa amala, gocha, bifaafi kkf isa tokkoo kan birootiin bakka buusuun yaada tokko ibsuuf gargaaru maal jedhama?",
+      "filannoowwan": {
+        "A": "Akkasaa",
+        "B": "Iddeessaa",
+        "C": "Arbeessaa",
+        "D": "Nameessaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dubbiin qolaa iddeessaa (metaphor) wanta tokko kan biraatiin kallattiidhaan bakka buusuun ibsa (fkn. 'Inni leenca')."
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Himoota asii gadii keessa dubbii qolaa akkasaa kan of keessaa qabu kami?",
+      "filannoowwan": {
+        "A": "Namichi sun birbirsa qarree lagaati.",
+        "B": "\"Oduuf na qalani,\" jette handaaqqon.",
+        "C": "Ilkaan Caaltuu aannan hayeetuu fakkaata.",
+        "D": "Namicha hamma Gaara Cilaaloo gahun arge."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dubbiin qolaa akkasaa (simile) wantoota lama jechoota akka 'fakkaata', 'akka', 'hanga' jedhaniin wal bira qabee ibsa; 'Ilkaan Caaltuu aannan hayeetuu fakkaata' akkasaa dha."
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Kanneen asii gadii keessaa kamtu gaaleedha?",
+      "filannoowwan": {
+        "A": "Mana citaa",
+        "B": "Inni waan kufeef",
+        "C": "Yoo goromsi dhale",
+        "D": "Bishaan dhangalaanan"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Gaaleen (phrase) jechoota walitti qabamanii hiika guutuu hinqabnee fi gochima finite hinqabne dha; 'Mana citaa' gaalee maqaa ti."
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Jaarsi mana jala taa'anii jiru. Kan jala sararame ('mana jala') gaalee ___ ti.",
+      "filannoowwan": {
+        "A": "maqaa",
+        "B": "maqibsii",
+        "C": "gochima",
+        "D": "durduubee"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'Mana jala' bakka/haaloo agarsiisuu fi durduubee/iddoo waan ta'eef gaalee durduubee (postpositional/locative phrase) ti."
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Mucaan waan haalan qu'ateef, qabxii gaarii argate. Hima kana keessatti kan jala sararame ('Mucaan waan haalan qu'ateef') ___ dha.",
+      "filannoowwan": {
+        "A": "gaalee maqaa",
+        "B": "gaalee maqibsii",
+        "C": "ciroo hirkataa",
+        "D": "ciroo of danda'aa"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'Mucaan waan haalan qu'ateef' mataa isaatiin dhaabbachuu hindanda'u; sababa waan ta'eef ciroo hirkataa (dependent clause) ti."
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Durataa'aan gandaa hoggansa gaarii waan kenneef, ummataan badhaafame. Ciroo ofdanda'aan hima kanaa kan asii gadii keessaa kami?",
+      "filannoowwan": {
+        "A": "waan kenneef",
+        "B": "hoggansa gaarii",
+        "C": "Durataa'aan gandaa",
+        "D": "ummataan badhaafame"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'Ummataan badhaafame' (yookaan guutummaa hima bu'uraa 'Durataa'aan gandaa ummataan badhaafame') yaada guutuu kan qabu ciroo of danda'aa ti."
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Birbirsi qarree lagaa sun dheeraadha. Bamaqaa akeektuun hima kanaa kami?",
+      "filannoowwan": {
+        "A": "sun",
+        "B": "bara",
+        "C": "jiraate",
+        "D": "dheeraa"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Bamaqaan akeektuu (demonstrative pronoun) kan akeeku yoo ta'u, hima kana keessatti 'sun' bamaqaa akeektuudha."
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "Mana guddaa kana eenyutu ijaare? Bamaqaan iyyaafannoo hima kanaa kami?",
+      "filannoowwan": {
+        "A": "ijaare",
+        "B": "kana",
+        "C": "guddaa",
+        "D": "eenyutu"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Bamaqaan iyyaafannoo (interrogative pronoun) gaaffii gaafachuuf oola; hima kana keessatti 'eenyutu' bamaqaa iyyaafannooti."
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Jechi, \"nyaatte\" jedhu fufii ___",
+      "filannoowwan": {
+        "A": "hinqabu",
+        "B": "duraa qaba",
+        "C": "boodaa qaba",
+        "D": "gidduu qaba"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'nyaatte' jedhu hundee 'nyaat-' irratti maxxantuu/fufii boodaa '-te' (nama lammaffaa/dhalaa) qaba."
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Kanneen asii gadii keessaa hundeen jecha \"barsiiste\" jedhuu kami?",
+      "filannoowwan": {
+        "A": "bar-",
+        "B": "bars-",
+        "C": "barsii-",
+        "D": "barsiis-"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Hundee jecha 'barsiiste' jedhuu 'barsiis-' yoo ta'u, '-te' fufii boodaa yeroo darbe agarsiisuudha."
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Gochimoota asii gadii keessaa hafoo kan ta'e kami?",
+      "filannoowwan": {
+        "A": "bite",
+        "B": "kufe",
+        "C": "ijaare",
+        "D": "rukute"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gochimni hafoo (intransitive verb) aantoo (object) hinfudhatu; 'kufe' gochima hafoo dha, kanneen hafan (bite, ijaare, rukute) darboo dha."
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Gochimoota asii gadii keessaa darboo kan ta'e kami?",
+      "filannoowwan": {
+        "A": "rafte",
+        "B": "bulte",
+        "C": "nyaatte",
+        "D": "deemte"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Gochimni darboo (transitive verb) aantoo fudhatuu danda'a; 'nyaatte' (fkn. 'biddeena nyaatte') darboo dha."
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Himoota asii gadií keessaa kamtu hima ajajaati?",
+      "filannoowwan": {
+        "A": "Yaa Rabbi sii magan!",
+        "B": "Ka'ii balbala sana cufi!",
+        "C": "Yoom Adaamaa deemta?",
+        "D": "Manni sun baay'ee guddaadha."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "'Ka'ii balbala sana cufi!' ajaja yookaan gaaffii hojii raawwachuuf kennamu waan ta'eef hima ajajaa (imperative sentence) ti."
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Himoota asii gadii keessaa kamtu hima raajeffannooti?",
+      "filannoowwan": {
+        "A": "Daagaan dhiqama biyyee ni xiqqeeessa.",
+        "B": "Gamtaa'anii hojjachuun biyya guddisa.",
+        "C": "Hogganaan sun akkam nama kabajaa!",
+        "D": "Ijaarsa biyyaa keessatti hirmaadhu!"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'Hogganaan sun akkam nama kabajaa!' dinqisiifannaa fi raajeffannaa waan ibsuuf hima raajeffannoo (exclamatory sentence) ti."
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Barataan kitaaba haaraa badhaafame. Matimnii hima kanaa kami?",
+      "filannoowwan": {
+        "A": "badhaafame",
+        "B": "haaraa",
+        "C": "kitaaba",
+        "D": "Barataa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Matimni (subject) hima kanaa 'Barataa' isa gochi badhaafamuu irratti raawwatameedha."
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Himoota asii gadii keessaa kan gochima hennaa gara fulduraa qabu kami?",
+      "filannoowwan": {
+        "A": "Erga waraabessi darbce sareeen dutti.",
+        "B": "Jaalataan eelee o'isee biddeena tolche.",
+        "C": "Boontuun iftaan gara Booranaa deemti.",
+        "D": "Yeroo ani dhufu, Duubeen deemee jira."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'Iftaan' (bor) yeroo fuulduraa yoo ta'u, 'deemti' gochima yeroo fuulduraa (future tense) ibsuudha."
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Hímoota asii gadii keessaa hima dacha xaxamaa kan ta'e kami?",
+      "filannoowwan": {
+        "A": "Yoo na jaallatte, waan barnoota koo fooyyecssuuf ta'u naa kenni.",
+        "B": "Firoon waan hinqo'anneef, qabxiin jalaa bu'ee badhaasa dhabe.",
+        "C": "Ilmi adaadaa kiyyaa kaleessa ganamaan mana keenya dhufe.",
+        "D": "Dachaasaan muka muree biqiltuutti dallaa ijaaree kunuunse."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Himni dacha xaxamaa (compound-complex sentence) ciroowwan of danda'aa lamaa fi ciroo hirkataa tokko yookaan sanaa ol qaba; filannoon B ciroo hirkataa ('waan hinqo'anneef') fi ciroowwan of danda'aa ('qabxiin jalaa bu'e', 'badhaasa dhabe') qaba."
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Guddataan baddaa ___ gammoojjii jiraachuu jaalata? (Walqabsiiftuu sirrii filadhu)",
+      "filannoowwan": {
+        "A": "fi",
+        "B": "moo",
+        "C": "garuu",
+        "D": "akkasumas"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti filannoo lama gidduu gaafachuuf walqabsiiftuun 'moo' (or) ni fayyada."
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Siddiseen kan guddistu ijoollee ishii ___ kan obboleessa ofij ishiiti. (Walqabsiiftuu sirrii filadhu)",
+      "filannoowwan": {
+        "A": "fi",
+        "B": "moo",
+        "C": "garuu",
+        "D": "ta'ullee"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Ijoollee lamaan walitti qabee ibsuuf walqabsiiftuun 'fi' (and) sirriidha."
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Jechoota asii gadii keessaa kan irrabutaa qabu kami?",
+      "filannoowwan": {
+        "A": "Sangaa",
+        "B": "Naacha",
+        "C": "Ganyaa",
+        "D": "Soddaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Afaan Oromoo keessatti dubbachiiftuu irrabutaa (glottal stop / hudhaa) kan qabu 'Naacha' (na'acha) dha."
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Tolaan qooxii ___ taa'ee sinbira midhaanirraa eega.",
+      "filannoowwan": {
+        "A": "guba",
+        "B": "gubaa",
+        "C": "gubba",
+        "D": "gubbaa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'Gubbaa' (on top of) bakka/haaloo agarsiisuuf hima kana keessatti sirriidha."
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Gulummaan ___ ganamaan manaa ba'ee gara magaalaa decme.",
+      "filannoowwan": {
+        "A": "hara'aa",
+        "B": "har'aa",
+        "C": "ha'ra",
+        "D": "har'a"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Quubeessuu sirrii jecha 'har'a' (today) jedhuu 'har'a' dha."
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "Barreeffama qopheessuun ___ mataa isaa baay'ee qaba. Kanneen gadii keessaa jechi filatamaan himicha guutuu taasisu kami?",
+      "filannoowwan": {
+        "A": "ulaagaa",
+        "B": "ulaagaalee",
+        "C": "ulaagotawwan",
+        "D": "ulaagaaleewwan"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dheengadda/baay'ina ibsuuf 'ulaagaalee' (criteria) sirriidha; 'ulaagaaleewwan' dachaa fufii baay'inaa waan ta'eef sirrii miti."
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "Himoota asii gadii keessaa kan sirna tuqaalee sirriidhaan barreeflame isa kami?",
+      "filannoowwan": {
+        "A": "Ibsituun, qalama qubeessaafi, kitaaba qabattee mana barumsaa deemte.",
+        "B": "Ibsituun qalama, qubeessaafi kitaaba qabattee mana barumsaa deemte.",
+        "C": "Ibsituun qalama qubeessaafi kitaaba qabattee mana barumsaa deemte.",
+        "D": "Ibsituun qalama, qalamaafi kitaaba qabattee, mana barumsaa deemte."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Tarreeffama keessatti ('qalama, qubeessaafi kitaaba') walqabsiiftuu '-fi' dura tuqaan hin kaa'amu, garuu wantoota adda addaa adda baasuuf tuqaan ni kaa'ama."
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "Himoota asii gadii keessaa kan sirna tuqaalee sirriidhaan barreeffame isa kami?",
+      "filannoowwan": {
+        "A": "Guddisaan, \"Waltaanee yoo hojjanne, ganda keenya nimisoomsina,\" jedhe.",
+        "B": "Guddisaan, \"Waltaance yoo hojjanne\" ganda keenya nimisoomsina jedhe.",
+        "C": "Guddisaan, \"Waltaanee yoo hojjanne ganda keenya nimisoomsina jedhe\".",
+        "D": "Guddisaan, Waltaance yoo hojjanne \"ganda keenya nimisoomsina\" jedhe."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Dubbii kallattii (direct speech) keessatti tuqaan xumuraa/tuqaan gidduu mallattoo waraabbii keessatti galuu qaba."
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "Haati nama laalti ilmoon nama nyaatti. Hiibboo kanaaf deebii kan ta'u kami?",
+      "filannoowwan": {
+        "A": "Biddeenaafi mixmixa",
+        "B": "Lilmoofi qoricha",
+        "C": "Ibiddaafi labooba",
+        "D": "Qawweefi rasaasa"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Qawween (haadha) nama laalti/qajeelti, rasaasni (ilma) immoo nama nyaatti/rukuta."
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "\"Osoo beeknuu ___ wajjin,\" jette sareen. Kanneen gadii keessaa mammaakasa kana guutuu kan taasisu kami?",
+      "filannoowwan": {
+        "A": "marga",
+        "B": "daaraa",
+        "C": "dhagaa",
+        "D": "huuba"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Mammaaksi Afaan Oromoo kun \"Osoo beeknuu daaraa wajjin...\" jedha."
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Qunceen waltaateet arba hiiti. Mmammaaksa kana wajjin ergaa walfakkaatu kan qabu isa katni?",
+      "filannoowwan": {
+        "A": "Malaan bishaan waaddu,",
+        "B": "Mixiin walqabattee laga ceeti.",
+        "C": "Kan akka walii loon walitti bobbaafatti.",
+        "D": "Namni bo'oo kutaniif mo'oo nama kuta."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "'Mixiin walqabattee laga ceeti' akkuma 'qunceen waltaateet arba hiiti' jedhuutti humna tokkummaa fi wal-deeggarsaa agarsiisa."
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "Maa callistanii teessu, haasa'aa taphadhaa; Bishaan hoo jiraa, dhugaa dubbadhaa. Sookoon walaloo kanaa ___ dha.",
+      "filannoowwan": {
+        "A": "tapha",
+        "B": "haqa",
+        "C": "haasaa",
+        "D": "qoosaa"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Walalichi 'dhugaa dubbadhaa' jedhee waan jajjabeessuuf sookoon isaa 'haqa' (dhugaa) dha."
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "Hantuunni boolla keessaa miixatee miixatee; Adaduma siqee gurra koo nyaate. Sookoon walaloo kanaa kam ta'a?",
+      "filannoowwan": {
+        "A": "Maqaa koo balleesse.",
+        "B": "Maqaa koo addeessee.",
+        "C": "Gurra koo soorate.",
+        "D": "Gurra koo ciniine."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Haasaa namaa kan namatti oduu geessu 'gurra namaa nyaachuu' yoo ta'u, kunis 'maqaa namaa balleessa'."
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Hiikni jecha, \"nam'anii\" keeyyata 2 keessaa kam ta'a?",
+      "filannoowwan": {
+        "A": "seenani",
+        "B": "deemani",
+        "C": "makamani",
+        "D": "dhangala'ani"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Loon midhaan namaatti 'nam'anii jiru' jechuun midhaan sana keessa 'seenani' / lixanii jiru jechuu dha."
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Hiikni jecha, \"halaala\" keeyyata 3 keessaa kam ta'a?",
+      "filannoowwan": {
+        "A": "bira",
+        "B": "kaluu",
+        "C": "fagoo",
+        "D": "dhihoo"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'Halaala' jechuun bakka 'fagoo' irraa jechuu dha."
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Abbaan Moosisaa sababni aareef, waan ___",
+      "filannoowwan": {
+        "A": "loon midhaan dheedan argeefi.",
+        "B": "tiksee loon bira dhaabbatu argeefi.",
+        "C": "Moosisaafi Dabalaa waliin argeefi.",
+        "D": "Dabalaa gorsa fudhachuu dide argeefi."
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Abbaan Moosisaa loon midhaan namaa dheedan (nyaatan) waan argeef aare."
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Loon Moosisaan tiksu midhaan namaa kan dheedan, ___",
+      "filannoowwan": {
+        "A": "guyyaa Dabalaa waliin taphatan qofaadha.",
+        "B": "abbaan isaa Moosisaa osoo hingorsin hafaniiti.",
+        "C": "guyyaa miilli Moosisaa miidhameefi sanaan durasi.",
+        "D": "Dabalaan nama gorsa hinfudhanne waan ta'eefidha."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dubbisa keessatti 'Akka dheengaddaatti midhaan namaa hin nyaachisin' jedhamee gorfameera; kanaaf guyyaa miilli isaa miidhamee fi sanaan duras nyaachaa turan."
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Moosisaan osoo ___ hinkufu.",
+      "filannoowwan": {
+        "A": "fiiguu baatee",
+        "B": "taphachuu baatee",
+        "C": "abbaa isaa arguu baatee",
+        "D": "Dabalaa gufachuu baatee"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Moosisaan baay'ee fiigaa osoo jiruu miilli isaa boolla seenee kufe; osoo fiiguu baatee hinkufu ture."
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Sababni Dabalaan kufeef, waan ___",
+      "filannoowwan": {
+        "A": "sodaateefi.",
+        "B": "loon tikseefi,",
+        "C": "miilli isaa cabeefi.",
+        "D": "Moosisaa gufateefi"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Dubbisa keessatti 'Dabalaan ammoo, boodaan dhufee Moosisaa gufatee kufe' jedhameera."
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Sababni Abbaan Moosisaa ijoollee reebuu dhiiseef, waan ijoolleen ___",
+      "filannoowwan": {
+        "A": "sodaataniifi.",
+        "B": "miidhamaniifi.",
+        "C": "dhokataniifi.",
+        "D": "dheessaniifi."
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Ijoolleen lamaanuu kufanii miilli isaanii waan neelateef (miidhamaniif) abbaan isaanii gaddee reebuu dhiise."
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Moosisaan loon tiksuu kan hirraanfate, waan ___",
+      "filannoowwan": {
+        "A": "Dabalaa wajjın kufeefi.",
+        "B": "Dabalaa hirriibni fudhateefi.",
+        "C": "Dabalaa wajjin taphatti goreefi.",
+        "D": "Dabalaan dhufee wajjin deemeefi."
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Moosisaan hiriyaa isaa Dabalaa waliin taphatti waan goreef tiksa loonii irraanfate."
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "Dubbisa 1ffaa irratti hundaa'uun: Sababni abbaan Moosisaa gara loonitti fiigeef, waan ___",
+      "filannoowwan": {
+        "A": "ijoolleen kufaniifi",
+        "B": "loon hallayyaa lixaniifi.",
+        "C": "Moosisaan dhiisee galeefi.",
+        "D": "loon midhaan nyaachaa turaniifi."
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Abbaan Moosisaa loon midhaan nyaachaa turan ari'ee baasuuf gara loonitti fiige."
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "Dubbisa 2ffaa (walaloo) irratti hundaa'uun: \"Dhara gumbii guuttee\" kan jedhame eenyu?",
+      "filannoowwan": {
+        "A": "Kan dhara jibbu",
+        "B": "Kan dhara jaalatu",
+        "C": "Kan dhara soodaatu",
+        "D": "Kan dhara hinbeekne"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Walalicha keessatti warri dhara kuufatanii haqa cufuu barbaadan dhara jaallachuu/kuufachuu isaanii agarsiisa."
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "Dubbisa 2ffaa (walaloo) irratti hundaa'uun: \"Bulee cilee laaqaa\" kan jedhame eenyu? Warra ___",
+      "filannoowwan": {
+        "A": "dharaa",
+        "B": "dabeessa",
+        "C": "hanqaaquu",
+        "D": "cita hintaane"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Walalicha keessatti 'Warri gumbii dharaa / Bulee cilee laaqaa' jedhamee warra dharaarratti bobba'an ibsa."
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "Dubbisa 2ffaa (walaloo) irratti hundaa'uun: Ergaan walalichaa kanneen asii gadii keessaa kam ta'a?",
+      "filannoowwan": {
+        "A": "Sobarratti goggoguun barbaachisaa akka ta'e.",
+        "B": "Cooma dharaa nyaachuun barbaachisaa akka ta'e.",
+        "C": "Dhugaaf dhimma dhabuun barbaachisaa akka ta'e.",
+        "D": "Haqaaf jecha aarsaa kaffaluun barbaachisaa akka ta'e."
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Xumura walalichaa 'Haqaaf jiraadhuu du'i' jedhuun ergaan guddaan haqaa fi dhugaaf dhaabbachuu fi aarsaa kaffaluu akka ta'e mul'ata."
+    }
+  ]
+    }
