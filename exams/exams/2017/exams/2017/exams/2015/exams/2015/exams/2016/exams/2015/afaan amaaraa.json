@@ -1,0 +1,915 @@
+{
+  "barnoota": "Afaan Amaaraa (አማርኛ እንደሁለተኛ ቋንቋ)",
+  "bara_qormaataa": "2015",
+  "kutaa": "8ffaa",
+  "lakkoofsa_gaaffii": 60,
+  "yaada_sirreeffamaa": "Barreeffamoonni harkaa fi shallaggiin waraqaa irraa haqamaniiru. Iddoo barreeffamni hin mul'anne (fkn. gaaffii 9, 14, 33, 44) kitaaba barnootaa Afaan Amaaraa kutaa 8ffaa BBO irratti hundaa'uun sirreeffameera. Gabatee fi dubbisni gaaffilee wajjin qindaa'aniiru.",
+  "gabateewwan": {
+    "gabatee_1": {
+      "mata_duree": "በኢትዮጵያ ፌደራል ጤና ሚኒስቴር ከ2003 - 2006 ዓ.ም ፀረ ኤች አይ ቪ ህክምና አገልግሎት ያገኙ",
+      "gaaffilee_ilaallatu": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "mata_duree_tarree": [
+        "አገልግሎት",
+        "2003 ዓ.ም",
+        "2004 ዓ.ም",
+        "2005 ዓ.ም",
+        "2006 ዓ.ም"
+      ],
+      "daataa": [
+        {
+          "አገልግሎት": "በፀረ ኤች አይቪ ህክምና የተመዘገቡ",
+          "2003 ዓ.ም": "580,919",
+          "2004 ዓ.ም": "602,215",
+          "2005 ዓ.ም": "744,330",
+          "2006 ዓ.ም": "805,948"
+        },
+        {
+          "አገልግሎት": "መድሀኒት የጀመሩ",
+          "2003 ዓ.ም": "333,434",
+          "2004 ዓ.ም": "342,954",
+          "2005 ዓ.ም": "439,301",
+          "2006 ዓ.ም": "492,689"
+        },
+        {
+          "አገልግሎት": "መድሀኒት በመውሰድ ላይ ያሉ",
+          "2003 ዓ.ም": "247,805",
+          "2004 ዓ.ም": "270,543",
+          "2005 ዓ.ም": "308,860",
+          "2006 ዓ.ም": "344,344"
+        },
+        {
+          "አገልግሎት": "መድሀኒቱን በመጠቀም ላይ ያሉ በመቶኛ",
+          "2003 ዓ.ም": "42.65%",
+          "2004 ዓ.ም": "44.92%",
+          "2005 ዓ.ም": "41.49%",
+          "2006 ዓ.ም": "42.72%"
+        }
+      ]
+    }
+  },
+  "dubbisoota": {
+    "dubbisa_1": {
+      "mata_duree": "በራስ መተማመን (ምንጭ፡ አዲስ ዘመን የካቲት 4፣ 2015፤ ገጽ 12)",
+      "gaaffilee_ilaallatu": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "qabiyyee": "በራስ መተማመን ከፍም ዝቅም ይላል፡፡ ከፍ ባለ ጊዜ ሰዎች ለራሳቸው ያላቸው ግምትና ግንዛቤ ይጨምራል፡፡ ለራሳቸው የሚሰጡት ዋጋ ከፍ ያለ ነው፡፡ በሌሎች ሰዎች ዘንድ የሚሰጣቸው ቦታና ከበሬታም የዛኑ ያህል ያድጋል፡፡ ያለምንም ተጽዕኖ እና ጥገኝነት ስራቸውን በብቃት ያከናውናሉ፤ ስኬታማም ናቸው፡፡\n\nይሁንና በራስ መተማመን ዝቅ ሲል ከላይ የተጠቀሱት ሁሉ ተቃራኒ ይሆናሉ፡፡ በራስ መተማመናቸው የወረደ ሰዎች በዚህ ምድር ላይ ምንም ነገር ማሳካት እንደማይችሉ ይሰማቸዋል፡፡ ዓለም ክፉ ትመስላቸዋለች፡፡\n\nበራስ መተማመናቸው የወረደ ሰዎች ሁሌም ቢሆን ስለራሳቸው ጥሩ ጥሩውን ሳይሆን መጥፎውን ብቻ ነው የሚናገሩት፡፡ በተደጋጋሚ “እኔ እኮ አልረባም ! አልችልም! ከሰው ያነስኩ ነኝ” ይላሉ፡፡ በራሳቸው ላይ የሚቀልዱት ቀልድ ራሱ አሉታዊና ራሳቸውን ዝቅ የሚያደርግ ነው፡፡ በተለይ ደግሞ ስህተት ከሰሩ ሁሌም ራሳቸውን ይወቅሳሉ፡፡"
+    }
+  },
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "“ነዋይ” ለሚለው ቃል በፍቺ የሚመሳሰለው ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ጉድለት",
+        "B": "ደግነት",
+        "C": "ሀብት",
+        "D": "ብክነት"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'ነዋይ' jedhu Afaan Amaaraa keessatti hiika 'ሀብት / ገንዘብ' (qabeenya / maallaqa) jedhu qaba.",
+      "seera_ykn_foormulaa": "Seera hiika jechootaa (ተመሳሳይ ፍቺ / Synonyms)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "ወ/ሮ አበበች ገበያ ሄደው ብዙ ብር ፈጁ፡፡ የተሰመረበት ቃል ('ፈጁ') አውዳዊ ፍቺ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "አወጡ",
+        "B": "መደቡ",
+        "C": "አገኙ",
+        "D": "ሸመቱ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'ብር ፈጁ' jechuun maallaqa baasan ('አወጡ') jechuudha.",
+      "seera_ykn_foormulaa": "Hiika galumsaa (አውዳዊ ፍቺ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "የእግር ኳስ ቡድናችን በአንደኝነት ይመራል፡፡ የተሰመረበት ቃል ('ይመራል') ___ ይነበባል፡፡",
+      "filannoowwan": {
+        "A": "ጠብቆ",
+        "B": "ጠብቆና ላልቶ",
+        "C": "ጠባብቆ",
+        "D": "ላልቶ"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'ይመራል' (dursaa jira / hoogganaa jira) yeroo dubbifamu qubeen 'ራ' laafee ('ላልቶ') dubbifama; yoo jabaate ('ጠብቆ') garuu 'hadhaa'aa ta'a' jechuu ta'a.",
+      "seera_ykn_foormulaa": "Seera dubbisa sagalee (መጥበቅና መላላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "ጠብቆና ላልቶ ሲነበብ ሁለት ፍቺ የሚሰጠው ቃል የቱ ነው?",
+      "filannoowwan": {
+        "A": "ሸሚዝ",
+        "B": "ልብስ",
+        "C": "ታረመ",
+        "D": "አወቀ"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'ታረመ' jedhu yoo laafee dubbifame 'sirreeffame' (gorfame) yoo ta'u, yoo jabaatee dubbifame immoo 'midhaan haamame' jechuu ta'a.",
+      "seera_ykn_foormulaa": "Seera dubbisa sagalee (መጥበቅና መላላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "ከማል ቤት ውስጥ አለ፡፡ በዚህ ዐ.ነገር ውስጥ የተሰመረበት ቃል ('አለ') ___ ይነበባል፡፡",
+      "filannoowwan": {
+        "A": "ጠብቆ",
+        "B": "ላልቶ",
+        "C": "ላልቶና ጠብቆ",
+        "D": "ጠባብቆ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'አለ' (jira / argama) yeroo dubbifamu qubeen 'ለ' jabaatee ('ጠብቆ') dubbifama; yoo laafe garuu 'jedhe' jechuu ta'a.",
+      "seera_ykn_foormulaa": "Seera dubbisa sagalee (መጥበቅና መላላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "ፈይሳ ነገሩ ስላበሳጨው ነብር ሆነ፡፡ የተሰመረበት ቃል ('ነብር') በዐ.ነገር ውስጥ ያለው ፍቺ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "እማሬያዊ",
+        "B": "መዝገበ ቃላዊ",
+        "C": "ፍካሬያዊ",
+        "D": "ግልጽ"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'ነብር ሆነ' jechuun baay'ee aare/dheekkame jechuuf waan ooleef hiika dhokataa/fakkeenyaa ('ፍካሬያዊ ፍቺ' / connotative meaning) qaba.",
+      "seera_ykn_foormulaa": "Hiika kallattii fi dhokataa (እማሬያዊና ፍካሬያዊ ፍቺ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "ውሻ የቤት እንሰሳ ነው፡፡ የተሰመረበት ቃል ('ውሻ') በዐ.ነገር ውስጥ ያለው ፍቺ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ድብቅ",
+        "B": "እማሬያዊ",
+        "C": "ፍካሬያዊ",
+        "D": "ስውር"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'ውሻ' jechuun beelada manaa qabatamaa waan ibsuuf hiika kallattii/galmee jechootaa ('እማሬያዊ ፍቺ' / denotative meaning) qaba.",
+      "seera_ykn_foormulaa": "Hiika kallattii fi dhokataa (እማሬያዊና ፍካሬያዊ ፍቺ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "ልጅቷ በስፖርት ሰውነቷን አዳበረች፡፡ ለተሰመረበት ቃል ('አዳበረች') አውዳዊ ፍቺው ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "አሳመረች",
+        "B": "አክሳች",
+        "C": "አደከመች",
+        "D": "አጠነከረች"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Ispoortiidhaan qaama 'አዳበረች' jechuun qaama ishee jabeessite / cimsite ('አጠነከረች') jechuudha.",
+      "seera_ykn_foormulaa": "Hiika galumsaa (አውዳዊ ፍቺ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "ከሚከተሉት ቃላት ውስጥ በፍቺ ቤተሰብ ያልሆነው ቃል የቱ ነው?",
+      "filannoowwan": {
+        "A": "ንፉግ",
+        "B": "ቸር",
+        "C": "ለጋስ",
+        "D": "ደግ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Jechoota keessaa 'ቸር', 'ለጋስ', 'ደግ' hundi arjaa/gaarii jechuu yoo ta'an, 'ንፉግ' (doqna) garuu fallaa isaanii waan ta'eef maatii hiikaa isaanii miti. (Waraqaa irraa iddoo hinmul'anne kitaaba irratti hundaa'uun sirreeffame).",
+      "seera_ykn_foormulaa": "Maatii hiika jechootaa (የፍቺ ቤተሰብ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "\"ልማደኛው እስር ቤት ገባ ወንጀለኛ :: \" ይህ ዐ.ነገር ተስተካክሎ ሲጻፍ ___ ይሆናል፡፡",
+      "filannoowwan": {
+        "A": "ወንጀለኛ ልማደኛው እስር ቤት ገባ፡፡",
+        "B": "እስር ቤት ገባ ልማደኛው ወንጀለኛ፡፡",
+        "C": "ልማደኛው ወንጀለኛ እስር ቤት ገባ፡፡",
+        "D": "ወንጀለኛ እስር ቤት ልማደኛው ገባ፡፡"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Tartiiba seerluga Afaan Amaaraa (Subject + Object + Verb) keessatti maqibsii ('ልማደኛው') maqaa ('ወንጀለኛ') dura gala, gochimni ('ገባ') immoo dhuma irratti gala.",
+      "seera_ykn_foormulaa": "Tartiiba jechoota himaa (የዐረፍተ ነገር አወቃቀር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "በትክክል የተጻፈው ዐ.ነገር የቱ ነው?",
+      "filannoowwan": {
+        "A": "ለምን መጣ ያ ልጅ?",
+        "B": "ዝጋ በፍጥነት በሩን !",
+        "C": "ወደ ገበያ አልማዝ ሄደች፡፡",
+        "D": "ልጁ ወደ አዳማ ሄደ፡፡"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'ልጁ ወደ አዳማ ሄደ፡፡' tartiiba seerlugaa (Matima + Durduubee/Bakka + Gochima) fi sirna tuqaalee sirrii hordofee barreeffameera.",
+      "seera_ykn_foormulaa": "Seerluga fi sirna tuqaalee",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "\"ቢሆን ኖሮ ዝናብ ጥሎ ጸሀይዋ አትበረታም ነበር፡፡\" ይህ ዐ.ነገር ተስተካክሎ ሲጻፍ ___ ይሆናል፡፡",
+      "filannoowwan": {
+        "A": "ኖሮ ቢሆን ዝናብ ጥሎ አትበረታም ጸሀይዋ ነበር፡፡",
+        "B": "ዝናብ ጥሎ ቢሆን ኖሮ ጸሀይዋ አትበረታም ነበር፡፡",
+        "C": "ዝናብ ቢሆን ኖሮ አትበረታም ነበር ጸሀይዋ፡፡",
+        "D": "አትበረታም ነበር ጸሀይዋ ዝናብ ጥሎ ቢሆን ኖሮ፡፡"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Hima haalaa (conditional sentence) sirrii keessatti 'ዝናብ ጥሎ ቢሆን ኖሮ ጸሀይዋ አትበረታም ነበር፡፡' jedhamee tartiibaan barreeffama.",
+      "seera_ykn_foormulaa": "Tartiiba himaa (የዐረፍተ ነገር አወቃቀር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "በትክክል የተጻፈው ዐ.ነገር የቱ ነው?",
+      "filannoowwan": {
+        "A": "ሀሊማ በትምህርቷ በረታች፡፡",
+        "B": "ጠቃሚ ነው ስራ ለሰው ልጅ፡፡",
+        "C": "ጠንክሮ መስራት አለበት ህዝባችን፡፡",
+        "D": "ማጥናት ተግተው አለባቸው ተማሪዎች፡፡"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "'ሀሊማ በትምህርቷ በረታች፡፡' matima ('ሀሊማ') jalqaba irratti, gochima ('በረታች') immoo dhuma irratti kaa'uun sirriitti barreeffameera.",
+      "seera_ykn_foormulaa": "Seerluga himaa (SOV)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "ከሚከተሉት ቃላት ውስጥ አንዱ በግስ የቃል ክፍል ውስጥ ይመደባል፡፡",
+      "filannoowwan": {
+        "A": "ቀይ",
+        "B": "ወደ",
+        "C": "ወፍ",
+        "D": "በላ"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'ቀይ' maqibsii, 'ወደ' durduubee, 'ወፍ' maqaa yoo ta'an, 'በላ' (nyaate) immoo gochima ('ግስ') dha. (Filannoo D waraqaa irraa haqame kitaaba irratti hundaa'uun sirreeffame).",
+      "seera_ykn_foormulaa": "Gareewwan jechootaa (የቃል ክፍሎች)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "ድርብ አረፍተ ነገር የሆነው የቱ ነው?",
+      "filannoowwan": {
+        "A": "ሮባ ዛሬ መጣ፡፡",
+        "B": "ፌዝ ያስንቃል ያዋርዳልም፡፡",
+        "C": "መገርቱ በትምህርቷ ጎበዝ ናት፡፡",
+        "D": "ሰሚራ ከመጣች እመጣለሁ፡፡"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "'ፌዝ ያስንቃል ያዋርዳልም፡፡' ciroowwan of danda'oo lama ('ፌዝ ያስንቃል' fi 'ፌዝ ያዋርዳል') walqabsiiftuu '-ም' tiin waan walqabateef hima dachaa ('ድርብ ዐረፍተ ነገር') ti.",
+      "seera_ykn_foormulaa": "Gosa himootaa (ድርብ ዐረፍተ ነገር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "\"ስለሮጠች\" የሚለው ነጻና ጥገኛ ምዕላድ ተነጣጥሎ ሲጻፍ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ስለ-ሮጠ-ች",
+        "B": "ስ-ለ- ሮጠ-ች",
+        "C": "ስለ-ሮ-ጠ-ች",
+        "D": "ስለ-ሮጠች"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'ስለሮጠች' jedhu dursituu 'ስለ-' (sababa), hundee bilisaa 'ሮጠ-' (fiige) fi dhumtuu '-ች' (isheen/dhalaa) jedhamuun addaan ba'a.",
+      "seera_ykn_foormulaa": "Xiin-jecha / Morfooloojii (ነጻና ጥገኛ ምዕላድ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "ስለግለ ታሪክ ጽሁፍ ትክክል የሆነው ሀሳብ የቱ ነው?",
+      "filannoowwan": {
+        "A": "በሌላ ሰው የሚጻፍ ጽሁፍ ነው፡፡",
+        "B": "የትውልድ ቦታና ዘመን አይጠቅስም፡፡",
+        "C": "የአስተዳደግ ሁኔታ አይካተትበትም፡፡",
+        "D": "በባለቤቱ የሚጻፍ ጽሁፍ ነው፡፡"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Seenaa dhuunfaa ofii ('ግለ ታሪክ' / Autobiography) namni tokko waa'ee jireenya ofii ofuma isaatiin ('በባለቤቱ') kan barreessuudha.",
+      "seera_ykn_foormulaa": "Gosa barreeffamaa (ግለ ታሪክ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "ፋጡማ ጎበዘች ___ በፈተና ከፍተኛ ውጤት አመጣች፡፡",
+      "filannoowwan": {
+        "A": "ሆኖም",
+        "B": "ስለዚህ",
+        "C": "ነገር ግን",
+        "D": "ወይም"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sababa ('ጎበዘች') fi bu'aa ('ከፍተኛ ውጤት አመጣች') walqabsiisuuf walqabsiiftuun 'ስለዚህ' (kanaafuu) sirriidha.",
+      "seera_ykn_foormulaa": "Walqabsiiftota (አያያዥ ቃላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "አየሩ ይበርዳል ___ ጉዳት አያመጣም፡፡",
+      "filannoowwan": {
+        "A": "ሆኖም",
+        "B": "ምክንያቱም",
+        "C": "እና",
+        "D": "ስለዚህ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Yaada faallaa/garaagarummaa qaban ('qorraa dha' garuu 'miidhaa hingeessisu') walqabsiisuuf 'ሆኖም' (ta'us/garuu) ni fayyada.",
+      "seera_ykn_foormulaa": "Walqabsiiftota (አያያዥ ቃላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "እንዴት ማጥናት እንችላለን ___ በባዶ ቦታው የሚገባው ስርዓተ ነጥብ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "::",
+        "B": "፤",
+        "C": "?",
+        "D": "፣"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Himichi jecha gaaffii 'እንዴት' (akkamitti) jedhuun waan eegaleef dhuma irratti mallattoon gaaffii ('?') gala.",
+      "seera_ykn_foormulaa": "Sirna tuqaalee (ስርዓተ ነጥብ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "እንኳን ደህና መጣችሁ ___ በባዶ ቦታው የሚገባው ስርዓተ ነጥብ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "፣",
+        "B": "!",
+        "C": "::",
+        "D": "፤"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Himichi miira gammachuu fi simannaa cimaa waan ibsuuf mallattoon raajeffannoo ('!') dhuma irratti gala.",
+      "seera_ykn_foormulaa": "Sirna tuqaalee (ስርዓተ ነጥብ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "ተማሪዎቹ በትምህርታቸው ጥሩ ውጤት ለማምጣት ___ ፡፡ ይህ ጅምር ዐ.ነገር ተሟልቶ ሲጻፍ ___ ይሆናል፡፡",
+      "filannoowwan": {
+        "A": "ጊዜያቸውን በከንቱ እያጠፉ ነው፡፡",
+        "B": "ጥናታቸውን ትተው እየተጫወቱ ነው፡፡",
+        "C": "ከትምህርት ገበታቸው እየቀሩ ነው፡፡",
+        "D": "በህብረት ጠንክረው እያጠኑ ነው፡፡"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Qabxii gaarii fiduuf tarkaanfiin sirrii fi walsimu 'በህብረት ጠንክረው እያጠኑ ነው፡፡' (gamtaan cimanii qo'achaa jiru) jedhuudha.",
+      "seera_ykn_foormulaa": "Guutuu himaa (ዐረፍተ ነገር ማሟላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "መሬቱ ጥሩ ምርት ሰጠ፡፡ በዚህ ዐ.ነገር ውስጥ የተሰመረበት ('መሬቱ') ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ባለቤት",
+        "B": "ተሳቢ",
+        "C": "ግስ",
+        "D": "ቅጽል"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'መሬቱ' (lafti) isa gocha 'ሰጠ' raawwate waan ta'eef matima ('ባለቤት' / subject) himichaati.",
+      "seera_ykn_foormulaa": "Caasaa himaa (ባለቤት፣ ተሳቢና ግስ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "ፎዝያ ቤተሰቦቿን ትወዳለች፡፡ በዚህ ዐ.ነገር ውስጥ የተሰመረበት ('ቤተሰቦቿን') ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ባለቤት",
+        "B": "ግስ",
+        "C": "ቅጽል",
+        "D": "ተሳቢ"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Himicha keessatti 'ቤተሰቦቿን' (maatii ishee) maxxantuu '-ን' fudhatee isa gochi jaalachuu irratti raawwatame waan ta'eef aantoo ('ተሳቢ' / object) dha.",
+      "seera_ykn_foormulaa": "Caasaa himaa (ባለቤት፣ ተሳቢና ግስ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "ለፀረ ኤች አይ ቪ ህክምና የተመዘገቡ ህሙማን ከዓመት ዓመት ___",
+      "filannoowwan": {
+        "A": "እየቀነሰ መጥቷል፡፡",
+        "B": "ተመሳሳይ ነው፡፡",
+        "C": "ከፍ ዝቅ ይላል፡፡",
+        "D": "እየጨመረ መጥቷል፡፡"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Akka gabatee kennameetti lakkoofsi namoota galmaa'anii: 2003 (580,919) -> 2004 (602,215) -> 2005 (744,330) -> 2006 (805,948) waan ta'eef waggaa waggaan dabalaa ('እየጨመረ መጥቷል') dhufeera.",
+      "seera_ykn_foormulaa": "Dubbisuu fi xiinxala gabatee",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "መድሀኒቱን በመውሰድ ላይ ያሉ ከፍተኛ ደረጃ የደረሰው በየትኛው ዓመት ነው?",
+      "filannoowwan": {
+        "A": "በ2003 ዓ.ም",
+        "B": "በ2006 ዓ.ም",
+        "C": "በ2004 ዓ.ም",
+        "D": "በ2005 ዓ.ም"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Sarara 'መድሀኒት በመውሰድ ላይ ያሉ' jalatti lakkoofsi olaanaan 344,344 kan galmaa'e bara 2006 ዓ.ም dha.",
+      "seera_ykn_foormulaa": "Dubbisuu fi xiinxala gabatee",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "በፀረ ኤች አይ ቪ ህክምና የተመዘጋቢ ቁጥር ዝቅተኛ የሆነው በየትኛው ዓመት ነው?",
+      "filannoowwan": {
+        "A": "2006 ዓ.ም",
+        "B": "2005 ዓ.ም",
+        "C": "2004 ዓ.ም",
+        "D": "2003 ዓ.ም"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Lakkoofsi galmaa'otaa gadaanaan (580,919) kan argamu bara 2003 ዓ.ም dha.",
+      "seera_ykn_foormulaa": "Dubbisuu fi xiinxala gabatee",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "በ2005 ዓ.ም መድሀኒት የጀመሩት ከ2003 ዓ.ም ጋር ሲነጻጸር ያለው ልዩነት ስንት ነው?",
+      "filannoowwan": {
+        "A": "9,520",
+        "B": "16,341",
+        "C": "105,867",
+        "D": "61,055"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Bara 2005 qoricha kan jalqaban = 439,301; bara 2003 = 333,434. Garaagarummaan: 439,301 - 333,434 = 105,867.",
+      "seera_ykn_foormulaa": "Herrega fi xiinxala gabatee: Liyuunnat = 2005 - 2003",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "በ2004 ዓ.ም መድሀኒት በመውሰድ ላይ ያሉና መድሀኒት የጀመሩ በጥቅሉ ስንት ናቸው?",
+      "filannoowwan": {
+        "A": "805,948",
+        "B": "613,497",
+        "C": "492,689",
+        "D": "914,353"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Bara 2004 qoricha kan jalqaban (342,954) + qoricha fudhachaa kan jiran (270,543) = 613,497.",
+      "seera_ykn_foormulaa": "Herrega fi xiinxala gabatee: Ida'ama = 342,954 + 270,543",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "መድሀኒቱን በመጠቀም ላይ ያሉ በመቶኛ ዝቅተኛ ሆኖ የተመዘገበው መቼ ነው?",
+      "filannoowwan": {
+        "A": "2003 ዓ.ም",
+        "B": "2004 ዓ.ም",
+        "C": "2005 ዓ.ም",
+        "D": "2006 ዓ.ም"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dhibbeentaan qoricha fayyadamaa jiranii: 2003 (42.65%), 2004 (44.92%), 2005 (41.49%), 2006 (42.72%). Kanaaf inni gadaanaan bara 2005 ዓ.ም (41.49%) dha.",
+      "seera_ykn_foormulaa": "Dubbisuu fi xiinxala gabatee",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "በ2005 ዓ.ም መድሀኒቱን በመውሰድ ላይ ያሉና በፀረ ኤች አይ ቪ ህክምና የተመዘገቡ መካከል ምን ያህል ልዩነት አለ?",
+      "filannoowwan": {
+        "A": "333,114",
+        "B": "461,604",
+        "C": "435,470",
+        "D": "105,319"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Bara 2005 kan galmaa'an (744,330) - qoricha fudhachaa kan jiran (308,860) = 435,470.",
+      "seera_ykn_foormulaa": "Herrega fi xiinxala gabatee: 744,330 - 308,860",
+      "madda_dabalataa": "gabatee_1"
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "ስለማዳመጥ ክሂል ትክክል ያልሆነው ሀሳብ የቱ ነው?",
+      "filannoowwan": {
+        "A": "የማዳመጥ ክሂል መረጃን ለመቀበል ይረዳል፡፡",
+        "B": "የማዳመጥ ክሂል በትምህርት አይዳብርም፡፡",
+        "C": "ሳይንስና ቴክኖሎጂ ለማዳመጥ ክሂል ጠቀሜታ ይሰጣል፡፡",
+        "D": "የማዳመጥ ክሂል ከቋንቋ ክሂሎች ውስጥ አንዱ ነው፡፡"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Dandeettiin dhaggeeffachuu ('የማዳመጥ ክሂል') shaakalaa fi barumsaan ni gabbata malee hingabbatu jechuun dogoggora.",
+      "seera_ykn_foormulaa": "Dandeettiiwwan afaanii (የማዳመጥ ክሂል)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "ከሚከተሉት ቃላት ውስጥ አንዱ ስታዳምጡት ጠብቆና ላልቶ ሲነበብ ሁለት ፍቺ የሚሰጠው ቃል የቱ ነው?",
+      "filannoowwan": {
+        "A": "ገና",
+        "B": "ሰጠ",
+        "C": "አየ",
+        "D": "ሄደ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Jechi 'ገና' jedhu yoo laafee dubbifame 'ammallee / yeroo ammaa' yoo ta'u, yoo jabaatee dubbifame immoo 'Ayyaana Qillee / tapha qillee' jechuu ta'a. (Waraqaa irraa iddoo hinmul'anne sirreeffame).",
+      "seera_ykn_foormulaa": "Seera dubbisa sagalee (መጥበቅና መላላት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "የቋንቋ አገልግሎት የሆነው የቱ ነው?",
+      "filannoowwan": {
+        "A": "ሙሉነት",
+        "B": "ዘፈቀዳዊነት",
+        "C": "ማህበራዊነት",
+        "D": "መግባቢያነት"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "'ሙሉነት', 'ዘፈቀዳዊነት', fi 'ማህበራዊነት' amala afaanii yoo ta'an, 'መግባቢያነት' (walii galuuf tajaajiluu) immoo faayidaa/tajaajila afaaniiti.",
+      "seera_ykn_foormulaa": "Amalaa fi tajaajila afaanii",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "\"አንድ ቀን በወንዝ ዳር አህያ ከታች ጅብ ከላይ ሆነው ከወንዝ ውሃ ይጠጡ ነበር፡፡ ጅብም አህያዋን ውሃውን አታደፍርሽቢኝ አላት፡፡\" የዚህ ተረት መልዕክት ምንድን ነው?",
+      "filannoowwan": {
+        "A": "አህያ ውሃ እንደምትወድ መግለጽ ነው፡፡",
+        "B": "ጅብ ሁሌ ከወንዝ ውሃ እንደሚጠጣ ማሳየት ነው፡፡",
+        "C": "ጅብ ሆን ብሎ አህያን መተናኮሉን ማሳየት ነው፡፡",
+        "D": "አህያ እየፈራች ውሃ መጠጣቷን ማሳየት ነው፡፡"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Bishaan gara olii irraa gara gadiitti waan yaa'uuf harreen bishaan waraabessaa booressuu hindandeessu; kanaaf waraabessi sababa uumee ishee rakkisuuf ('ሆን ብሎ መተናኮሉን') agarsiisa.",
+      "seera_ykn_foormulaa": "Afoola fi ergaa sheekkoo (ተረት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "በክርክር ጊዜ ማክበር ያለብን ደንብ የቱ ነው?",
+      "filannoowwan": {
+        "A": "ያለተራ መናገር",
+        "B": "በመረጃ የተደገፈ ንግግር ማድረግ",
+        "C": "የተከራካሪን ሀሳብ ማንቋሸሽ",
+        "D": "የመከራከሪያ ጊዜን አለማክበር"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Yeroo falmii (ክርክር) yaada ofii ragaa fi odeeffannoo qabatamaan deeggaranii dhiyeessuun seera falmii isa olaanaadha.",
+      "seera_ykn_foormulaa": "Seera falmii (የክርክር ደንብ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "ወ/ሮ ከዲጃ፡ “ማህበራዊ ሚዲያ ሀሰትን በፍጥነት ያሰራጫል፡፡”\nአቶ አበበ፡ “ማህበራዊ ሚዲያ የግጭት መንስኤ ነው፡፡”\nወ/ሮ አበበች፡ “ማህበራዊ ሚዲያ ጥላቻ የሚዘራበት ነው፡፡”\nአቶ መገርሳ፡ “ማህበራዊ ሚዲያ በፍጥነት መረጃ ለማድረስ ያግዛል፡፡”\nስለማህበራዊ ሚዲያ አዎንታዊ ተጽዕኖ የሚፈጥር ንግግር ያደረገው ማን ነው?",
+      "filannoowwan": {
+        "A": "ወ/ሮ ከዲጃ",
+        "B": "አቶ አበበ",
+        "C": "ወ/ሮ አበበች",
+        "D": "አቶ መገርሳ"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Obbo Magarsaan faayidaa gaarii ('አዎንታዊ ተጽዕኖ') miidiyaan hawaasaa odeeffannoo saffisaan qaqqabsiisuuf qabu ibseera.",
+      "seera_ykn_foormulaa": "Dubbisuu fi hubannoo yaadaa",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "ሞሚና፡ “ዛሬ የምናጠናው የትምህርት አይነት ምንድን ነው?”\nመገርቱ፡ “___”",
+      "filannoowwan": {
+        "A": "ዛሬ ደስ የሚል ቀን ነው።",
+        "B": "የአማርኛ ቋንቋን ብናጠና ይሻላል።",
+        "C": "በሳይነስ ትምህርት ጥሩ ውጤት አመጣሁ።",
+        "D": "ትምህርት ቤት በጊዜ መሄድ አለብን፡፡"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Gaaffii 'gosa barnootaa kam qo'anna?' jedhuuf deebiin walsimu 'Afaan Amaaraa yoo qo'anne wayya' kan jedhuudha.",
+      "seera_ykn_foormulaa": "Waliin dubbii (ምልልስ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "መገርሳ፡ “እንደደረስን የቤት ስራችንን መስራት አለብን፡፡”\nመሐመድ፡ “አይ የቤት ስራ ከመስራታችን በፊት ትንሽ መጫወት አለብን።”\nደበላ፡ “___”",
+      "filannoowwan": {
+        "A": "እንደደረስን የቤት ስራችንን መስራት አለብን፡፡",
+        "B": "ለምን ትምህርት ቤት ቀረህ?",
+        "C": "አዎ ትክክል ነህ ትንሽ ብንጫወት ይሻላል።",
+        "D": "ትምህርት ቤታችን ከቤታችን ራቅ ይላል፡፡"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dabalaan yaada Mahaammad irratti waliigaluu isaa 'Eeyyee sirrii jette, xiqqoo yoo taphanne wayya' jedhee ibseera.",
+      "seera_ykn_foormulaa": "Waliin dubbii (ምልልስ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "አበበ፡ “ቤተሰቦቻችንን ከትምህርት ቤት መልስ መርዳት አለብን፡፡”\nጓደኛው፡ “___”",
+      "filannoowwan": {
+        "A": "አዎ! ትምህርቱ እየከበደ መጥቷል፡፡",
+        "B": "አዎ በህብረት ማጥናት አለብን፡፡",
+        "C": "አዎ በትርፍ ጊዜያችን ቤተሰቦቻችንን መርዳት አለብን፡፡",
+        "D": "አዎ ቤተሰቦቻችን እኛን ማገዝ አለባቸው፡፡"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Deebiin yaada Ababee deeggaruu fi walsimu 'Eeyyee yeroo boqonnaa keenyaatti maatii keenya gargaaruu qabna' jedhuudha.",
+      "seera_ykn_foormulaa": "Waliin dubbii (ምልልስ)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "\"ጠንክሮ መስራት ፍሬያማ ያደርጋል፡፡\" ይህ ንግግር ___",
+      "filannoowwan": {
+        "A": "አዎንታዊ ተጽእኖ አለው፡፡",
+        "B": "አሉታዊ ተጽእኖ አለው፡፡",
+        "C": "ትዕዛዛዊ አረፍተ ነገር ነው።",
+        "D": "ጥያቄያዊ አረፍተ ነገር ነው፡፡"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Cimanii hojjechuun bu'aa gaarii akka argamsiisu ibsuun hamilee namaa waan kakaasuuf dhiibbaa gaarii ('አዎንታዊ ተጽእኖ') qaba.",
+      "seera_ykn_foormulaa": "Xiinxala ergaa dubbii",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "የህይወት ታሪክን በንግግር ለማቅረብ ምን ማድረግ አለብን?",
+      "filannoowwan": {
+        "A": "ከርዕሱ ውጭ መናገር",
+        "B": "አፍ እንዳመጣጡ መናገር",
+        "C": "ቃላትን ሳይመርጡ ማውራት",
+        "D": "በቂ የሆነ መረጃ መሰብሰብ"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Seenaa jireenya namaa haasawaan dhiyeessuun dura odeeffannoo fi ragaa gahaa walitti qabachuun barbaachisaadha.",
+      "seera_ykn_foormulaa": "Dandeettii dubbachuu (የንግግር ክሂል)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "\"ልጅቷ ዛሬ ጠዋት መጣ::\" በዚህ ንግግር የሚታየው የስዋስው ስህተት ___",
+      "filannoowwan": {
+        "A": "የቁጥር አለመስማማት",
+        "B": "የጊዜ አለመስማማት",
+        "C": "የጾታ አለመስማማት",
+        "D": "የመደብ አለመስማማት"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Matimni 'ልጅቷ' (intaltittiin - saala dhalaa) yoo ta'u, gochimni 'መጣ' (dhufe - saala dhiiraa) jedhamee barreeffameera; sirriin isaa 'መጣች' ta'uu qaba ture. Kanaaf dogoggora walsimuu dhabuu saalaa ('የጾታ አለመስማማት') ti.",
+      "seera_ykn_foormulaa": "Seerluga walsimannaa saalaa (የጾታ ስምምነት)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "በድርሰት ውስጥ ወደ ዋና ጉዳይ እያዋዛ የሚያስገባው የድርሰት ክፍል ___ ይባላል፡፡",
+      "filannoowwan": {
+        "A": "መግቢያ",
+        "B": "መደምደሚያ",
+        "C": "ማዕከላዊ",
+        "D": "ሀተታ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Kutaan barruu (ድርሰት) dubbisaa gara yaada ijoo (ሀተታ) tti qopheessee seensisu seensa ('መግቢያ' / Introduction) jedhama. (Waraqaa irraa iddoo hinmul'anne sirreeffame).",
+      "seera_ykn_foormulaa": "Caasaa barruu (የድርሰት ክፍሎች)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "አመዛዛኝ ድርሰት ከተራኪ ድርሰት የሚለየው በምንድን ነው?",
+      "filannoowwan": {
+        "A": "የድርሰት አጻጻፍ ደንብን አለመከተሉ ነው፡፡",
+        "B": "ሁለት ሀሳቦችን በማነጻጸር የሚያቀርብ ነው፡፡",
+        "C": "ስለ አንድ ጉዳይ መተረኩ ነው።",
+        "D": "ስለአንድ ጉዳይ በስዕል ማቅረቡ ነው፡፡"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Barruun madaalaa/falmii ('አመዛዛኝ ድርሰት' / Argumentative essay) yaadota lama wal bira qabee madaaluun kan dhiyeessu yoo ta'u, barruun seenessaa ('ተራኪ') garuu seenaa/taatee tartiibaan seenessa.",
+      "seera_ykn_foormulaa": "Gosoota barruu (የድርሰት አይነቶች)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "አፈታሪክ ___ ነው።",
+      "filannoowwan": {
+        "A": "የህይወት ታሪክ አይነት",
+        "B": "አመዛዛኝ ድርሰት",
+        "C": "ስዕላዊ ድርሰት",
+        "D": "የስነቃል አይነት"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Oduu durii / seenaan afaaniin daddarbu ('አፈታሪክ' / Legend/Folklore) damee afoolaa ('የስነቃል አይነት') keessatti ramadama.",
+      "seera_ykn_foormulaa": "Afoola (ስነቃል)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "በልቦለዱ ውስጥ የልቦለድ ባለታሪክ ___ ይባላል፡፡",
+      "filannoowwan": {
+        "A": "መቼት",
+        "B": "ሴራ",
+        "C": "ገጸባህሪ",
+        "D": "አንጻር"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Asoosama keessatti qaamni gocha raawwatuu fi seenaan irratti ijaaramu namfakkii ('ገጸባህሪ' / Character) jedhama.",
+      "seera_ykn_foormulaa": "Caacculee asoosamaa (የልቦለድ አላባውያን)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "“አህያ የሌለው በቅሎ ይንቃል\" የሚለው ምሳሌያዊ አነጋገር መልዕክት ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ምንም የሌለው ያለውን ይንቃል",
+        "B": "በቅሎ ከአህያ ይበልጣል",
+        "C": "አህያ በቅሎን ትንቃለች",
+        "D": "በቅሎ መውለድ አትችልም"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Mammaaksi kun nama ofii isaatii homaa hinqabne garuu qabeenya yookaan sadarkaa nama biraa tuffatu ibsa.",
+      "seera_ykn_foormulaa": "Mammaaksa (ምሳሌያዊ አነጋገር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "\"ሲሮጡ የታጠቁት ሲሮጡ ይፈታል\" ለሚለው ምሳሌያዊ አነጋገር በመልዕክቱ የሚመሳሰለው ምሳሌያዊ አነጋገር ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ከመሞት መሰንበት",
+        "B": "አትሩጥ አንጋጥ",
+        "C": "የጅብ ችኩል ቀንድ ይነክሳል",
+        "D": "ታሞ ከመማቀቅ አስቀድሞ መጠንቀቅ"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Mammaaksonni lamaanuu jarjaraan (ariitiin) hojii hojjechuun badii fi dogoggora akka fidu ibsu.",
+      "seera_ykn_foormulaa": "Mammaaksa (ምሳሌያዊ አነጋገር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "የጸጸት መልዕክት የሚያስተላልፈው ምሳሌያዊ አነጋገር የቱ ነው?",
+      "filannoowwan": {
+        "A": "ለላም ቀንዷ አይከብዳትም",
+        "B": "ጅብ ከሄደ ውሻ ጮኸ",
+        "C": "ሳይቦካ ተከካ",
+        "D": "ድር ቢያብር አንበሳ ያስር"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "'ጅብ ከሄደ ውሻ ጮኸ' (erga waraabessi darbee sareen dutti) erga yeroon darbee booda gaabbuu yookaan tarkaanfii fudhatanii faayidaa dhabuu agarsiisa.",
+      "seera_ykn_foormulaa": "Mammaaksa (ምሳሌያዊ አነጋገር)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "ከሚከተሉት ውስጥ አንዱ ግጥም ከዝርው የሚለይበት ባህሪ ነው፡፡",
+      "filannoowwan": {
+        "A": "ቃላት መጠቀሙ",
+        "B": "መልዕክት ማስተላለፍ",
+        "C": "የስርዓተ ነጥብ አጠቃቀም",
+        "D": "የአነባበብ ስልት"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Walaloon ('ግጥም') barreeffama idilee ('ዝርው') irraa yeedaloo, mana rukuttaa fi haala dubbisaa ('የአነባበብ ስልት') isaatiin adda ta'a.",
+      "seera_ykn_foormulaa": "Walaloo fi barruu idilee (ግጥምና ዝርው)",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "ድርሰት ለመጻፍ የመጀመሪያው ተግባር መሆን ያለበት ምንድን ነው?",
+      "filannoowwan": {
+        "A": "ርዕስ መምረጥ",
+        "B": "ማርቀቅ",
+        "C": "ማረም",
+        "D": "መገምገም"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Barruu barreessuu keessatti tarkaanfiin jalqabaa mata-duree filachuu ('ርዕስ መምረጥ') dha.",
+      "seera_ykn_foormulaa": "Tartiiba barruu barreessuu",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "\"ከሰል ለነጭ ልብስ እንዲሆነው አጥፊ\nከክፉም የዋለ ክፋትን አትራፊ\"\nየዚህ ግጥም መልዕክት ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ክፉ ሰው ስራው ጥፋት",
+        "B": "ክሰል ነጭ ልብስን ያበላሻል",
+        "C": "ክፉ ሰው የትም ይውላል",
+        "D": "ከክፉ የዋለ ክፋትን ይማራል"
+      },
+      "deebii_sirrii": "D",
+      "ibsa_beekumsa_waliigalaa": "Walalichi akkuma cileen uffata adii xureessu, namni nama badaa wajjin oolus amala badaa akka baratu ibsa.",
+      "seera_ykn_foormulaa": "Xiinxala ergaa walaloo",
+      "madda_dabalataa": null
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "ምንባቡ ስንት አንቀጽ አለው?",
+      "filannoowwan": {
+        "A": "አንድ",
+        "B": "ሁለት",
+        "C": "ሶስት",
+        "D": "አራት"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Dubbisichi keeyyatoota sadii ('ሶስት' paragraphs) of keessaa qaba.",
+      "seera_ykn_foormulaa": "Dubbisuu fi hubannoo",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "የምንባቡ ዋና ሀሳብ ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "በራስ መተማመን አደጋ አለው",
+        "B": "በራስ መተማመን ከፍና ዝቅ ሊል ይችላል",
+        "C": "በራስ መተማመን ዋጋ የለውም",
+        "D": "በራስ መተማመን አያስፈልግም"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Yaadni ijoon dubbisichaa ofitti amanamummaan ol ka'uu fi gadi bu'uu akka danda'uu fi dhiibbaa inni geessisu ibsuudha.",
+      "seera_ykn_foormulaa": "Yaada ijoo dubbisaa",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "\"ስኬታማ\" ለሚለው ቃል አውዳዊ ፍቺው ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ውጤታማ",
+        "B": "ደስተኛ",
+        "C": "ተባባሪ",
+        "D": "ልባማ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Dubbisicha keessatti 'ስኬታማ' jechuun milkaa'aa / bu'a qabeessa ('ውጤታማ') jechuudha.",
+      "seera_ykn_foormulaa": "Hiika galumsaa (አውዳዊ ፍቺ)",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "\"ተጽዕኖ\" ለሚለው ቃል አውዳዊ ፍቺው ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "እርዳታ",
+        "B": "እገዛ",
+        "C": "ጫና",
+        "D": "ድጋፍ"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "'ያለምንም ተጽዕኖ' jechuun dhiibbaa yookaan 'ጫና' tokko malee jechuudha.",
+      "seera_ykn_foormulaa": "Hiika galumsaa (አውዳዊ ፍቺ)",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "ዓለም ክፉ እንደሆነች የሚያስቡት እነማን ናቸው?",
+      "filannoowwan": {
+        "A": "በራስ መተማመን ያላቸው ሰዎች",
+        "B": "በራስ መተማመናቸው ዝቅ ያለባቸው ሰዎች",
+        "C": "በእምነት የበረቱና የጠነከሩ ሰዎች",
+        "D": "ስለዓለም ግድ የሌላቸው ሰዎች"
+      },
+      "deebii_sirrii": "B",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 2ffaa keessatti namoonni ofitti amanamummaan isaanii gadi bu'e ('በራስ መተማመናቸው የወረደ ሰዎች') addunyaan hamtuu itti fakkaatti jedhameera.",
+      "seera_ykn_foormulaa": "Dubbisuu fi hubannoo",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "አንደኛውን አንቀጽ ከሁለተኛው አንቀጽ ጋር ያያዘው ቃል ___ ነው፡፡",
+      "filannoowwan": {
+        "A": "ይሁንና",
+        "B": "ስለሆነም",
+        "C": "ሁሌም ቢሆን",
+        "D": "በተለይ"
+      },
+      "deebii_sirrii": "A",
+      "ibsa_beekumsa_waliigalaa": "Keeyyatni 2ffaan jecha 'ይሁንና' (ta'us / garuu) jedhuun eegalee keeyyata 1ffaa wajjin walqabsiiseera.",
+      "seera_ykn_foormulaa": "Walqabsiiftota keeyyataa",
+      "madda_dabalataa": "dubbisa_1"
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "ስህተት ከሰሩ ሁሌም ራሳቸውን የሚወቅሱት እነማን ናቸው?",
+      "filannoowwan": {
+        "A": "በራስ መተማመናቸው ከፍ ያሉ ሰዎች ናቸው፡፡",
+        "B": "ለስራቸው ትኩረት የማይሰጡ ሰዎች ናቸው፡፡",
+        "C": "በራስ መተማመናቸው ዝቅ ያሉ ሰዎች ናቸው፡፡",
+        "D": "ስህተት እንዳይሰሩ የሚጠነቀቁ ሰዎች ናቸው፡፡"
+      },
+      "deebii_sirrii": "C",
+      "ibsa_beekumsa_waliigalaa": "Keeyyata 3ffaa keessatti namoonni ofitti amanamummaan isaanii gadi bu'e ('በራስ መተማመናቸው የወረደ ሰዎች') dogoggora yoo hojjetan yeroo hunda of komatu jedhameera.",
+      "seera_ykn_foormulaa": "Dubbisuu fi hubannoo",
+      "madda_dabalataa": "dubbisa_1"
+    }
+  ]
+}
