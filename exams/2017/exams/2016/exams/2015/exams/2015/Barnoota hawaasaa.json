@@ -1,0 +1,728 @@
+{
+  "qormaata": "Qorumsa Barnoota Hawaasaa Kutaa 8ffaa",
+  "bara": "2015/2023",
+  "qaama_qopheesse": "Biiroo Barnootaa Oromiyaa (BBO)",
+  "baayina_gaaffilee": 60,
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Humni irra lafaa teessuma lafaa jijjiiru kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Dhoohiinsa voolkaanoo",
+        "B": "Hoollannaa lafaa",
+        "C": "Lolaa bishaanii",
+        "D": "Baqaqiinsa lafaa"
+      }
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Sululli guddaan qiinxamaa baha Afrikaa kan uumame sababa kamiini?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Dadacha'iinsa lafaa",
+        "B": "Baqaqiinsa lafaa",
+        "C": "Dhoohiinsa voolkaanoo",
+        "D": "Hoollannaa Lafaa"
+      }
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Naannoo hoo'aafi hanqinni roobaa jirutti caalatti haramni biyyee humna kamiin uumama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Lolaa bishaanii",
+        "B": "Hoollannaa lafaa",
+        "C": "Cabbii baqe",
+        "D": "Bubbee"
+      }
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Baqqaanota qilleensa marsaa lafaa asiin gadii keessaa hunda caalaa qabbanaa'an yookiin qorraan kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Tiroopoosfeerii",
+        "B": "Meesoosfeerii",
+        "C": "Termoosfeerii",
+        "D": "Istiraatoosfeerii"
+      }
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "Magaalaa Adaamatti torbee darbe rooba ture. Torbee kana immoo caama. Himni kun waa'ee Adaamaa maal ibsuu barbaadeti?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ulfaatina qilleensaa",
+        "B": "Qilleensa baramaa",
+        "C": "Qilleensa jijjiiramaa",
+        "D": "Teempireechara"
+      }
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Magaalan Adaamaa Asallaa irra hoo'ituu kan taateef caalatti too'attoota qilleensa baramaa keessaa isa kamiini?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Fageenya qaama bishaanii irraa jiru",
+        "B": "Garaagarummaa teessuma lafaa",
+        "C": "Dagalee lafaa (laatiitiyuudii)",
+        "D": "Adda addummaa ifa aduu"
+      }
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "Maaliif naannon kibba dhiha Oromiyaa baha Oromiyaa irra magariisa ta'e?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Rooba guddaa waan qabuufi",
+        "B": "Hanqina roobaa waan qabuufi",
+        "C": "Qaama bishaanitiin waan daangeffamuufi",
+        "D": "Dagalee lafaa (laatiitiyuudii)"
+      }
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Aadaa ilaalchisee himni sirrii ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Aadaan yeroo yeroon nijijjiirama.",
+        "B": "Aadaan hinjijjiiramu yookiin dhaabbataadha.",
+        "C": "Aadaan ummata Itoophiyaa hunduu tokkodha.",
+        "D": "Aadaawwan ummata Itoophiyaafi Afrikaa tokkodha."
+      }
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Adeemsa jirbii gara huccuutti jijjiiruu sochii dinagdee sadarkaa kam keessatti ramadama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sadarkaa 1ffaa",
+        "B": "Sadarkaa 2ffaa",
+        "C": "Sadarkaa 3ffaa",
+        "D": "Sadarkaa 4ffaa"
+      }
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "Ummanni lakkoofsa guddaa baadiyyaa biyya keenyaa hojii kam irratti bobba'ee jiraata?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Beeyladoota horsiisuu",
+        "B": "Albuuda baasuu",
+        "C": "Lafa qotuu",
+        "D": "Qonna makaa"
+      }
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Amala qonnaa biyyoota guddachaa jiranii kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Humna namaa lakkoofsa xiqqaa ta'e qaba.",
+        "B": "Sochii dinagdee ammayyoome.",
+        "C": "Madda galii ummata baay'eti.",
+        "D": "Sochii dinagdee sadarkaa lammaffaadha."
+      }
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "Jalqabamuu daldalaatiif maaltu sababa ta'e?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Naannoo naannotti walfakkaachuu omishaalee",
+        "B": "Tasgabbiifi nageenyi dhabamuu",
+        "C": "Walfakkaachuu teeknooloojiifi aadaa",
+        "D": "Naannolee gidduu garaagarummaan omishaalee jiraachuu"
+      }
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Meeshaa meeshadhaan waljijjiiruun dagaagina kamiif gumaache?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Albuuda baasuu",
+        "B": "Qonna",
+        "C": "Turiizimii",
+        "D": "Daldala"
+      }
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Bittaafi gurgurttaan omishaalee daangaa biyyaa qaxxaamuree gaggeeffamu maal jedhama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Daldala biyya keessaa",
+        "B": "Gargaarsa alaa",
+        "C": "Daldala alaa",
+        "D": "Daawwannaa biyya alaa"
+      }
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Maddi guddaan omishaalee al-ergii Itoophiyaa sochii dinagdee sadarkaa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sadarkaa 1ffaa",
+        "B": "Sadarkaa 2ffaa",
+        "C": "Sadarkaa 3ffaa",
+        "D": "Sadarkaa 4ffaa"
+      }
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Fedhiifi dhiyeessii ilaalchisee himni sirrii ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Fedhiin yoo xiqqaate dhiyeessiin nidabala",
+        "B": "Fedhiifi dhiyeessiin adeemsa walfakkaataa ta'e qabu",
+        "C": "Fedhiifi dhiyeessiin hariiroo hinqaban",
+        "D": "Fedhiin yoo dabale dhiyeessiinis nidabala"
+      }
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Gabaa bilisaa keessatti mirgi fayyadamtootaa maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Gatii meeshaalee ofiin murteessu",
+        "B": "Mirga filannoo omishaa dhabuu",
+        "C": "Mirga odeeffannoo argachuu",
+        "D": "Mirga qulqullina omishaalee eeguu"
+      }
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Walmadaaluun fedhiifi dhiyeessii gatii omishaa irratti dhiibbaa akkamii qaba?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Gatiin omishaalee nidabala",
+        "B": "Gatii omishaalee irratti jijjiiramni guddaan hin jiru",
+        "C": "Gatiin omishaa nihir'ata",
+        "D": "Fayyadamtoonni omisha bituu dhiisu"
+      }
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Faayidaalee gibira kaffaluu keessatti kan hinhammatamne kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Fooyya'iinsa haala jireenya ummataa",
+        "B": "Saffisaan guddachuu dinagdee biyyaa",
+        "C": "Bu'uuraaleen tajaajila hawaasummaa babal'atuu",
+        "D": "Galiin nama dhuunfaa xiqqaachuu"
+      }
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Walitti dhufeenya ummataafi qabeenya uumamaa ilaalchisee jechi ummata humnaa gadii maal ibsa?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ummata dinagdeen hinguddanne",
+        "B": "Qabeenyi uumamaa baay'ina ummataa caaluu",
+        "C": "Baay'inni ummataa qabeenya uumamaa caaluu",
+        "D": "Baay'inni ummataafi qabeenyi uumamaa walgituu"
+      }
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Gocha namaa qabeenya uumamaa irratti dhiibbaa uumu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Faca'iinsa qabeenya uumamaa",
+        "B": "Qilleensa baramaa",
+        "C": "Teessuma lafaa",
+        "D": "Seeraan ala qabeenya uumamaa fayyadamuu"
+      }
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Faayidaa walmadaaluu qabeenya uumamaafi lakkoofsa ummataa maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ummanni jireenya qananii jiraachuu",
+        "B": "Babal'achuu hiyyummaa",
+        "C": "Manca'uu qabeenya uumamaa",
+        "D": "Dhabamuu carraa hojii"
+      }
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Malli qabeenya uumamaa ittifufiinsaan fayyadamnu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Filannoo malee fayyadamuu",
+        "B": "Magaalota keessatti konkolaattota baay'isuu",
+        "C": "Irra deebiin fayyadamuu",
+        "D": "Beekumsaan ala fayyadamuu"
+      }
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Lafa olka'oo irratti dalga qotuun caalatti bu'aa maalii qaba?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Harama biyyee lolaa bishaanitiin dhufu ittisa",
+        "B": "Lafti qonnaa akka babal'atu gargaara",
+        "C": "Biyyeen bubbeen akka hinharamne ittisa",
+        "D": "Hawatummaa naannoo dabala"
+      }
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Akka naannoo Oromiyaatti hojiin jijjiirama qilleensaa hambisuuf hojjetamaa jiru maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Bu'aalee bosonaa qofaan fayyadamuu jajjabeessuu",
+        "B": "Namni tokko biqiltuu tokko dhaabuu jedhu hojii irra oolchuu",
+        "C": "Madda anniisaa of hinhaaroomsine fayyadamuu jajjabeessuu",
+        "D": "Bosona ciruun qonnaa babal'isuu"
+      }
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "Waldhabiinsa biyyoota baha Afrikaatiif sababa kan ta'e ittifayyadama bishaan laga kamiiti?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Koongoo",
+        "B": "Waabee",
+        "C": "Naayil",
+        "D": "Hawaas"
+      }
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Abuurtoota asiin gadii keessaa addunyaan korboo ta'uu kan mirkaneesse eenyu?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Bartalomee",
+        "B": "Kiristoofar Koolombos",
+        "C": "Ferdinand Maajilaan",
+        "D": "Vaaskoo Da gamaa"
+      }
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Kanneen asiin gadii keessaa kamtu amala yaada bara haaraa ibsa?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Beekumsa dagaagfachuu",
+        "B": "Sabboonummaa guddisuu",
+        "C": "Amantii dagaagfachuu",
+        "D": "Daldala garbaa balleessuu"
+      }
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Bu'aa sochii haaromsaa kan ta'e hundeeffamuu amantaa kamiiti?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Hinduu'izimii",
+        "B": "Shinitoo",
+        "C": "Kaatoolikii",
+        "D": "Pirootestaantii"
+      }
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Sochiileen yaada bara haaraa biyya kam keessatti eegale?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Porchugaal",
+        "B": "Faransaay",
+        "C": "Ispeen",
+        "D": "Xaaliyaan"
+      }
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Kanneen asiin gadii keessaa isa kamtu amaloota bara haaraa dagaagan keessatti hinrammadamne?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sirna daldala garbaa balleessuu",
+        "B": "Sababa amansiisaan fayyadamuu",
+        "C": "Afaan dhalootaa guddisuu",
+        "D": "Qorannoo babal'isuu"
+      }
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Warraaqsa industirii sadarkaa tokkoffaa ilaalchisee yaada kamtu sirriitti qindaa'e?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Maddi anniisaa humna atoomikii ture.",
+        "B": "Maddi anniisaa elektiriika ture.",
+        "C": "Maddi anniisaa hurka ture.",
+        "D": "Maddi anniisaa elektiriikaafi atoomikii ture."
+      }
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Biyyi dura tokko turte sababa waraana ololaatiin iddoo lamatti qoodamte kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Raashiyaa",
+        "B": "Itoophiyaa",
+        "C": "Veetinaam",
+        "D": "Kooriyaa"
+      }
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Kanneen asiin gadii keessaa sababni battalaa waraana addunyaa 1ffaa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ajjeefamuu Firaansis Fardinaandi",
+        "B": "Aangoo qabaachuu mootummaa Naazii.",
+        "C": "Dagaaguu sabboonummaa",
+        "D": "Waldorgommii siyaasaa"
+      }
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Jijjiiramoota waraana addunyaa 1ffaa booda dhufe ilaalchisee yaada kamtu sirriidha?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Garaagarummaan siyaasaa Raashiyaafi Ameerikaa gidduutti uumamuu.",
+        "B": "Cimuu Impaayera durii kan akka Awustiroo-Hangaariifi Jarman.",
+        "C": "Diiggamuu Impaayera durii kan akka Awustiroo-Hangaariifi Jarman.",
+        "D": "Dhaabbanni mootummoota gamtoomanii hundeeffamuu."
+      }
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Kanneen asiin gadii keessaa bu'aa waraana addunyaa 2ffaa boodaa kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Hundeeffamuu liigii mootummootaa.",
+        "B": "Hundeeffamuu mootummoota gamtoomanii.",
+        "C": "Dagaaguu sabboonummaa",
+        "D": "Waldorgommii dinagdee."
+      }
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Waraana ololaa ilaalchisee yaada kamtu sirriitti qindaa'e?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Waraanni ololaa bara 1990 keessa eegale.",
+        "B": "Waraanni ololaa bara 1990 keessa xumurame.",
+        "C": "Waraanni ololaa dinagdee biyyoota Afrikaa cimseera.",
+        "D": "Waraanni ololaa bu'aa malee miidhaa hinqabu."
+      }
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Kanneen asiin gadii keessaa dirree waraanaa mootii Yohaannisiin walqabatu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Matammaa",
+        "B": "Kufiit",
+        "C": "Maqdalaa",
+        "D": "Doogaalii"
+      }
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Adeemsa daldala garbaa gara sirna kolonii akka jijjiiramu kan taasise maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Warraaqsa rifoormeeshinii",
+        "B": "Sochii bilisummaa Ameerikaa",
+        "C": "Sochii sabboonummaa",
+        "D": "Warraaqsa induustirii"
+      }
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Biyyoonni Awurooppaa Afrikaa kan koloneeffatan sababni ijoon maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sirna diimookiraasii dagaagsuuf",
+        "B": "Qabeenya Afrikaa saamuuf",
+        "C": "Amantii babal'isuuf",
+        "D": "Afrikaanota qaroomsuuf"
+      }
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "Sochiin farra kolonii Afrikaanotaa maaliif dursee milkaa'uu dhabe?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Olaantummaa meeshaa waraanaa qabaachuu Afrikaanotaa",
+        "B": "Qindoomina qabaachuu Afrikaanotaa",
+        "C": "Qindoomina dhabuu Afrikaanotaa",
+        "D": "Kutannoo walfakkaatu qabaachuu Afrikaanotaa"
+      }
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "Waajjirri dhaabbata tokkummaa Afrikaa Finfinnee kan ta'eef sababni ijoon maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Haalli teessuma lafa Itoophiyaa jireenyaaf mijataa ta'uu",
+        "B": "Biyyoota Afrikaa biroo caalaa Itoophiyaan soorettii ta'uu",
+        "C": "Itoophiyaan mallattoo bilisummaa ta'uu",
+        "D": "Haalli qilleensa Itoophiyaa jireenyaaf mijataa ta'uu"
+      }
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "Hundeeffama dhaabbata tokkummaa Afrikaa ilaalchisee fudhatama kan argate yaada garee _____ ti.",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Kaasaabilaankaa",
+        "B": "Monoroviyaa",
+        "C": "Biraazaaviili",
+        "D": "Daahomee"
+      }
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "Barreessaan dhaabbata Tokkummaa Afrikaa inni duraa eenyu jedhama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Dr. Kiflee Wadaajoo",
+        "B": "Dr. Kuwamee Nukurumaa",
+        "C": "Dr. Jomo Keniyaataa",
+        "D": "Dr. Oliseegoo Obasaanjoo"
+      }
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "Waajjirri mootummoota walta'insa Gaafa Afrikaa (IGAD) eessatti argama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Itoophiyaa",
+        "B": "Suudaan",
+        "C": "Keeniyaa",
+        "D": "Jibuutii"
+      }
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Kanneen asiin gadii keessaa hundeessaa mootummaa ammayyaa Itoophiyaa inni jalqabaa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Minilik",
+        "B": "Tewoderoos",
+        "C": "Yohannis",
+        "D": "Lij Iyaasuu"
+      }
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "Biyyi mootii Yohaannis waliin dura hariiroo gaarii qabdu booda gara diinummaatti jijjiiramte biyya kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Faransaay",
+        "B": "Ingiliizii",
+        "C": "Keeniyaa",
+        "D": "Suudaan"
+      }
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "Waraana Adawaatiif sababa kan ta'e waliigaltee _____ ti.",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Heweet",
+        "B": "Adawaa",
+        "C": "Finfinnee",
+        "D": "Wucaalee"
+      }
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "Daldala daandii dheeraa Itoophiyaa keessatti maqaan hogganaa garee daldaltoota durii eenyu jedhama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Nagaadraas",
+        "B": "Baldaraas",
+        "C": "Afaanuguus",
+        "D": "Jallabaa"
+      }
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "Bara durii biyyi daldala daandii dheeraa Itoophiyaa irratti hirmaachaa turte kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Giriik",
+        "B": "Armeeniyaa",
+        "C": "Faransaay",
+        "D": "Ameerikaa"
+      }
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "Kanneen asiin gadii keessaa dura mootii Minilik waliin hariiroo gaarii kan qabu booda gara diinummaa waraanatti jijjiirame biyya kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ameerikaa",
+        "B": "Ingilizii",
+        "C": "Xaaliyaan",
+        "D": "Raashiyaa"
+      }
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "Biyyoota asiin gadii keessaa Itoophiyaa waliin waraana kan hingaggeessine biyya kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Misirii",
+        "B": "Suudaan",
+        "C": "Keeniyaa",
+        "D": "Somaaliyaa"
+      }
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "Kanneen asiin gadii keessaa sababni waldhabinsa Tewoodroosifi Ingiliiz kan ta'e isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ingiliiz Itoophiyaa kolonneeffachuuf fedhii qabaachuu",
+        "B": "Itoophiyaan Ingiliiz kolonneeffachuuf fedhii qabaachuu",
+        "C": "Lammilee Ingiliiz mana hidhaa keessaa bilisa baasuuf",
+        "D": "Lammilee Itoophiyaa mana hidhaa keessaa bilisa baasuuf"
+      }
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "Yeroo weerara Somaalee (1977-1978) biyyi kallattiin Itoophiyaa gargaaruun beekamtu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Kuubaa",
+        "B": "Misirii",
+        "C": "Ameerikaa",
+        "D": "Faransaay"
+      }
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "Maloota qabeenya uumamaa kunuunsuu keessaa tokko isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Caalatti kan ofhaaroomsaniin fayyadamuu",
+        "B": "Itti fayyadamuu dhiisuu",
+        "C": "Iddoo argama isaanii jijjiiruu",
+        "D": "Caalatti kan of hinhaaroomsineen fayyadamuun"
+      }
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "Jijjiirama qilleensaa hir'isuuf hojiin hojjetamuu qabu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Namoota uumamuu jijjiirama qilleensaa babal'isan badhaasuu",
+        "B": "Gaasonni mana magariisaa akka dabalan gochuu",
+        "C": "Manca'ina bosonaa babal'isuu",
+        "D": "Biqiltoota dhaabuufi kunuunsuu"
+      }
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "Malli kunuunsa bosonaa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Kan nu fayyadan qofa kunuunsuu",
+        "B": "Bosona lafa gabbataa irraa dhabamsiisuu",
+        "C": "Bakka buusuun fayyadamuu",
+        "D": "Filannee fayyadamuu dhiisuu"
+      }
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "Gubuun bosonaafi boba'aa foosilii hundaa ol qabeenya uumamaa kam faala?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Qilleensa naannoo",
+        "B": "Bishaan garbaa",
+        "C": "Biyyee",
+        "D": "Ifa aduu"
+      }
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "Kamtu hanqina bishaanii fida?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Hir'achuu hoo'a addunyaa",
+        "B": "Faalama bishaanii",
+        "C": "Hir'achuu baay'ina ummataa",
+        "D": "Xiqqaachaa dhufuu qonna jallisii"
+      }
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "Rakkoon manca'ina bosonaa irraa maddu maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Biyyeen haramaaf saaxilama",
+        "B": "Lolaan bishaanii nihir'ata",
+        "C": "Kuufamni bishaan lafa jalaa nidabala",
+        "D": "Hammi kaarboondaayoksaayidii nihir'ata"
+      }
+    }
+  ]
+}
