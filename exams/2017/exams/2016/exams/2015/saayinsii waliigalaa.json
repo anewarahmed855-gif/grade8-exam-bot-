@@ -1,0 +1,740 @@
+{
+  "qormaata": "Qorumsa Saayinsii Waliigalaa Kutaa 8ffaa",
+  "bara": "2015/2023",
+  "qaama_qopheesse": "Biiroo Barnootaa Oromiyaa (BBO)",
+  "baayina_gaaffilee": 60,
+  "gaaffilee": [
+    {
+      "lakkoofsa": 1,
+      "gaaffii": "Kanneen armaan gadii keessaa yuunitii safartamoo bu'uuraa kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Niiwutoonii (N)",
+        "B": "Juulii (J)",
+        "C": "Meetira (m)",
+        "D": "Waatii (W)"
+      }
+    },
+    {
+      "lakkoofsa": 2,
+      "gaaffii": "Kanneen armaan gadii keessaa teermomeetiraan kan safaramu isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Dheerina",
+        "B": "Yeroo",
+        "C": "Hanga",
+        "D": "Teempireechara"
+      }
+    },
+    {
+      "lakkoofsa": 3,
+      "gaaffii": "Barattoonni lama minjaala 50cm dheeratu haala armaan gadiitiin yeroo sadii sadii safaran. Safara barattoonni geggeessan irratti hundaa'uun qixummaafi sirrummaa isaanii ilaalchisee kamtu dhugaadha?",
+      "gabatee": {
+        "mata_duree": ["Barataa", "Dheerina 1ffaa (seentimeetiraan)", "Dheerina 2ffaa (seentimeetiraan)", "Dheerina 3ffaa (seentimeetiraan)"],
+        "tarreewwan": [
+          ["A", "50.12", "49.98", "50.00"],
+          ["B", "45.12", "45.00", "44.98"]
+        ]
+      },
+      "suura": null,
+      "filannoowwan": {
+        "A": "A fi B'n sirrummaa ol'aanaa qabu.",
+        "B": "A'n qixummaa ol'aanaa yoo qabu, B'n sirrummaa ol'aanaa qaba.",
+        "C": "B'n qixummaa ol'aanaa yoo qabu, A'n sirrummaa ol'aanaa qaba.",
+        "D": "Hunduu deebii nita'a."
+      }
+    },
+    {
+      "lakkoofsa": 4,
+      "gaaffii": "Faayidaa qorannoo saayinsaawaa ilaalchisee kan dhugaa ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Duudhaawwan uumamaa hubachuuf fayyada.",
+        "B": "Amaloota nama dhuunfaa hubachuuf gargaara.",
+        "C": "Seerota uumamaa hubachuuf gargaara.",
+        "D": "Hunduu deebii nita'a."
+      }
+    },
+    {
+      "lakkoofsa": 5,
+      "gaaffii": "Maloota saayinsaawaa tarreeffaman keessaa tartiiba sirriitiin kan taa'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Yaada xummuraa kaa'uu, raga xiinxaluu, yaalii gaggeessuu, mala dhahuufi daawwannaadha.",
+        "B": "Yaalii gaggeessuu, raga xiinxaluu, yaada xummuraa kaa'uu, daawwannaafi mala dhahuudha.",
+        "C": "Daawwannaa, yaada xummuraa kaa'uu, raga xiinxaluu, mala dhahuufi yaalii gaggeessuudha.",
+        "D": "Daawwannaa, mala dhahuu, yaalii gaggeessuu, raga xinxaaluufi yaada xummuraa kaa'uudha."
+      }
+    },
+    {
+      "lakkoofsa": 6,
+      "gaaffii": "Qorannaa saayinsaawaa keessatti iftoomina, waliin hojjechuufi amanamummaan isa kam bakka bu'a?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Naamusa ogummaa",
+        "B": "Maloota saayinsaawaa",
+        "C": "Adeemsa bu'uuraa qorannoo",
+        "D": "Hunduu deebii nita'a"
+      }
+    },
+    {
+      "lakkoofsa": 7,
+      "gaaffii": "Yaadota maatarii asii gaditti ibsaman keessaa yaada Dimookiraatas kan ta'eefi faallaa yaada Aristootil kan ta'e isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Maatariin suudoo xiqqaa isa dhumaa bira hamma ga'amutti ciccita.",
+        "B": "Maatariin itti fufaa yookiin kan walirraa hin ciccinneedha.",
+        "C": "Maatariin amma dhuma hinqabneetti hiramuu nidanda'a.",
+        "D": "Maatariin dhaabbataafi daangeeffamaa miti."
+      }
+    },
+    {
+      "lakkoofsa": 8,
+      "gaaffii": "Chaarjiin sadhaatawaa pirootoonii meeqa?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "-1",
+        "B": "0",
+        "C": "+1",
+        "D": "+2"
+      }
+    },
+    {
+      "lakkoofsa": 9,
+      "gaaffii": "Atoomiin lakkoofsa atoomaawaa 13 fi lakkoofsa hangaa 27 qabu, lakkoofsi niwutiroonii isaa meeqa ta'a?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "13",
+        "B": "14",
+        "C": "27",
+        "D": "40"
+      }
+    },
+    {
+      "lakkoofsa": 10,
+      "gaaffii": "Kanneen asii gadii keessaa fakkeenya molakiyuulii atoom-lamee kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "CO",
+        "B": "O3",
+        "C": "Ne",
+        "D": "H2"
+      }
+    },
+    {
+      "lakkoofsa": 11,
+      "gaaffii": "Kanneen asii gadii keessaa hiika kompaawundoota orgaanikii kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Kompaawundoota haayidiroojiin kaarbooneetii ofkeessaa qabaniidha.",
+        "B": "Kompaawundoota kaarboon daayoksaayidii ofkeessaa qabaniidha.",
+        "C": "Kompaawundoota kaarboonii ofkeessaa qabaniidha.",
+        "D": "Kompaawundoota kaarbooneetota ofkeessaa qabaniidha."
+      }
+    },
+    {
+      "lakkoofsa": 12,
+      "gaaffii": "Foormulaan waliigalaa alkiinotaa isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "CnH2n+2",
+        "B": "CnH2n",
+        "C": "CnH2n-2",
+        "D": "CnH2n-1"
+      }
+    },
+    {
+      "lakkoofsa": 13,
+      "gaaffii": "Kanneen asii gadii keessaa foormulaan keemikaalaa heeksiinii kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "C6H6",
+        "B": "C6H10",
+        "C": "C6H12",
+        "D": "C6H14"
+      }
+    },
+    {
+      "lakkoofsa": 14,
+      "gaaffii": "Kompaawundoonni alkeenii miseensonni isaanii walduraa duubaan walitti aananii jiraniifi maatii tokko ta'an, gareen dhaabbataa isaan dabalaa adeeman isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "CH3-",
+        "B": "CH4",
+        "C": "C2H4",
+        "D": "-CH2-"
+      }
+    },
+    {
+      "lakkoofsa": 15,
+      "gaaffii": "Salfarii daakamaa fal'aana gubiinsaa irra kaa'uun, waadduu baansanii boba'aa jiru irra qabuun yommuu gubachuu eegalu kuusaa gaasii keessa seensisuun waraqaan liitmasii cuquliisni jiidhaan yoo irra qabamu jijjiiramni amala asiidummaa salfar daayoksaayidii agarsiisu isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Waraqaan liitimasii cuquliisa irratti jijjiiramni mul'achuu dhabuu.",
+        "B": "Waraqaan liitimasii cuquliisni gara diimaatti jijjiiramuu.",
+        "C": "Waraqaan liitimasii cuquliisni gara magariisaatti jijjiiramuu.",
+        "D": "Waraqaan liitimasii cuquliisni gara keellootti jijjiiramuu."
+      }
+    },
+    {
+      "lakkoofsa": 16,
+      "gaaffii": "Oksaayidii sibiilawoon bishaan wajjin walnyaatinsa keemikaalaa yommuu gaggeessu firiin uumamu maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Asiidii",
+        "B": "Beezii",
+        "C": "Ashaboofi gaasii oksijiinii",
+        "D": "Ashaboofi gaasii haayidiroojiinii"
+      }
+    },
+    {
+      "lakkoofsa": 17,
+      "gaaffii": "Kanneen asii gadii keessaa amala beezotaa kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Dhandhama dhangaggaa'aa qabu.",
+        "B": "Sibiilota si'aawoo wajjiin walnyaatanii ashaboo kennu.",
+        "C": "Halluu waraqaa liitimasii cuquliisa gara diimaatti jijjiru.",
+        "D": "Bishaan keessatti bulbulamanii ayoonii haayidirooksaayidii kennu."
+      }
+    },
+    {
+      "lakkoofsa": 18,
+      "gaaffii": "Kompaawundoonni bishaan keessatti bulbulamuun ayoona'uudhaan ayoonii haayidiroojiinii kennan maali?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Asiidota",
+        "B": "Beezota",
+        "C": "Ashaboolee",
+        "D": "Oksaayidoota"
+      }
+    },
+    {
+      "lakkoofsa": 19,
+      "gaaffii": "Foormulaan keemikaalaa ashaboo ayiran(III) salfeetii inni sirriin isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Fe2(SO3)3",
+        "B": "Fe2(SO4)3",
+        "C": "Fe2S3",
+        "D": "FeSO4"
+      }
+    },
+    {
+      "lakkoofsa": 20,
+      "gaaffii": "Caasaalee nafa namaa armaan gadiitti tarreeffaman irratti hundaa'uun gaaffii itti aanuu deebisi.\nI. Afuuffee qilleensaa\nII. Xannacha zayitaa\nIII. Isofaagasii\nIV. Rifeensa\nV. Qeensa\nVI. Cidhaan\nCaasaalee armaan olitti tarreeffaman keessaa caasaaleen sirna integumentarii namaa kan ta'an kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "I, II, III",
+        "B": "II, IV, V",
+        "C": "III, IV, V",
+        "D": "II, III, VI"
+      }
+    },
+    {
+      "lakkoofsa": 21,
+      "gaaffii": "Dhukkuboota gogaa namaa armaan gadii keessaa sababa vaayirasiitiin kan dhufuufi madaa shiftoo fakkaatu irra caalaatti gogaa fuulaa irratti mul'isuun mallattoolee akka madaa'uu qoonqoo, qufa'uufi dhagna gubaa agarsiisu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Darmaatitisii",
+        "B": "Finniisa",
+        "C": "Baarillee",
+        "D": "Gifira"
+      }
+    },
+    {
+      "lakkoofsa": 22,
+      "gaaffii": "Sirnoota namaa armaan gadii keessaa caasaa maayoofilaamentii jedhamu seelii isaanii keessaa qabaachuun kan beekamu isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sirna maashaa",
+        "B": "Sirna lafee",
+        "C": "Sirna hargansuu",
+        "D": "Sirna integumentarii"
+      }
+    },
+    {
+      "lakkoofsa": 23,
+      "gaaffii": "Dalagaalee armaan gadii keessaa dalagaa sirna maashaa kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Seelota dhiigaa omiishu.",
+        "B": "Xuuxama nyaataa raawwatu.",
+        "C": "Qaama miiraa ta'uun tajaajilu.",
+        "D": "Sochii qaamaa guutuu gaggeessu."
+      }
+    },
+    {
+      "lakkoofsa": 24,
+      "gaaffii": "Kan asii gadii keessaa dalagaa sirna lafee guutuu namaa ta'uu kan danda'u kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Nyaata gara afaanitti fudhachuu",
+        "B": "Oksijiinii qaamotaaf dhiheessuu",
+        "C": "Sammuufi somba irraa balaa ittisuu",
+        "D": "Dhangaalee nyaataa qaama keessa geejjibuu"
+      }
+    },
+    {
+      "lakkoofsa": 25,
+      "gaaffii": "Dhukkuboota sirna bullaa'insa nyaataa armaan gadii keessaa nyaata faayibarootaan badhaadhan kan akka kuduraafi fuduraa soorachuun hir'isuun kan danda'amu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Gogiinsa garaa",
+        "B": "Garaa kaasaa",
+        "C": "Cawwee garaachaa",
+        "D": "Madaa'uu isofaagasii"
+      }
+    },
+    {
+      "lakkoofsa": 26,
+      "gaaffii": "Kan armaan gadii keessaa madaa'uu garaachaa ittisuuf kan fayyadu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Bishaan xiqqeenyaan dhuguu.",
+        "B": "Buna baay'inaan dhuguu.",
+        "C": "Alkoolii dhuguu dhiisuu.",
+        "D": "Tamboo xuuxuu."
+      }
+    },
+    {
+      "lakkoofsa": 27,
+      "gaaffii": "Sirna hargansuu namaa keessatti caasaalee armaan gadii keessaa isaan kam gidduuttii waljijjiirraan qilleensaa gaggeeffama?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Saanduqa sagaleefi ujummoo qilleensaa",
+        "B": "Biroonkiyoolsiifi afuuffeewwan qilleensaa",
+        "C": "Qaawwota funyaaniifi gola funyaanii",
+        "D": "Afuuffeewwan qilleensaafi ujummoolee dhiigaa"
+      }
+    },
+    {
+      "lakkoofsa": 28,
+      "gaaffii": "Dhukkuboota sirna hargansuu namaa armaan gadii keessaa dhukkubni bokokuu, dhiita'uufi ajajamuu dhabuu afuuffee qilleensaa ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Asmii",
+        "B": "Saayinasii",
+        "C": "Imfasiimaa",
+        "D": "Infuleenzaa"
+      }
+    },
+    {
+      "lakkoofsa": 29,
+      "gaaffii": "Goloota onnee armaan gadii keessaa dhaaba baay'ee furdaafi maashaalee hedduu ta'an kan qabu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ventiriikilii mirgaa",
+        "B": "Ventiriikilii bitaa",
+        "C": "Ooriikilii mirgaa",
+        "D": "Ooriikilii bitaa"
+      }
+    },
+    {
+      "lakkoofsa": 30,
+      "gaaffii": "Sirnoota qaama namaa armaan gadii keessaa oksijiiniifi dhangaalee nyaataa qaama keessa geejjibuuf kan oolu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sirna lafee",
+        "B": "Sirna hargansuu",
+        "C": "Sirna marsaa dhiigaa",
+        "D": "Sirna bullaa'insa nyaataa"
+      }
+    },
+    {
+      "lakkoofsa": 31,
+      "gaaffii": "Amaloota saal-lammeessoo armaan gadii keessaa dhiira irratti mul'achuu kan danda'u kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Qomaafi gateettiin bal'achuu",
+        "B": "Mo'oofi luqqeettuun bal'achuu",
+        "C": "Harmiifi tafni guddachuu",
+        "D": "Sagaleen qal'achuu"
+      }
+    },
+    {
+      "lakkoofsa": 32,
+      "gaaffii": "Dhukkuboota armaan gadii keessaa baakteeriyaa Niseeriyaa gonooriyaa jedhamuun kan dhufuufi wal-qunnamtii saalaatiin kan daddarbu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Abbaa sangaa",
+        "B": "Cophxoo",
+        "C": "Abbaa seeruu",
+        "D": "Fanxoo"
+      }
+    },
+    {
+      "lakkoofsa": 33,
+      "gaaffii": "Hariiroo wal-xaxaa hawaasni orgaanizimootaa waliifi naannoo isaanii waliin qaban _____ jedhama.",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Sinakkoo",
+        "B": "Taaksoonoomii",
+        "C": "Baayoomii",
+        "D": "Baayoosfeerii"
+      }
+    },
+    {
+      "lakkoofsa": 34,
+      "gaaffii": "Hariiroowwan baayoloojikaalaa armaan gadii keessaa hariiroon sanyii lubbu-qabeeyyii adda addaa gidduutti gaggeeffamuufi sanyiin tokko fayyadamaa inni biroo immoo hinfayyadamneefi hinmiidhamne kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Amensaalizimii",
+        "B": "Maxxantummaa",
+        "C": "Komansaalizimii",
+        "D": "Wal-utubbii"
+      }
+    },
+    {
+      "lakkoofsa": 35,
+      "gaaffii": "Kan armaan gadii keessaa amala saaphuphee soorataa kan ibsu kami? Saaphuphee soorataa keessatti _____",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "orgaanizimiin tokko orgaanizimii tokkoo ol soorata.",
+        "B": "orgaanizimiin tokko gosa nyaataa tokko qofa soorata.",
+        "C": "orgaanizimiin tokko orgaanizimii tokko qofaan sooratama.",
+        "D": "orgaanizimiin gulantaa 1ffaa irratti argamu soorattoo 1ffaadha."
+      }
+    },
+    {
+      "lakkoofsa": 36,
+      "gaaffii": "Ruqoolee funcaa soorataa armaan gadii keessaa orgaanizimoonni qaama du'aa orgaanizimoota biroo diiguun soorata isaanii argatan isaan kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Qopheessitoota",
+        "B": "Maxxantoota",
+        "C": "Awutootiroofikoota",
+        "D": "Burkuteessitoota"
+      }
+    },
+    {
+      "lakkoofsa": 37,
+      "gaaffii": "Gosoota biyyee armaan gadii keessaa bishaan xuuxuun ofkeessatti qabachuun dandeettii olaanaa kan qabu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Biyyee cirrachaa",
+        "B": "Biyyee suphee",
+        "C": "Biyyee soondii",
+        "D": "Biyyee giraaviilii"
+      }
+    },
+    {
+      "lakkoofsa": 38,
+      "gaaffii": "Filannoowwan armaan gadii keessaa tooftaalee biyyee kunuunsuuf oolan qofa kan ofkeessatti hammate kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Daagaa tolchuu, irraan gadee qotuu, biqiloota dhaabuu",
+        "B": "Biqiloota dhaabuu, midhaan tarreen facaasuu, lafa qonnaa irraan gadee qotuu",
+        "C": "Midhaan wal-jijjiiruun facaasuu, qarmii midhaanii gubuu, irraan gadee qotuu",
+        "D": "Kallattii bubbeen bubbisuun mukkeen dhaabuu, daagaa tolchuu, dalga qotuu"
+      }
+    },
+    {
+      "lakkoofsa": 39,
+      "gaaffii": "Ruqoolee qilleensa atimoosfeerii armaan gadii keessaa kanneen biroo caalaa baay'inaan qilleensa keessatti kan argamu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Kaarboondaayoksaayidii",
+        "B": "Hurka bishaanii",
+        "C": "Naayitroojinii",
+        "D": "Oksijiinii"
+      }
+    },
+    {
+      "lakkoofsa": 40,
+      "gaaffii": "Sababoota faalama qilleensaa armaan gadiitti tarreeffaman irratti hundaa'uun gaaffii itti aanu deebisi.\nI. Dhohiinsa volkaanoo\nII. Dhukkeewwan bubbeen baataman\nIII. Aara industiriifi warshaalee keessaa gadi lakkifaman\nIV. Kaarboon-monoksaayidii konkolaattotarraa gad-lakkifamu\nV. Kaarboondaayoksaayidii gubama soorataatiin lubbu-qabeeyyiirraa gad-lakkifamu\nVI. Keemikaalota farra ilbiisotaafi xaa'oo irraa qilleensatti gad-lakkifaman\nSababoota faalama qilleensaa armaan olitti tarreeffaman keessaa sababa gocha dhala namaatiin kan uumamuu danda'an isaan kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "I, II, VI",
+        "B": "III, IV, VI",
+        "C": "II, IV, V",
+        "D": "I, III, VI"
+      }
+    },
+    {
+      "lakkoofsa": 41,
+      "gaaffii": "Tarkaanfiiwwan armaan gadii keessaa hamma kaarboondaayoksaayidii (CO2) gara atimoosfeeriitti gadi lakkifamu hir'isuuf kan fayyadu isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Xuraawaa manaa mala aadaatiin dhabamsiisuu.",
+        "B": "Boba'aafi dhagaa cilee baay'inaan fayyadamuu.",
+        "C": "Anniisaa soolaarii, bubbeefi ji'ootermaaliitti fayyadamuu.",
+        "D": "Gochaalee gubama bosonaa dabalan jajjabeessuu."
+      }
+    },
+    {
+      "lakkoofsa": 42,
+      "gaaffii": "Gochaalee dhala namaa armaan gadii keessaa manca'insa bosonaatiif sababa ta'uu kan danda'u kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Lafa qonnaa babal'isuuf bosona ciruufi gubuu.",
+        "B": "Balaa ibiddaa too'achuufi kunuunsa taasisuu.",
+        "C": "Bakka mukkeen muramanii biqiltoota biroo dhaabuu.",
+        "D": "Beeladoota hedduu ta'an bosonatti gadi lakkisuu dhiisuu."
+      }
+    },
+    {
+      "lakkoofsa": 43,
+      "gaaffii": "Maloota kunuunsa heddumminaa lubbu-qabeeyyii keessaa fakkeenya iddoo jireenyaatti kunuunsuu kan ta'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Baankii jiiniifi firii bunaa",
+        "B": "Paarkii biyyoolessaafi bakka waaqeffannaa",
+        "C": "Sanyii kuusuufi horsiisa tishuu",
+        "D": "Parkii biqilootaafi paarkii bineensotaa nam-tolchee."
+      }
+    },
+    {
+      "lakkoofsa": 44,
+      "gaaffii": "Beekumsi xabboo \"sanyii midhaanii adda addaa waljijjiruun facaasuu\" qabeenya uumamaa isa kam kunuunsuuf oola?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Biyyee",
+        "B": "Bishaan",
+        "C": "Bosona",
+        "D": "Bineensota"
+      }
+    },
+    {
+      "lakkoofsa": 45,
+      "gaaffii": "Aduu, Pilaanetootafi Astirooyidootni _____ jedhamuun beekamu.",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Miseensota sirna soolaarii",
+        "B": "Miseensota pilaanetootaa",
+        "C": "Miseensota qaamolee socho'anii",
+        "D": "Uumama sirna soolaarii"
+      }
+    },
+    {
+      "lakkoofsa": 46,
+      "gaaffii": "Kanneen armaan gadii keessaa pilaaneetiin sirna soolaarii keessatti argamtu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Astirooyidii",
+        "B": "Koomeetii",
+        "C": "Meetirooyidii",
+        "D": "Saatarnii"
+      }
+    },
+    {
+      "lakkoofsa": 47,
+      "gaaffii": "Pilaaneetiin fageenyaan aduu irraa sadarkaa sadaffaa irratti argamtu maal jedhamti?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Veenusii",
+        "B": "Lafa",
+        "C": "Maarsii",
+        "D": "Juuppitarii"
+      }
+    },
+    {
+      "lakkoofsa": 48,
+      "gaaffii": "Faayidaa saatalayitii kan hintaane kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Walquunnamtiif fayyada",
+        "B": "Anniisaa maddisiisuuf fayyada",
+        "C": "Haala qilleensaa qorachuuf fayyada",
+        "D": "Fakkii lafaa kaasuuf fayyada"
+      }
+    },
+    {
+      "lakkoofsa": 49,
+      "gaaffii": "Sochii qaamolee gurguddoo sirna soolaarii ilaalchisee kan dhugaa ta'e kami? Qaamolee gurguddoon _____",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Orbiitii illiptikaalaa irra kallattiin aduutti marsu.",
+        "B": "Orbiitii illiptikaalaa irra kallattiin pilaanetootatti marsu.",
+        "C": "Orbiitii geengoo irra kallattiin aduutti marsu.",
+        "D": "Orbiitii geengoo irra kallattiin pilaanetootatti marsu."
+      }
+    },
+    {
+      "lakkoofsa": 50,
+      "gaaffii": "Pilaaneetota asii gadii keessaa fageenyaan aduutti dhiyaatee kan argamu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Meerkurii",
+        "B": "Neeptuunii",
+        "C": "Yuraanusii",
+        "D": "Saatarnii"
+      }
+    },
+    {
+      "lakkoofsa": 51,
+      "gaaffii": "Kanneen asii gadii keessaa amala addaa lafti qabdu kan ibsu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Addeessa uumamaa tokko qafa qabaachuu",
+        "B": "Lubbu qabeeyyiif mijattuu ta'uu dhabuu",
+        "C": "Haala qilleensaa dhaabbataa qabaachuu",
+        "D": "Atmoosfeerii haphii qabaachuu"
+      }
+    },
+    {
+      "lakkoofsa": 52,
+      "gaaffii": "Lafti lubbu qabeeyyiif mijooftuu kan taateef _____",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "bishaan bifa dhangala'oo qofaan waan jiruuf",
+        "B": "atimoosfeerii lafaa baay'ee haphii ta'e waan qabduuf",
+        "C": "oomishaafi horsiisuuf qilleensa mijataa waan qabduuf",
+        "D": "pilaaneetoota biroo waliin qilleensa walfakkaataa waan qabduuf"
+      }
+    },
+    {
+      "lakkoofsa": 53,
+      "gaaffii": "Fakkiiwwan asii gadii irratti hundaa'uun balaqqeessa'uu ifaafi dabee darbuu ifaa ilaalchisee kan sirrii ta'e kami?",
+      "gabatee": null,
+      "suura": {
+        "qaba": true,
+        "ibsa": "Fakkii A: Xiyyi ifaa dirra lallaafaa irratti bu'ee kofuma walqixaan deebi'ee balaqqeessa'u agarsiisa. Fakkii B: Xiyyi ifaa bishaan/fuullee keessa darbee kallattii jijjiirrachuun dabee darbuu ifaa agarsiisa."
+      },
+      "filannoowwan": {
+        "A": "A fi B'n dabee darbuu ifaa agarsiisa.",
+        "B": "A fi B'n balaqqeessa'uu ifaa agarsiisa.",
+        "C": "A'n dabee darbuu ifaa yoo agarsiisu, B'n immoo balaqqeessa'uu ifaa agarsiisa.",
+        "D": "A'n balaqqeessa'uu ifaa yoo agarsiisu, B'n immoo dabee darbuu ifaa agarsiisa."
+      }
+    },
+    {
+      "lakkoofsa": 54,
+      "gaaffii": "Ifti adiin piriizimii keessa yommuu darbu ifa halluuwwan garagaraatu mul'ata. Kunis _____ agarsiisa.",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "bittinaa'uu ifaa",
+        "B": "dabee darbuu ifaa",
+        "C": "balaqqeessa'uu ifaa",
+        "D": "deebiin hinkennamne"
+      }
+    },
+    {
+      "lakkoofsa": 55,
+      "gaaffii": "Wantoota asii gadii keessaa walduraa duubaan dabarsoo, gariin-dabarsoofi ittisoo ifaa kan ta'e isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Muka, Qilleensa, Foddaa manneen ammayyaa",
+        "B": "Qilleensa, Muka, Foddaa manneen ammayyaa",
+        "C": "Foddaa manneen ammayyaa, Muka, Qilleensa",
+        "D": "Qilleensa, Foddaa manneen ammayyaa, Muka"
+      }
+    },
+    {
+      "lakkoofsa": 56,
+      "gaaffii": "Hollannaa wantootaatiin kan uumamu kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Ifa",
+        "B": "Sagalee",
+        "C": "Gohaa",
+        "D": "Elektriikii"
+      }
+    },
+    {
+      "lakkoofsa": 57,
+      "gaaffii": "Yaa'awwan armaan gadii keessaa saffisaan sagalee of keessa dabarsuurratti xiqqaa irraa gara guddaatti kan taa'e kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Fuullee, Bishaan, Qilleensa",
+        "B": "Qilleensa, Bishaan, Fuullee",
+        "C": "Bishaan, Qilleensa, Fuullee",
+        "D": "Qilleensa, Fuullee, Bishaan"
+      }
+    },
+    {
+      "lakkoofsa": 58,
+      "gaaffii": "Fakkii asii gadii irraa karaalee hoo'i ittiin daddarbu A, B fi C walduraa duubaan kan ibsu kami?",
+      "gabatee": null,
+      "suura": {
+        "qaba": true,
+        "ibsa": "Fakkii distii ibidda irra jiruu: A = Qabannoo distii (Tuqaatii/Conduction), B = Sochii bishaan danfaa distii keessaa (Koonveekshinii/Convection), C = Hoo'a madda ibiddaa irraa gara distiitti darbu (Madana/Radiation)."
+      },
+      "filannoowwan": {
+        "A": "Koonveekshinii, Tuqaatii, Madana",
+        "B": "Tuqaatii, Koonveekshinii, Madana",
+        "C": "Madana, Koonveekshinii, Tuqaatii",
+        "D": "Tuqaatii, Madana, Koonveekshinii"
+      }
+    },
+    {
+      "lakkoofsa": 59,
+      "gaaffii": "Daandii elektiriikii salphaa ijaaruuf meeshaan hinbarbaachisne isa kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Baatrii",
+        "B": "Balbii",
+        "C": "Kompaasii",
+        "D": "Shuboo elektiriikii"
+      }
+    },
+    {
+      "lakkoofsa": 60,
+      "gaaffii": "Kanneen asii gadii keessaa faayidaa maagineetii kan hintaane kami?",
+      "gabatee": null,
+      "suura": null,
+      "filannoowwan": {
+        "A": "Koompaasii hojjachuuf gargaara",
+        "B": "Meeshaalee elektirooniksii hojjachuuf gargaara",
+        "C": "Kallattii sochii qilleensaa beekuuf gargaara",
+        "D": "Wantoota maagineetawoofi mitimaagineetawoo adda baasuuf gargaara."
+      }
+    }
+  ]
+}
