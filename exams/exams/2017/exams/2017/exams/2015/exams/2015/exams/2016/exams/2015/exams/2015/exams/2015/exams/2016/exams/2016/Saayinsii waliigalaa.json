@@ -466,7 +466,7 @@
       "options": { "A": "Ayiranii", "B": "Koopparii", "C": "Muka", "D": "Sibiila" },
       "answer": "C",
       "explanation": "Mukaan hoo'a salphaatti hin dabarsu (insulator); ayiranii, koopparri fi sibiilonni dabarsituu hoo'aa (conductors) gaariidha.",
-      "rules_and_formulas": ["Dabarsituu hoo'aa = Sibiilota (Ayiranii, Koopparii); Ittisoo hoo'aa = Muka, pilaastika, uffata.]"
+      "rules_and_formulas": ["Dabarsituu hoo'aa = Sibiilota (Ayiranii, Koopparii); Ittisoo hoo'aa = Muka, pilaastika, uffata."]
     },
     {
       "number": 59,
